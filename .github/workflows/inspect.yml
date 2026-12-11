@@ -1,0 +1,20 @@
+name: Inspect NetCDF headers
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "NetCDF file URLs, separated by spaces"
+        required: true
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install netCDF4
+      - run: python scripts/dump_netcdf.py ${{ github.event.inputs.urls }}
