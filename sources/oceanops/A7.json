@@ -1,0 +1,102 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "A7",
+   "site_id": 85,
+   "name": "A7",
+   "oceanops": {
+    "id": 1028004,
+    "ref": "TMPL87NQ6CDJN"
+   },
+   "wmo": null,
+   "programme": "OS-MNR",
+   "country": "China",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-01",
+    "lat": 2.1,
+    "lon": 67.1,
+    "cruise": null,
+    "ship": "Lisiguang",
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CS215",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SENTRY",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AXYS_WAVE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "HUKSEFLUX_SR20-D2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    }
+   ]
+  }
+ ]
+}

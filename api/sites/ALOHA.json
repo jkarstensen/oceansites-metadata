@@ -1,0 +1,349 @@
+{
+ "site": "ALOHA",
+ "deployments": [
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "HOT",
+   "oceanops": {
+    "id": 1028007,
+    "ref": "TMPVP8ETF6RTK"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1988-10-30",
+    "lat": 22.75,
+    "lon": -158.0
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE9",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "ACO",
+   "oceanops": {
+    "id": 1028006,
+    "ref": "5100275"
+   },
+   "platform_type": "Benthic Lander",
+   "wmo": "5100275",
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "status": "in water",
+   "water_depth_m": -4800.0,
+   "deployed": {
+    "date": "2011-06-13",
+    "lat": 22.75,
+    "lon": -158.0
+   },
+   "recovered": {
+    "date": "2011-12-16"
+   },
+   "instruments": [
+    {
+     "model": "OptimumAppliedSystemsEseriesHydrophone",
+     "serial": "001",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "005",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "2027",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE52-MP",
+     "serial": "006",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10149",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "90591",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "C117",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE52-MP",
+     "serial": "005",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "23203",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "001",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "134437",
+     "depth_m": 4748.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SI",
+     "serial": "37SI31314-2401",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 14
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "in the water for more than 3 years: still deployed?",
+    "2 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": " Kahe",
+   "oceanops": {
+    "id": 1125685,
+    "ref": "TMP-1306797117"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-08-01",
+    "lat": 21.3433,
+    "lon": -158.2733,
+    "ship": "Kilo Moana",
+    "ship_ices": "33KB"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "Kaena",
+   "oceanops": {
+    "id": 1125686,
+    "ref": "TMP-993888324"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-08-05",
+    "lat": 21.8467,
+    "lon": -158.3633,
+    "ship": "Kilo Moana",
+    "ship_ices": "33KB"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

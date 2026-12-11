@@ -1,0 +1,556 @@
+{
+ "site": "GDWBC_M2",
+ "deployments": [
+  {
+   "site": "GDWBC_M2",
+   "site_id": 1802,
+   "name": "M2",
+   "oceanops": {
+    "id": 1132345,
+    "ref": "4801072"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801072",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -2429.0,
+   "deployed": {
+    "date": "2014-08-09",
+    "lat": 59.861,
+    "lon": -40.687,
+    "cruise": "KN221-03/OSNAP-5",
+    "ship": "Knorr",
+    "ship_ices": "316N"
+   },
+   "recovered": {
+    "date": "2015-07-21",
+    "cruise": "PE400",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 9378",
+     "depth_m": 1901.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "8080",
+     "depth_m": 1470.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 10559",
+     "depth_m": 2115.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 9374",
+     "depth_m": 1685.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11341",
+     "depth_m": 2324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 11048",
+     "depth_m": 1896.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "GDWBC_M2",
+   "site_id": 1802,
+   "name": "M2",
+   "oceanops": {
+    "id": 1132349,
+    "ref": "4801072_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801072",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -2434.0,
+   "deployed": {
+    "date": "2015-07-22",
+    "lat": 59.8591,
+    "lon": -40.6889,
+    "cruise": "PE400",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "recovered": {
+    "date": "2016-07-30",
+    "cruise": "DY054",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1587.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 2018.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 2441.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_300K",
+     "serial": "",
+     "depth_m": 2449.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 2232.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 2013.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "7 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "GDWBC_M2",
+   "site_id": 1802,
+   "name": "M2",
+   "oceanops": {
+    "id": 1132353,
+    "ref": "4801072_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801072",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -2423.0,
+   "deployed": {
+    "date": "2016-07-31",
+    "lat": 59.8602,
+    "lon": -40.6865,
+    "cruise": "DY054",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2018-06-18"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": " 11333",
+     "depth_m": 1931.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": " 13020",
+     "depth_m": 2354.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11331",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_300K",
+     "serial": " 20957",
+     "depth_m": 2362.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": " 11332",
+     "depth_m": 1715.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": " 13019",
+     "depth_m": 2145.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 8364",
+     "depth_m": 1926.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "GDWBC_M2",
+   "site_id": 1802,
+   "name": "M2",
+   "oceanops": {
+    "id": 1130911,
+    "ref": "4801072_003"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801072",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -2436.0,
+   "deployed": {
+    "date": "2018-06-18",
+    "lat": 59.8606,
+    "lon": -40.6885,
+    "cruise": "AR30-03",
+    "ship": "Neil Armstrong",
+    "ship_ices": "33VB"
+   },
+   "recovered": {
+    "date": "2020-08-21",
+    "cruise": "AR46",
+    "ship": "Neil Armstrong",
+    "ship_ices": "33VB"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "11539",
+     "depth_m": 1250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "13221",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "13218",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "11514",
+     "depth_m": 2383.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "13216",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "14644",
+     "depth_m": 2191.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6500",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "13220",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6452",
+     "depth_m": 2383.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6471",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6480",
+     "depth_m": 2191.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6529",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 12
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

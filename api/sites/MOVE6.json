@@ -1,0 +1,114 @@
+{
+ "site": "MOVE6",
+ "deployments": [
+  {
+   "site": "MOVE6",
+   "site_id": 494,
+   "name": "MOVE6P",
+   "oceanops": {
+    "id": 1109792,
+    "ref": "TMP359541030"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-02-26",
+    "lat": 20.59,
+    "lon": -56.68
+   },
+   "recovered": {
+    "date": "2005-11-22"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE6",
+   "site_id": 494,
+   "name": "MOVE6P",
+   "oceanops": {
+    "id": 1028073,
+    "ref": "TMP77VXFOIFQW"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -5400.0,
+   "deployed": {
+    "date": "2005-11-23",
+    "lat": 20.59,
+    "lon": -56.68
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

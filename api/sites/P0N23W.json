@@ -1,0 +1,5161 @@
+{
+ "site": "P0N23W",
+ "deployments": [
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118265,
+    "ref": "3100007"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1999-03-06",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "1999-08-04"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118266,
+    "ref": "3100007_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-02-24",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "2001-05-05"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118267,
+    "ref": "3100007_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2001-05-06",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2001-12-13"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118268,
+    "ref": "3100007_003"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2001-12-14",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2002-12-20"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118269,
+    "ref": "3100007_004"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-12-21",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "2004-02-12"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118270,
+    "ref": "3100007_005"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-02-13",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "2005-05-28"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118271,
+    "ref": "3100007_006"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-05-29",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2006-06-13"
+   },
+   "instruments": [
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118272,
+    "ref": "3100007_007"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-06-13",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "2007-05-24"
+   },
+   "instruments": [
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118273,
+    "ref": "3100007_008"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-05-25",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2008-10-13"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118274,
+    "ref": "3100007_009"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-10-13",
+    "lat": 0.0,
+    "lon": -23.0
+   },
+   "recovered": {
+    "date": "2009-06-18"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118275,
+    "ref": "3100007_010"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-06-18",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Antea",
+    "ship_ices": "35A8"
+   },
+   "recovered": {
+    "date": "2009-07-20"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118276,
+    "ref": "3100007_011"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-10-15",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Antea",
+    "ship_ices": "35A8"
+   },
+   "recovered": {
+    "date": "2011-06-08"
+   },
+   "instruments": [
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118277,
+    "ref": "3100007_012"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-06-08",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Antea",
+    "ship_ices": "35A8"
+   },
+   "recovered": {
+    "date": "2011-08-09"
+   },
+   "instruments": [
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118278,
+    "ref": "3100007_013"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-03-25",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Antea",
+    "ship_ices": "35A8"
+   },
+   "recovered": {
+    "date": "2013-02-02"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118279,
+    "ref": "3100007_014"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-05-15",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2014-04-14"
+   },
+   "instruments": [
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118280,
+    "ref": "3100007_015"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-04-14",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2015-04-10"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118281,
+    "ref": "3100007_016"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-04-11",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2015-12-04"
+   },
+   "instruments": [
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118282,
+    "ref": "3100007_017"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-12-04",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2016-03-12"
+   },
+   "instruments": [
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118283,
+    "ref": "3100007_018"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-03-13",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2017-03-02"
+   },
+   "instruments": [
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SPARTON_SP3004D",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Platform Orientation"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_PT100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118284,
+    "ref": "3100007_019"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-03-03",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Le Suroit",
+    "ship_ices": "35LU"
+   },
+   "recovered": {
+    "date": "2018-03-04"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_PT100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SPARTON_SP3004D",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Platform Orientation"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1118285,
+    "ref": "3100007_020"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-03-04",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2019-03-29"
+   },
+   "instruments": [
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SPARTON_SP3004D",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Platform Orientation"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_PT100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 11
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "11 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1126840,
+    "ref": "3100007_021"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-03-30",
+    "lat": 0.0058,
+    "lon": -23.0,
+    "cruise": "PIRATA FR29",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2020-03-16"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "14966",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SPARTON_SP3003D",
+     "serial": "24973",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Platform Orientation"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "17180007",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "34456",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "14964",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "4878",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "2995177",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "9198",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "14965",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "14963",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5266",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "7286",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "127686",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HC2-S3",
+     "serial": "61222510",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "35780",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "9202",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "12560",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "7288",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "2863091",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "15020",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11409",
+     "depth_m": 12.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5559",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 23
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1128560,
+    "ref": "3100007_022"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -3950.0,
+   "deployed": {
+    "date": "2020-03-16",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2021-03-01",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14981",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "15386",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "8721",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "15427",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8114",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9761",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "120484",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP 2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "748",
+     "depth_m": 81.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "8116",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "37470",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "15424",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "747",
+     "depth_m": 65.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "15426",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "744",
+     "depth_m": 21.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "8880",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "746",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "745",
+     "depth_m": 35.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9206",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "8289",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "1262",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9225",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37697",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9497",
+     "depth_m": 11.6,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "17220033",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 26
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "2 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1134760,
+    "ref": "3100007_023"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -3952.0,
+   "deployed": {
+    "date": "2021-04-01",
+    "lat": 0.002,
+    "lon": -23.01,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2022-03-28"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OTN",
+     "serial": "",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP 2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 11.6,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 21
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "21 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "2 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1142609,
+    "ref": "3100007_024"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -3951.0,
+   "deployed": {
+    "date": "2022-03-29",
+    "lat": 0.001,
+    "lon": -23.006,
+    "cruise": "PIRATA FR32",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2023-04-03",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP 2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 65.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 21.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 11.6,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 17.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 13.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 81.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "",
+     "depth_m": 59.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 30
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "30 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "4 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1151413,
+    "ref": "3100007_025"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -3957.0,
+   "deployed": {
+    "date": "2023-04-03",
+    "lat": 0.002,
+    "lon": -22.992,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2024-03-30"
+   },
+   "instruments": [
+    {
+     "model": "GILL_WINDSONIC",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP 2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 12.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 12
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "12 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "4 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1156325,
+    "ref": "3100007_026"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2024-03-30",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2025-03-28"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "24658",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "OTN",
+     "serial": "128225",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "62",
+     "depth_m": 17.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "630",
+     "depth_m": 59.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "9958",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "24608",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GILL_SONIC_ANEMOMETER",
+     "serial": "19350027",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37087",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "AQD5992",
+     "depth_m": 7.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "629",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "628",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "699",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "618",
+     "depth_m": 13.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24663",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24660",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24659",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24661",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "9956",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GENERIC_BAROMETER",
+     "serial": "127689",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP",
+     "serial": "20086884",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "626",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "9610",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "9612",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "35562",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "632",
+     "depth_m": 81.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24800",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "24662",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "17469",
+     "depth_m": 11.6,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "631",
+     "depth_m": 65.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "9937",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CHIPOD",
+     "serial": "624",
+     "depth_m": 21.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 32
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1228097,
+    "ref": "3100007_027"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2025-03-28",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2026-03-16"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "P0N23W",
+   "site_id": 318,
+   "name": "0N23W",
+   "oceanops": {
+    "id": 1340357,
+    "ref": "3100007_028"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "3100007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "in water",
+   "deployed": {
+    "date": "2026-03-16",
+    "lat": 0.0,
+    "lon": -23.0,
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

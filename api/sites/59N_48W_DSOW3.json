@@ -1,0 +1,292 @@
+{
+ "site": "59N_48W_DSOW3",
+ "deployments": [
+  {
+   "site": "59N_48W_DSOW3",
+   "site_id": 1435,
+   "name": "59N_48W_DSOW3_01",
+   "oceanops": {
+    "id": 1131098,
+    "ref": "4801043"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801043",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3104.0,
+   "deployed": {
+    "date": "2014-08-24",
+    "lat": 59.0077,
+    "lon": -47.5645
+   },
+   "recovered": {
+    "date": "2016-05-29",
+    "cruise": "06M220160512",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP_6000_IM",
+     "serial": "P26209-06",
+     "depth_m": 2955.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000_IM",
+     "serial": "P26209-03",
+     "depth_m": 2450.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10697",
+     "depth_m": 2450.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10705",
+     "depth_m": 2955.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship"
+   ]
+  },
+  {
+   "site": "59N_48W_DSOW3",
+   "site_id": 1435,
+   "name": "59N_48W_DSOW3_02",
+   "oceanops": {
+    "id": 1131099,
+    "ref": "4801043_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801043",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3106.0,
+   "deployed": {
+    "date": "2016-05-29",
+    "lat": 59.0072,
+    "lon": -47.5645,
+    "cruise": "06M220160512",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2018-06-09",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10655",
+     "depth_m": 2975.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10654",
+     "depth_m": 2470.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000_IM",
+     "serial": "P26209-11",
+     "depth_m": 2471.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-29",
+     "depth_m": 2975.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "59N_48W_DSOW3",
+   "site_id": 1435,
+   "name": "59N_48W_DSOW3_03",
+   "oceanops": {
+    "id": 1131100,
+    "ref": "4801043_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801043",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3104.0,
+   "deployed": {
+    "date": "2018-06-09",
+    "lat": 59.0072,
+    "lon": -47.5645,
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02264",
+     "depth_m": 3080.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10678",
+     "depth_m": 2575.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-26",
+     "depth_m": 2576.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-32",
+     "depth_m": 3080.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

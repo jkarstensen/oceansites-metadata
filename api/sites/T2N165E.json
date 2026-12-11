@@ -1,0 +1,8030 @@
+{
+ "site": "T2N165E",
+ "deployments": [
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117623,
+    "ref": "5200001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1985-07-07",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1985-08-07"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117622,
+    "ref": "5200001_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1985-08-07",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1986-07-03"
+   },
+   "instruments": [
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117621,
+    "ref": "5200001_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1986-07-03",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1987-07-22"
+   },
+   "instruments": [
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117620,
+    "ref": "5200001_003"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1987-07-25",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1988-07-03"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117619,
+    "ref": "5200001_004"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1988-07-03",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1989-01-25"
+   },
+   "instruments": [
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117618,
+    "ref": "5200001_005"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1989-01-25",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1989-07-17"
+   },
+   "instruments": [
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117617,
+    "ref": "5200001_006"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1989-07-18",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1990-09-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117616,
+    "ref": "5200001_007"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1990-09-07",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1991-03-27"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117615,
+    "ref": "5200001_008"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1991-03-28",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1991-08-04"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117614,
+    "ref": "5200001_009"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1991-08-05",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1992-02-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117613,
+    "ref": "5200001_010"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1992-02-06",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1992-08-21"
+   },
+   "instruments": [
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117612,
+    "ref": "5200001_011"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1992-08-21",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1993-12-25"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117611,
+    "ref": "5200001_012"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1993-12-26",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1994-09-30"
+   },
+   "instruments": [
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117610,
+    "ref": "5200001_013"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1994-09-30",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1994-12-22"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117609,
+    "ref": "5200001_014"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1994-12-23",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1995-04-27"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117608,
+    "ref": "5200001_015"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1995-04-27",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1996-01-27"
+   },
+   "instruments": [
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117607,
+    "ref": "5200001_016"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1996-01-27",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1997-01-29"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117606,
+    "ref": "5200001_017"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1997-01-30",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1998-01-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117605,
+    "ref": "5200001_018"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1998-01-07",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1998-07-10"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117604,
+    "ref": "5200001_019"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1998-07-10",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1999-03-20"
+   },
+   "instruments": [
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117603,
+    "ref": "5200001_020"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1999-03-21",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "1999-08-08"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117602,
+    "ref": "5200001_021"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1999-08-09",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2000-02-27"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117601,
+    "ref": "5200001_022"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-02-28",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2000-04-20"
+   },
+   "instruments": [
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117600,
+    "ref": "5200001_023"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-07-22",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2000-11-19"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117599,
+    "ref": "5200001_024"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-11-19",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2001-07-06"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117598,
+    "ref": "5200001_025"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2001-07-07",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2001-11-03"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117597,
+    "ref": "5200001_026"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2001-11-03",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2002-07-07"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117596,
+    "ref": "5200001_027"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-07-08",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2002-11-04"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117595,
+    "ref": "5200001_028"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-11-04",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2003-07-15"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117594,
+    "ref": "5200001_029"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-07-15",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2003-11-21"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117593,
+    "ref": "5200001_030"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-11-21",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2004-07-23"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117592,
+    "ref": "5200001_031"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-07-23",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2004-11-25"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117591,
+    "ref": "5200001_032"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-11-25",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2005-07-19"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117590,
+    "ref": "5200001_033"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-07-19",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2005-11-29"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117589,
+    "ref": "5200001_034"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-11-29",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2006-07-09"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117588,
+    "ref": "5200001_035"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-07-10",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2006-11-08"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117587,
+    "ref": "5200001_036"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-11-08",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2007-08-16"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117586,
+    "ref": "5200001_037"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-08-17",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2009-06-18"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117585,
+    "ref": "5200001_038"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-06-18",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2010-02-22"
+   },
+   "instruments": [
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117584,
+    "ref": "5200001_039"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-02-22",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2010-10-09"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117583,
+    "ref": "5200001_040"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-10-10",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2011-11-11"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117582,
+    "ref": "5200001_041"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-11-12",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2013-08-13"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117581,
+    "ref": "5200001_042"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-08-14",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2014-10-28"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117580,
+    "ref": "5200001_043"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-10-29",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2016-03-02"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117579,
+    "ref": "5200001_044"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-07-10",
+    "lat": 2.0,
+    "lon": 165.0
+   },
+   "recovered": {
+    "date": "2017-08-08"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1117578,
+    "ref": "5200001_045"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-08-09",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-17-03",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2019-10-01"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1128433,
+    "ref": "5200001_046"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4156.0,
+   "deployed": {
+    "date": "2019-10-01",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-19-03-BLFN",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2020-09-01"
+   },
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 4500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6703",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5433",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6845",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5971",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61290135",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "129671",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6717",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5966",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "12594",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5967",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6022",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5434",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5972",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 15
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "2 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1131335,
+    "ref": "5200001_047"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4162.0,
+   "deployed": {
+    "date": "2020-09-01",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-20-03-BLFN",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2022-08-20"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7519",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7520",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7530",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7492",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "8638",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "8804",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7493",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "174559",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7531",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7536",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "8922",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7534",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "20351189",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 14
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1145572,
+    "ref": "5200001_048"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4162.0,
+   "deployed": {
+    "date": "2022-08-21",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-22-02-BLFN",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2023-08-16"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "4259",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9190",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "8616",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9194",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "24066",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9186",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "182234",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9189",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "8611",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9152",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "20492862",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9147",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5426",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 14
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1155980,
+    "ref": "5200001_049"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4162.0,
+   "deployed": {
+    "date": "2023-08-16",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-23-02-BLFN",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2024-07-31"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "20661650",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7262",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7213",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "6669",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "191601",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7260",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7273",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7266",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7258",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "6870",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "12877",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7237",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7261",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 14
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1167737,
+    "ref": "5200001_050"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4300.0,
+   "deployed": {
+    "date": "2024-07-31",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-24-03-PTNM",
+    "ship": "Dong Fang Hong 3",
+    "ship_ices": "76GJ"
+   },
+   "recovered": {
+    "date": "2025-08-21"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7509",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7540",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "20661519",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7541",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7545",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "13032",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "198217",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7537",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7522",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7538",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7503",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "6405",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "6402",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 14
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1254777,
+    "ref": "5200001_051"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4300.0,
+   "deployed": {
+    "date": "2025-08-21",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-25-11-PAC",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {
+    "date": "2026-08-03"
+   },
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "182237",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26698",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26663",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "39-11074",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "24052646",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26748",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "39-11241",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "3138",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26747",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26676",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "DRUCK_8100",
+     "serial": "12884116",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26649",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26710",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26675",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26731",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "9789",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26673",
+     "depth_m": 15.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26744",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SGR4",
+     "serial": "240559",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "39-11059",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26750",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "39-11073",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "39-11058",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SMP10",
+     "serial": "242863",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 25
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "T2N165E",
+   "site_id": 512,
+   "name": "2N165E",
+   "oceanops": {
+    "id": 1363917,
+    "ref": "5200001_052"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5200001",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "in water",
+   "water_depth_m": -4300.0,
+   "deployed": {
+    "date": "2026-08-03",
+    "lat": 2.0,
+    "lon": 165.0,
+    "cruise": "TA-26-11-PAC",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "162155",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SGR4",
+     "serial": "240548",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "DRUCK_8100",
+     "serial": "13012103",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "3085",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SMP10",
+     "serial": "242801",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "9187",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "9180",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "9184",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22726",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22711",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22713",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22792",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22797",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22742",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22565",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22560",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "22558",
+     "depth_m": 15.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HC2-S3",
+     "serial": "20662146",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "14665",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "20963",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "9156",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "7556",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "9195",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26570",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 25
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

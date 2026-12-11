@@ -1,0 +1,199 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "02S_23W_K5",
+   "site_id": 1430,
+   "name": "02S_23W_K5_01",
+   "oceanops": {
+    "id": 1131232,
+    "ref": "3801015"
+   },
+   "wmo": "3801015",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-03-03",
+    "lat": -1.945,
+    "lon": -22.9442,
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2009-11-11",
+    "cruise": null,
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "water_depth_m": -4840.0,
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "67",
+     "depth_m": 298.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "00270",
+     "depth_m": 298.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10500",
+     "depth_m": 1003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "179",
+     "depth_m": 848.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "304",
+     "depth_m": 395.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10504",
+     "depth_m": 549.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "00094",
+     "depth_m": 694.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "02S_23W_K5",
+   "site_id": 1430,
+   "name": "02S_23W_K5_02",
+   "oceanops": {
+    "id": 1131231,
+    "ref": "3801015_001"
+   },
+   "wmo": "3801015",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-11-11",
+    "lat": -2.0006,
+    "lon": -22.9996,
+    "cruise": null,
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2011-06-01",
+    "cruise": "06M220110511",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -5218.0,
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "63",
+     "depth_m": 293.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MOORED_PROFILER",
+     "serial": "11617",
+     "depth_m": 1485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10501",
+     "depth_m": 543.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10664",
+     "depth_m": 698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "00267",
+     "depth_m": 293.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "182",
+     "depth_m": 389.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "329",
+     "depth_m": 854.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

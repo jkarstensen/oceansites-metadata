@@ -1,0 +1,198 @@
+{
+ "site": "WBTS-C Latitude",
+ "deployments": [
+  {
+   "site": "WBTS-C Latitude",
+   "site_id": 122,
+   "name": "C-Latitude",
+   "oceanops": {
+    "id": 1028107,
+    "ref": "TMPJ7LX42OHWH"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOAA-AOML",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-11-24",
+    "lat": 26.5015,
+    "lon": -76.0933,
+    "ship": "Sanco Atlantic",
+    "ship_ices": "BHDW"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "URI_6.2c",
+     "serial": "413",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "WBTS-C Latitude",
+   "site_id": 122,
+   "name": "WBC_4",
+   "oceanops": {
+    "id": 1129731,
+    "ref": "4801016_003"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801016",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4819.0,
+   "deployed": {
+    "date": "2018-11-27",
+    "lat": 26.5117,
+    "lon": -76.1073,
+    "cruise": "EA1833",
+    "ship": "Atlantic Explorer",
+    "ship_ices": "33H4"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11747",
+     "depth_m": 1600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6144",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11638",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11676",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12213",
+     "depth_m": 4500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11743",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11759",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11570",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

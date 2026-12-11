@@ -1,0 +1,48 @@
+{
+ "site": "WTR",
+ "deployments": [
+  {
+   "site": "WTR",
+   "site_id": 336,
+   "name": "WTR-CURRENTMETER",
+   "oceanops": {
+    "id": 1028123,
+    "ref": "TMPEC2D71ZPYU"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SAMS_DML",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "lat": 60.25,
+    "lon": -8.87
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment date",
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

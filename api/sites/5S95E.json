@@ -1,0 +1,2100 @@
+{
+ "site": "5S95E",
+ "deployments": [
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120005,
+    "ref": "5300056"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5007.0,
+   "deployed": {
+    "date": "2008-02-10",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "MR07-07",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {
+    "date": "2009-03-16"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5672",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4822",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4820",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3365",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "6003",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3366",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3280",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3367",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3279",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3363",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "23",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4823",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "6003",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5673",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3362",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "6003",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "JAMMET_RAN",
+     "serial": "5002",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120006,
+    "ref": "5300056_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5016.0,
+   "deployed": {
+    "date": "2009-03-17",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "KY09-01",
+    "ship": "Kaiyo",
+    "ship_ices": "49Q2"
+   },
+   "recovered": {
+    "date": "2009-11-12"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4568",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4571",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4567",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "7003",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5412",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4572",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4569",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4819",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5411",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4821",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D186",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4573",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5413",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4570",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "7003",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "7003",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_RAN",
+     "serial": "7005",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120007,
+    "ref": "5300056_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5005.0,
+   "deployed": {
+    "date": "2009-11-13",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "KY09-09",
+    "ship": "Kaiyo",
+    "ship_ices": "49Q2"
+   },
+   "recovered": {
+    "date": "2011-01-13",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4823",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3278",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3686",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "9008",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1316",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4818",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "8018",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3279",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5672",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3433",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3363",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "8013",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4820",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3365",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "21",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3684",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3328",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120008,
+    "ref": "5300056_003"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5014.0,
+   "deployed": {
+    "date": "2011-01-14",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "MR11-01",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {
+    "date": "2012-06-13"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1102",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1099",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4567",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4572",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4571",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1576",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "D152",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4569",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4570",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4573",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "10023",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1101",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_BAR",
+     "serial": "7003",
+     "depth_m": null,
+     "height_m": 2.2,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "10018",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1104",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4568",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1784",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "10020",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120009,
+    "ref": "5300056_004"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5023.0,
+   "deployed": {
+    "date": "2012-06-14",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "KY12-08",
+    "ship": "Kaiyo",
+    "ship_ices": "49Q2"
+   },
+   "recovered": {
+    "date": "2014-01-30",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "instruments": [
+    {
+     "model": "JAMMET_SWR",
+     "serial": "10019",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5279",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5280",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3365",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3690",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3688",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3686",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5281",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "8013",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3689",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3363",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "11019",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1655",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5283",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5673",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3684",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6838",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120010,
+    "ref": "5300056_005"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5012.0,
+   "deployed": {
+    "date": "2014-01-30",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "MR14-01",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {
+    "date": "2015-02-03",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "instruments": [
+    {
+     "model": "JAMMET_HRH",
+     "serial": "9019",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "8012",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "8923",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3056",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "7527",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4568",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "6347",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "6346",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5413",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "12023",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1575",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3275",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "1090",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4949",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3367",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4571",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8433",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120011,
+    "ref": "5300056_006"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5009.0,
+   "deployed": {
+    "date": "2015-02-04",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "MR14-06",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {
+    "date": "2016-11-17"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "6878",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3689",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "13030",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1319",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5282",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3686",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4816",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "10017",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3433",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3684",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMSTEC_JES10",
+     "serial": "2",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "6874",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3690",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "10025",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3363",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8459",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "JAMSTEC_JES10",
+     "serial": "3",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120012,
+    "ref": "5300056_007"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -4990.0,
+   "deployed": {
+    "date": "2016-11-18",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "BJ16-01",
+    "ship": "Baruna Jaya I",
+    "ship_ices": "42BJ"
+   },
+   "recovered": {
+    "date": "2017-11-30",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "6877",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5283",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4467",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3652",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3055",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "11014",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "7848",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "7846",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "7613",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "8439",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "11032",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5412",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "7527",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "7847",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "7612",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "7006",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1660",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "5S95E",
+   "site_id": 921,
+   "name": "5S95E",
+   "oceanops": {
+    "id": 1120013,
+    "ref": "5300056_008"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "5300056",
+   "programme": "JAMSTEC-MB",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5007.0,
+   "deployed": {
+    "date": "2017-12-01",
+    "lat": -5.0,
+    "lon": 95.0,
+    "cruise": "MR17-08",
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {
+    "date": "2024-09-21"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "4816",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1619",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3273",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4817",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_WND",
+     "serial": "17044",
+     "depth_m": null,
+     "height_m": 3.1,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4818",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_BAR",
+     "serial": "77941",
+     "depth_m": null,
+     "height_m": 2.2,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3684",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_HRH",
+     "serial": "11029",
+     "depth_m": null,
+     "height_m": 2.3,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "613",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3056",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3367",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3686",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5280",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "14032",
+     "depth_m": null,
+     "height_m": 2.9,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "3433",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3362",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "8441",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 19
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

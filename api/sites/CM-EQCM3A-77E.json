@@ -1,0 +1,60 @@
+{
+ "site": "CM-EQCM3A-77E",
+ "deployments": [
+  {
+   "site": "CM-EQCM3A-77E",
+   "site_id": 139,
+   "name": "CM-EQCM3A-77E",
+   "oceanops": {
+    "id": 1027939,
+    "ref": "TMP83Y7YWXD3S"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NIO",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-02-14",
+    "lat": 0.0,
+    "lon": 77.0
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "10161",
+     "depth_m": 4285.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

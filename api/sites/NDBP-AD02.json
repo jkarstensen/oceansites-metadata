@@ -1,0 +1,153 @@
+{
+ "site": "NDBP-AD02",
+ "deployments": [
+  {
+   "site": "NDBP-AD02",
+   "site_id": 87,
+   "name": "AD02",
+   "oceanops": {
+    "id": 466003,
+    "ref": "2300097"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "2300097",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-31",
+    "lat": 15.5,
+    "lon": 69.27
+   },
+   "recovered": {
+    "date": "2016-10-31"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP102A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "5 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "5 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "NDBP-AD02",
+   "site_id": 87,
+   "name": "AD02",
+   "oceanops": {
+    "id": 1107925,
+    "ref": "TMP472256873"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "programme": "OS-NIOT",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-31",
+    "lat": 15.5,
+    "lon": 69.27
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

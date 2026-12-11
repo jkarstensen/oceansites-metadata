@@ -1,0 +1,317 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "CUGN Line 90",
+   "site_id": 1222,
+   "name": "CALCOFI-090-090",
+   "oceanops": {
+    "id": 1028021,
+    "ref": "TMPU3I9OU5G3L"
+   },
+   "wmo": null,
+   "programme": "OS-SIO",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-01",
+    "lat": 31.42,
+    "lon": -121.98,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  },
+  {
+   "site": "CUGN Line 90",
+   "site_id": 1222,
+   "name": "CCE1-13",
+   "oceanops": {
+    "id": 1123174,
+    "ref": "4801002_012"
+   },
+   "wmo": "4801002",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-05-09",
+    "lat": 33.4723,
+    "lon": -122.528,
+    "cruise": null,
+    "ship": "Reuben Lasker",
+    "ship_ices": "33UD"
+   },
+   "recovered": {
+    "date": "2020-06-12",
+    "cruise": null,
+    "ship": "Mv Merlin",
+    "ship_ices": null
+   },
+   "water_depth_m": -4000.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "5130",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "SP029",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6998",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "1562",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_3835",
+     "serial": "1616",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+_V2",
+     "serial": "50287",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "4599",
+     "depth_m": 19.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "6347",
+     "depth_m": 9.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "6990",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "10603",
+     "depth_m": 2223.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ECO_FLNTU",
+     "serial": "1803",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "ECO_FLNTU",
+     "serial": "1817",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "ECO_FLNTU",
+     "serial": "4590",
+     "depth_m": 19.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "10606",
+     "depth_m": 3968.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_WXT520",
+     "serial": "",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "3464",
+     "depth_m": 3967.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MAPCO2",
+     "serial": "30",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "5117",
+     "depth_m": 1002.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "7003",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEAFET",
+     "serial": "096",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "SUNA",
+     "serial": "863",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "6992",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "5958",
+     "depth_m": 29.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE63_OPTODE",
+     "serial": "2157",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OCR 500 Series Multispectral Radiometer Irradiance Cosine in Air (Es)",
+     "serial": "236",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance"
+     ]
+    }
+   ]
+  }
+ ]
+}

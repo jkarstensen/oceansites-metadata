@@ -1,0 +1,46 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "11S_13E_K1",
+   "site_id": 2722,
+   "name": "11S_13E_K1_01",
+   "oceanops": {
+    "id": 1347044,
+    "ref": "1501857"
+   },
+   "wmo": "1501857",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-07-23",
+    "lat": -10.834,
+    "lon": 13.0,
+    "cruise": "06M320130701",
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2015-10-29",
+    "cruise": "06M320151017",
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "water_depth_m": -1226.0,
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": "19398",
+     "depth_m": 505.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

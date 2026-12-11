@@ -1,0 +1,47 @@
+{
+ "site": "BARENTSEA-1",
+ "deployments": [
+  {
+   "site": "BARENTSEA-1",
+   "site_id": 109,
+   "name": "BARENTSEA-T1",
+   "oceanops": {
+    "id": 1028013,
+    "ref": "TMPWBM607P78K"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "country": "Norway",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-01",
+    "lat": 72.0,
+    "lon": 20.0
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "site": "ATLAS-B",
+ "deployments": [
+  {
+   "site": "ATLAS-B",
+   "site_id": 96,
+   "name": "ATLAS-B",
+   "oceanops": {
+    "id": 1028012,
+    "ref": "3100376"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "3100376",
+   "programme": "OS-USP",
+   "country": "Brazil",
+   "status": "data retrieved",
+   "water_depth_m": -4000.0,
+   "deployed": {
+    "date": "2013-04-20",
+    "lat": -28.49,
+    "lon": -44.02
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

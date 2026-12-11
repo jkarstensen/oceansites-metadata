@@ -1,0 +1,47 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "CM-EQCM2-83E",
+   "site_id": 137,
+   "name": "CM-EQCM2-83E",
+   "oceanops": {
+    "id": 1027937,
+    "ref": "TMPCOREDQGOOE"
+   },
+   "wmo": null,
+   "programme": "OS-NIO",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-02-14",
+    "lat": 0.0,
+    "lon": 83.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "10162",
+     "depth_m": 4410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

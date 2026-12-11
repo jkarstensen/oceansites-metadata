@@ -1,0 +1,290 @@
+{
+ "site": "T1S140W",
+ "deployments": [
+  {
+   "site": "T1S140W",
+   "site_id": 2642,
+   "name": "1S140W",
+   "oceanops": {
+    "id": 1363837,
+    "ref": "5100025"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5100025",
+   "programme": "NDBC-MB",
+   "country": "United States",
+   "status": "in water",
+   "water_depth_m": -4285.0,
+   "deployed": {
+    "date": "2026-03-23",
+    "lat": -1.0,
+    "lon": -140.0,
+    "cruise": "TA-26-05-PAC",
+    "ship": "Blue Fin",
+    "ship_ices": "331I"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "37-26743",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "198231",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "7190",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "6662",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "DRUCK_8100",
+     "serial": "12884101",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "3120",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SMP10",
+     "serial": "242860",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "KIPP_AND_ZONEN_SGR4",
+     "serial": "220176",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-10998",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11337",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11332",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11284",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11082",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11077",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11286",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11087",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-10511",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11155",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11336",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11026",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HC2-S3",
+     "serial": "20492777",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11341",
+     "depth_m": 15.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11294",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39-11142",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 25
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

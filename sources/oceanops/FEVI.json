@@ -1,0 +1,105 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "FEVI",
+   "site_id": 1621,
+   "name": "FEVI-30",
+   "oceanops": {
+    "id": 1130221,
+    "ref": "TMP-1319379908"
+   },
+   "wmo": null,
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-06-23",
+    "lat": 79.01,
+    "lon": 4.328,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -2523.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM9_TCP",
+     "serial": "",
+     "depth_m": 236.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM9_TCP",
+     "serial": "",
+     "depth_m": 2340.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM9_TCP",
+     "serial": "",
+     "depth_m": 1224.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM9_TCP",
+     "serial": "",
+     "depth_m": 2518.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 146.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 2512.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

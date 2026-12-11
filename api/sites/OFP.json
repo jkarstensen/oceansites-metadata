@@ -1,0 +1,113 @@
+{
+ "site": "OFP",
+ "deployments": [
+  {
+   "site": "OFP",
+   "site_id": 305,
+   "name": "OFP",
+   "oceanops": {
+    "id": 1028093,
+    "ref": "TMPMCBDA2PKST"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-BIOS",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4500.0,
+   "deployed": {
+    "date": "2020-08-09",
+    "lat": 31.91,
+    "lon": -64.08,
+    "ship": "Sanco Atlantic",
+    "ship_ices": "BHDW"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "6 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

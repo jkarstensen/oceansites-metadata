@@ -1,0 +1,106 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "FSC-NWS",
+   "site_id": 1026,
+   "name": "NWSE1705",
+   "oceanops": {
+    "id": 1121825,
+    "ref": "TMP-1090814183"
+   },
+   "wmo": null,
+   "programme": "OS-MSS",
+   "country": "United Kingdom",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-05-24",
+    "lat": 60.283,
+    "lon": -4.301,
+    "cruise": "0617S",
+    "ship": "Scotia",
+    "ship_ices": "748S"
+   },
+   "recovered": {
+    "date": "2017-10-08",
+    "cruise": "1417S",
+    "ship": "Scotia",
+    "ship_ices": "748S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "01644",
+     "depth_m": null,
+     "height_m": 417.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "FSC-NWS",
+   "site_id": 1026,
+   "name": "NWSE",
+   "oceanops": {
+    "id": 1121416,
+    "ref": "NWSE1810"
+   },
+   "wmo": null,
+   "programme": "OS-MSS",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "planned",
+   "deployed": {
+    "date": "2018-10-09",
+    "lat": 60.2715,
+    "lon": -4.3462,
+    "cruise": "1418S",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  },
+  {
+   "site": "FSC-NWS",
+   "site_id": 1026,
+   "name": "NWSE",
+   "oceanops": {
+    "id": 1122775,
+    "ref": "TMP1444344364"
+   },
+   "wmo": null,
+   "programme": "OS-MSS",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-10-09",
+    "lat": 60.2715,
+    "lon": -4.3462,
+    "cruise": "14185",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  }
+ ]
+}

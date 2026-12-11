@@ -1,0 +1,110 @@
+{
+ "site": "NCOR-S1",
+ "deployments": [
+  {
+   "site": "NCOR-S1",
+   "site_id": 299,
+   "name": "NCOR-S1",
+   "oceanops": {
+    "id": 1028082,
+    "ref": "TMPCSC1G2YYP1"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-JAMSTEC",
+   "country": "Japan",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-01-01",
+    "lat": 30.0,
+    "lon": 145.0
+   },
+   "recovered": {
+    "date": "2010-11-02"
+   },
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "2730",
+     "depth_m": 5890.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "NCOR-S1",
+   "site_id": 299,
+   "name": "TMP-1725636896",
+   "oceanops": {
+    "id": 1130830,
+    "ref": "TMP-1725636896"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-JAMSTEC",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -5920.0,
+   "deployed": {
+    "date": "2010-01-10",
+    "lat": 30.0,
+    "lon": 145.0
+   },
+   "recovered": {
+    "date": "2011-07-24"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

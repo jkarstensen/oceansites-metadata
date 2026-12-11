@@ -1,0 +1,146 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "NOG",
+   "site_id": 300,
+   "name": "NOG-1",
+   "oceanops": {
+    "id": 1109795,
+    "ref": "TMP207516850"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-11-05",
+    "lat": 23.77,
+    "lon": -41.1,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2014-05-19",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9477",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NOG",
+   "site_id": 300,
+   "name": "NOG-1",
+   "oceanops": {
+    "id": 1028090,
+    "ref": "TMPDSTOHWUR7H"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-05-20",
+    "lat": 23.77,
+    "lon": -41.1,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4235.0,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "7496",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7300",
+     "depth_m": 4265.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Conductivity",
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ]
+  }
+ ]
+}

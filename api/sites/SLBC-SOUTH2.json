@@ -1,0 +1,68 @@
+{
+ "site": "SLBC-SOUTH2",
+ "deployments": [
+  {
+   "site": "SLBC-SOUTH2",
+   "site_id": 2044,
+   "name": "SLBC-SOUTH2-PIES",
+   "oceanops": {
+    "id": 1145034,
+    "ref": "TMP-460070202"
+   },
+   "platform_type": "Benthic Lander",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": 4329.0,
+   "deployed": {
+    "date": "2015-12-18",
+    "lat": 4.25,
+    "lon": 80.5,
+    "cruise": "Samudrika RV Sri Lanka",
+    "ship_ices": "29IN",
+    "ship": "Investigador I"
+   },
+   "recovered": {
+    "date": "2019-11-03"
+   },
+   "instruments": [
+    {
+     "model": "URI_6.2",
+     "serial": "226",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

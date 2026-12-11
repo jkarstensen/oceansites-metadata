@@ -1,0 +1,279 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "HOT",
+   "oceanops": {
+    "id": 1028007,
+    "ref": "TMPVP8ETF6RTK"
+   },
+   "wmo": null,
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1988-10-30",
+    "lat": 22.75,
+    "lon": -158.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE9",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "ACO",
+   "oceanops": {
+    "id": 1028006,
+    "ref": "5100275"
+   },
+   "wmo": "5100275",
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "platform_type": "Benthic Lander",
+   "status": "in water",
+   "deployed": {
+    "date": "2011-06-13",
+    "lat": 22.75,
+    "lon": -158.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2011-12-16",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4800.0,
+   "instruments": [
+    {
+     "model": "OptimumAppliedSystemsEseriesHydrophone",
+     "serial": "001",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "005",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "2027",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE52-MP",
+     "serial": "006",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10149",
+     "depth_m": 4728.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "90591",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "C117",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE52-MP",
+     "serial": "005",
+     "depth_m": 4746.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "23203",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "001",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_NANO_BPR",
+     "serial": "134437",
+     "depth_m": 4748.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SI",
+     "serial": "37SI31314-2401",
+     "depth_m": 4726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": " Kahe",
+   "oceanops": {
+    "id": 1125685,
+    "ref": "TMP-1306797117"
+   },
+   "wmo": null,
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-08-01",
+    "lat": 21.3433,
+    "lon": -158.2733,
+    "cruise": null,
+    "ship": "Kilo Moana",
+    "ship_ices": "33KB"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  },
+  {
+   "site": "ALOHA",
+   "site_id": 94,
+   "name": "Kaena",
+   "oceanops": {
+    "id": 1125686,
+    "ref": "TMP-993888324"
+   },
+   "wmo": null,
+   "programme": "OS-UN_HAWAII_MANOA",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-08-05",
+    "lat": 21.8467,
+    "lon": -158.3633,
+    "cruise": null,
+    "ship": "Kilo Moana",
+    "ship_ices": "33KB"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  }
+ ]
+}

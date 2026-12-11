@@ -1,0 +1,705 @@
+{
+ "site": "53N_51W_DSOW2",
+ "deployments": [
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_01",
+   "oceanops": {
+    "id": 1131088,
+    "ref": "4801042"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3180.0,
+   "deployed": {
+    "date": "2009-05-20",
+    "lat": 53.2567,
+    "lon": -50.5633,
+    "cruise": "06M220090513",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2010-07-25",
+    "cruise": "06M320100703",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00278",
+     "depth_m": 2950.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10660",
+     "depth_m": 3053.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09816",
+     "depth_m": 2850.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12783",
+     "depth_m": 2950.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_02",
+   "oceanops": {
+    "id": 1131086,
+    "ref": "4801042_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -2774.0,
+   "deployed": {
+    "date": "2010-07-25",
+    "lat": 53.2567,
+    "lon": -50.5545,
+    "cruise": "06M320100703",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2012-05-17",
+    "cruise": "06M220120513",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10659",
+     "depth_m": 3111.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02618",
+     "depth_m": 3007.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09732",
+     "depth_m": 3005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09820",
+     "depth_m": 2851.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "34",
+     "depth_m": 2851.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_03",
+   "oceanops": {
+    "id": 1131087,
+    "ref": "4801042_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -2714.0,
+   "deployed": {
+    "date": "2012-05-18",
+    "lat": 53.2567,
+    "lon": -50.554,
+    "cruise": "06M220120513",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2014-08-10",
+    "cruise": "35HT20140806",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "61",
+     "depth_m": 2851.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "11298",
+     "depth_m": 2851.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "09941",
+     "depth_m": 3005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00940",
+     "depth_m": 3007.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10076",
+     "depth_m": 3011.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_04",
+   "oceanops": {
+    "id": 1131089,
+    "ref": "4801042_003"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3179.0,
+   "deployed": {
+    "date": "2014-08-11",
+    "lat": 53.2583,
+    "lon": -50.55,
+    "cruise": "35HT20140806",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2016-05-16",
+    "cruise": "06M220160512",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10815",
+     "depth_m": 2731.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10689",
+     "depth_m": 94.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00942",
+     "depth_m": 2742.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10635",
+     "depth_m": 3101.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "14909",
+     "depth_m": 2939.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01323",
+     "depth_m": 2954.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09322",
+     "depth_m": 3100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MOORED_PROFILER",
+     "serial": "12255",
+     "depth_m": 1338.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_05",
+   "oceanops": {
+    "id": 1131090,
+    "ref": "4801042_004"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3149.0,
+   "deployed": {
+    "date": "2016-05-20",
+    "lat": 53.2567,
+    "lon": -50.5545,
+    "cruise": "06M220160512",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2018-05-27",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10076",
+     "depth_m": 2950.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_PRES",
+     "serial": "10661",
+     "depth_m": 2709.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_PRES",
+     "serial": "10660",
+     "depth_m": 3124.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MOORED_PROFILER",
+     "serial": "12255",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10558",
+     "depth_m": 3103.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02713",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00936",
+     "depth_m": 2961.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09930",
+     "depth_m": 2698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "53N_51W_DSOW2",
+   "site_id": 541,
+   "name": "53N_51W_DSOW2_06",
+   "oceanops": {
+    "id": 1131091,
+    "ref": "4801042_005"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "4801042",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3156.0,
+   "deployed": {
+    "date": "2018-05-31",
+    "lat": 53.2567,
+    "lon": -50.5542,
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06859",
+     "depth_m": 3131.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00952",
+     "depth_m": 2971.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_PRES",
+     "serial": "10661",
+     "depth_m": 2723.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P24543-02",
+     "depth_m": 2723.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-14",
+     "depth_m": 2972.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-31",
+     "depth_m": 3131.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

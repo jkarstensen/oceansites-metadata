@@ -1,0 +1,9661 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC1",
+   "oceanops": {
+    "id": 1128653,
+    "ref": "5801017"
+   },
+   "wmo": "5801017",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-22",
+    "lat": -27.3126,
+    "lon": 153.969,
+    "cruise": null,
+    "ship": "Southern Surveyor",
+    "ship_ices": "09SS"
+   },
+   "recovered": {
+    "date": "2013-08-23",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4008",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9166",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9168",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4004",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4005",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4015",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4013",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5069 (AQD 6837)",
+     "depth_m": 990.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4010",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9165",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4011",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9167",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5070 (AQD 6829)",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4009",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4012",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4006",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4007",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4014",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16072",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2",
+   "oceanops": {
+    "id": 1128654,
+    "ref": "5801018"
+   },
+   "wmo": "5801018",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-23",
+    "lat": -27.3064,
+    "lon": 153.9921,
+    "cruise": null,
+    "ship": "Southern Surveyor",
+    "ship_ices": "09SS"
+   },
+   "recovered": {
+    "date": "2013-08-24",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4030",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9171",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9170",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4026",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9169",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4022",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4034",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4024",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4032",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5066 (AQD 9820)",
+     "depth_m": 1942.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4029",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4021",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4016",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4885 (AQD 9470)",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4869 (AQD 9496)",
+     "depth_m": 1210.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4027",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4023",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4025",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4033",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4031",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16374",
+     "depth_m": 121.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "16413",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16431",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3",
+   "oceanops": {
+    "id": 1128655,
+    "ref": "5801019"
+   },
+   "wmo": "5801019",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-24",
+    "lat": -27.2518,
+    "lon": 154.2904,
+    "cruise": null,
+    "ship": "Southern Surveyor",
+    "ship_ices": "09SS"
+   },
+   "recovered": {
+    "date": "2013-08-24",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5065 (AQD 9826)",
+     "depth_m": 1210.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4045",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9174",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9175",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9172",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9191",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4035",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4051",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5063 (AQD 9827)",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4864 (AQD 9840)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4042",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9176",
+     "depth_m": 2500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16375",
+     "depth_m": 130.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4037",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "16414",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4909 (AQD 9844)",
+     "depth_m": 4010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16432",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4046",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4050",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9173",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4047",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4052",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4053",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4888 (AQD 9842)",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4039",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4048",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4044",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4049",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4036",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4038",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4865 (AQD 9841)",
+     "depth_m": 2510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4",
+   "oceanops": {
+    "id": 1128656,
+    "ref": "5801020"
+   },
+   "wmo": "5801020",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-26",
+    "lat": -27.2086,
+    "lon": 154.6471,
+    "cruise": null,
+    "ship": "Southern Surveyor",
+    "ship_ices": "09SS"
+   },
+   "recovered": {
+    "date": "2013-08-25",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4067",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9177",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9179",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4055",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4057",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4063",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4062",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4069",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4070",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5009 (AQD 9890)",
+     "depth_m": 2510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4059",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4066",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4071",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9178",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5006 (AQD 9892)",
+     "depth_m": 4010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5008 (AQD 9889)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5011 (AQD 9870)",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4061",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4891 (AQD 9872)",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9180",
+     "depth_m": 2500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9192",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4002",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4060",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4068",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4058",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5068 (AQD 9882)",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5012 (AQD 9851)",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16429",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5061 (AQD 9891)",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4054",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC5",
+   "oceanops": {
+    "id": 1128657,
+    "ref": "5801021"
+   },
+   "wmo": "5801021",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-26",
+    "lat": -27.102,
+    "lon": 155.2993,
+    "cruise": null,
+    "ship": "Southern Surveyor",
+    "ship_ices": "09SS"
+   },
+   "recovered": {
+    "date": "2013-08-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4081",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9182",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4076",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4077",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4079",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3654 (AQD 5928)",
+     "depth_m": 4010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4908 (AQD 9897)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4083",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4087",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4074",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4073",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4082",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4078",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4080",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5064 (AQD 9894)",
+     "depth_m": 210.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4881 (AQD 9893)",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5013 (AQD 9898)",
+     "depth_m": 2800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9181",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5060 (AQD 9896)",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4072",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4075",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5007 (AQD 9895)",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4800",
+   "oceanops": {
+    "id": 1127097,
+    "ref": "5801013"
+   },
+   "wmo": "5801013",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-18",
+    "lat": -27.1083,
+    "lon": 155.2883,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-10-29",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4800.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7893",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7894",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9912",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4676",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4888",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4053",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4052",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4864 (AQD 9840)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7895",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13077",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "A3L-5175 (AQD 9964)",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11405",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4051",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4049",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4865 (AQD 9841)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9337",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4047",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4888 (AQD 9842)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13082",
+     "depth_m": 4710.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4890",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13078",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4070",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4069",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4869 (AQD 9496)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14890",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4889",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4050",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4048",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5063 (AQD 9827)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5066 (AQD 9820)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4700",
+   "oceanops": {
+    "id": 1127096,
+    "ref": "5801012"
+   },
+   "wmo": "5801012",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-19",
+    "lat": -27.2086,
+    "lon": 154.645,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-11-01",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4770.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9911",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5478 (AQD 8448)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5477 (AQD 8461)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6268",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9910",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4782",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7898",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9909",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4045",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4613",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4034",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "17055",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4063",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4035",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4881 (AQD 9893)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4885 (AQD 9470)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9908",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14345",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4887",
+     "depth_m": 4710.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4780",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4675",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4596",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4066",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4042",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5480 (AQD 8377)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9336",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9907",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4062",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5475 (AQD 8391)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4039",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4200",
+   "oceanops": {
+    "id": 1127095,
+    "ref": "5801011"
+   },
+   "wmo": "5801011",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-21",
+    "lat": -27.2391,
+    "lon": 154.291,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-11-03",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4300.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4591",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9335",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9185",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14434",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4592",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9906",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9898",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9341",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3653 (AQD 5976)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7899",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9900",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4779",
+     "depth_m": 4110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9899",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4031",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3640 (AQD 5977)",
+     "depth_m": 4100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4029",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4594",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4061",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6267",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9905",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4777",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4026",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3655 (AQD 5961)",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4033",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4030",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3639 (AQD 5975)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3638 (AQD 5971)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "17054",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4593",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "22801",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3200",
+   "oceanops": {
+    "id": 1127094,
+    "ref": "5801010"
+   },
+   "wmo": "5801010",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-22",
+    "lat": -27.2839,
+    "lon": 154.1367,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-11-06",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -3250.0,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4997",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4199",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9334",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9895",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6263",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7897",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9340",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4015",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14292",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4201",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9889",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3656 (AQD 5937)",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9882",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4022",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4999",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3637 (AQD 5943)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3641 (AQD 5938)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "17959",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "3916",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9897",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9896",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4500",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4326",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3657 (AQD 5950)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6264",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4023",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4060",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16432",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2000",
+   "oceanops": {
+    "id": 1127093,
+    "ref": "5801009"
+   },
+   "wmo": "5801009",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-23",
+    "lat": -27.3175,
+    "lon": 154.0017,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-11-10",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -2000.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9190",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9189",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4011",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4071",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3661 (AQD 5908)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3662 (AQD 5878)",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4170",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "4299",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13081",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "4300",
+     "depth_m": 1900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9333",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4197",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "1332",
+     "depth_m": 1510.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "17958",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14168",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9194",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9339",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4012",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9188",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4010",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "14253",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4169",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4059",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4013",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3654 (AQD 5928)",
+     "depth_m": 1890.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4171",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC0500",
+   "oceanops": {
+    "id": 1127092,
+    "ref": "5801008"
+   },
+   "wmo": "5801008",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-05-24",
+    "lat": -27.3291,
+    "lon": 153.8989,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2016-11-09",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -535.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9332",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9184",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4168",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9186",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "A3L-5199 (AQD 9848)",
+     "depth_m": 480.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9338",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4007",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4058",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9183",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4700",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "16414",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4005",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4003",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9187",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16431",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4800",
+   "oceanops": {
+    "id": 1128650,
+    "ref": "5801013_001"
+   },
+   "wmo": "5801013",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-10-31",
+    "lat": -27.1085,
+    "lon": 155.2886,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-04-19",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5298",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9180",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5303",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9181",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13267",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9182",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6277",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6274",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4891",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1282 (AQD 1484)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9179",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1277 (AQD 1414)",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5300",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5299",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16072",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4891 (AQD 9872)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9178",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4604 (AQD 6508)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13269",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1435 (AQD 1401)",
+     "depth_m": 2005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4677",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6278",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13088",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5302",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5301",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1278 (AQD 1490)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13268",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5304",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4995",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1281 (AQD 1502)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4700",
+   "oceanops": {
+    "id": 1128647,
+    "ref": "5801012_001"
+   },
+   "wmo": "5801012",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-11-03",
+    "lat": -27.2089,
+    "lon": 154.6451,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-04-22",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16374",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "8295",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9176",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13085",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9175",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6273",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9177",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5308",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "5721",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5307",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5007 (AQD 9895)",
+     "depth_m": 2005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4679",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5306",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5309",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4909 (AQD 9844)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5006 (AQD 9892)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4908 (AQD 9897)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4678",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4680",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6279",
+     "depth_m": 3020.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5310",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5008 (AQD 9889)",
+     "depth_m": 3020.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15022",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4781",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5009 (AQD 9890)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13266",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7900",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5325",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "14254",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5305",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4200",
+   "oceanops": {
+    "id": 1128644,
+    "ref": "5801011_001"
+   },
+   "wmo": "5801011",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-11-06",
+    "lat": -27.239,
+    "lon": 154.291,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-04-25",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7904",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13080",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14035",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13265",
+     "depth_m": 3015.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5012 (AQD 9851)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13264",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4684",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13083",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "23160",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9174",
+     "depth_m": 1090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13079",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15021",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5313",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5314",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9173",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13084",
+     "depth_m": 4100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8078",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4683",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4681",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5315",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5311",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16429",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4682",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5060 (AQD 9896)",
+     "depth_m": 3010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5013 (AQD 9898)",
+     "depth_m": 2005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6283",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5312",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5011 (AQD 9870)",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14397",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5061 (AQD 9891)",
+     "depth_m": 4100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3200",
+   "oceanops": {
+    "id": 1128641,
+    "ref": "5801010_001"
+   },
+   "wmo": "5801010",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-11-08",
+    "lat": -27.2839,
+    "lon": 154.1367,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-04-29",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4685",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13262",
+     "depth_m": 2010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6284",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5069 (AQD 6837)",
+     "depth_m": 3015.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9192",
+     "depth_m": 1090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6282",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13263",
+     "depth_m": 3020.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11402",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11400",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13087",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5320",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14462",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5317",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7759",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11403",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14034",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4688",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13086",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5318",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5064 (AQD 9894)",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5319",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4686",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5316",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8077",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17677",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "16413",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5065 (AQD 9826)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5068 (AQD 9882)",
+     "depth_m": 2005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC0500",
+   "oceanops": {
+    "id": 1128635,
+    "ref": "5801008_001"
+   },
+   "wmo": "5801008",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-11-11",
+    "lat": -27.3291,
+    "lon": 153.8988,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-05-03",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5327",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9169",
+     "depth_m": 463.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9168",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16679",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6276",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9165",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6275",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4614 (AQD 6622)",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7903",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14029",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6286",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "12474",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9167",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8075",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5326",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2000",
+   "oceanops": {
+    "id": 1128638,
+    "ref": "5801009_001"
+   },
+   "wmo": "5801009",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-11-11",
+    "lat": -27.3175,
+    "lon": 154.0017,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2018-05-02",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13259",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13261",
+     "depth_m": 1811.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5323",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5324",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "23601",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13260",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5070 (AQD 6829)",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4690",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13257",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14030",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6280",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7902",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5476 (AQD 6831)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4689",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14489",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11404",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8076",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17742",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13256",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "1331",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5321",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13258",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6285",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-5322",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-6986 (AQD-12045)",
+     "depth_m": 1810.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6281",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4800",
+   "oceanops": {
+    "id": 1128651,
+    "ref": "5801013_002"
+   },
+   "wmo": "5801013",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-04-22",
+    "lat": -27.1009,
+    "lon": 155.2968,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-09-10",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4594",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "1003",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4675",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13078",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "4300",
+     "depth_m": 2005.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4890",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5477 (AQD 8461)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15105",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9889",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13077",
+     "depth_m": 1010.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6266",
+     "depth_m": 4705.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4218 (AQD 6718)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6265",
+     "depth_m": 3205.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3997",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5478 (AQD 8448)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9900",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4034",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3996",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4889",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9910",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4779",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5480 (AQD 8377)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8522",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4676",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4033",
+     "depth_m": 1195.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4031",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14890",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3657 (AQD 5950)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3640 (AQD 5977)",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "A3L-5199 (AQD 9848)",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4700",
+   "oceanops": {
+    "id": 1128648,
+    "ref": "5801012_002"
+   },
+   "wmo": "5801012",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-04-25",
+    "lat": -27.2064,
+    "lon": 154.6415,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-09-13",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9899",
+     "depth_m": 73.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4024",
+     "depth_m": 163.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4885 (AQD 9470)",
+     "depth_m": 993.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9882",
+     "depth_m": 33.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4026",
+     "depth_m": 1188.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9186",
+     "depth_m": 293.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9194",
+     "depth_m": 4698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7899",
+     "depth_m": 1998.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4029",
+     "depth_m": 1293.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4881 (AQD 9893)",
+     "depth_m": 593.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4593",
+     "depth_m": 793.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4168",
+     "depth_m": 478.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4613",
+     "depth_m": 93.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5063 (AQD 9827)",
+     "depth_m": 1993.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9191",
+     "depth_m": 1003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5066 (AQD 9820)",
+     "depth_m": 3198.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9166",
+     "depth_m": 193.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9909",
+     "depth_m": 128.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4025",
+     "depth_m": 393.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8520",
+     "depth_m": 53.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5475 (AQD 8391)",
+     "depth_m": 4693.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14434",
+     "depth_m": 123.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "17055",
+     "depth_m": 113.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4888 (AQD 9842)",
+     "depth_m": 1493.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4592",
+     "depth_m": 343.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9193",
+     "depth_m": 603.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6272",
+     "depth_m": 3198.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8521",
+     "depth_m": 1493.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4591",
+     "depth_m": 243.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4030",
+     "depth_m": 1743.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4200",
+   "oceanops": {
+    "id": 1128645,
+    "ref": "5801011_002"
+   },
+   "wmo": "5801011",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-04-29",
+    "lat": -27.2398,
+    "lon": 154.2972,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-09-16",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9908",
+     "depth_m": 156.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "22801",
+     "depth_m": 141.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9189",
+     "depth_m": 1211.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15133",
+     "depth_m": 506.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9185",
+     "depth_m": 321.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9898",
+     "depth_m": 101.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9341",
+     "depth_m": 61.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3661 (AQD 5908)",
+     "depth_m": 1521.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9188",
+     "depth_m": 2031.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4500",
+     "depth_m": 1021.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11405",
+     "depth_m": 221.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15884",
+     "depth_m": 631.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9190",
+     "depth_m": 4206.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7898",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3995",
+     "depth_m": 1321.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8519",
+     "depth_m": 1521.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4013",
+     "depth_m": 191.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4197",
+     "depth_m": 271.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4596",
+     "depth_m": 121.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8518",
+     "depth_m": 81.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4023",
+     "depth_m": 1771.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4201",
+     "depth_m": 821.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4869 (AQD 9496)",
+     "depth_m": 4201.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4865 (AQD 9841)",
+     "depth_m": 3031.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4864 (AQD 9840)",
+     "depth_m": 2026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4015",
+     "depth_m": 421.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3656 (AQD 5937)",
+     "depth_m": 1216.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24659",
+     "depth_m": 671.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14345",
+     "depth_m": 141.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4199",
+     "depth_m": 371.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3200",
+   "oceanops": {
+    "id": 1128642,
+    "ref": "5801010_002"
+   },
+   "wmo": "5801010",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-05-02",
+    "lat": -27.2841,
+    "lon": 154.1301,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-09-20",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11401",
+     "depth_m": 188.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13082",
+     "depth_m": 1998.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8516",
+     "depth_m": 788.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3655 (AQD 5961)",
+     "depth_m": 3068.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9187",
+     "depth_m": 1178.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15883",
+     "depth_m": 598.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9907",
+     "depth_m": 123.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4326",
+     "depth_m": 338.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9897",
+     "depth_m": 68.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15132",
+     "depth_m": 473.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8436",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24475",
+     "depth_m": 638.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "3916",
+     "depth_m": 88.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4010",
+     "depth_m": 388.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9184",
+     "depth_m": 288.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9340",
+     "depth_m": 28.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4171",
+     "depth_m": 988.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7897",
+     "depth_m": 3071.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4011",
+     "depth_m": 1288.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3641 (AQD 5938)",
+     "depth_m": 1183.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8517",
+     "depth_m": 1488.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4008",
+     "depth_m": 158.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4012",
+     "depth_m": 1738.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14292",
+     "depth_m": 108.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "17959",
+     "depth_m": 108.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3653 (AQD 5976)",
+     "depth_m": 1488.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4169",
+     "depth_m": 238.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3654 (AQD 5928)",
+     "depth_m": 1993.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2000",
+   "oceanops": {
+    "id": 1128639,
+    "ref": "5801009_002"
+   },
+   "wmo": "5801009",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-05-05",
+    "lat": -27.3129,
+    "lon": 153.999,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-03-21",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8087",
+     "depth_m": 106.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4887",
+     "depth_m": 256.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15134",
+     "depth_m": 616.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4888",
+     "depth_m": 356.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13081",
+     "depth_m": 1196.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7895",
+     "depth_m": 1817.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8086",
+     "depth_m": 66.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4000",
+     "depth_m": 176.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3638 (AQD 5971)",
+     "depth_m": 1506.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9336",
+     "depth_m": 46.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15131",
+     "depth_m": 491.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8107",
+     "depth_m": 806.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4007",
+     "depth_m": 1756.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9906",
+     "depth_m": 141.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4005",
+     "depth_m": 1306.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3639 (AQD 5975)",
+     "depth_m": 1816.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9912",
+     "depth_m": 206.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24473",
+     "depth_m": 656.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9183",
+     "depth_m": 306.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16072",
+     "depth_m": 126.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "17958",
+     "depth_m": 126.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4001",
+     "depth_m": 406.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9896",
+     "depth_m": 86.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8435",
+     "depth_m": 1506.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8108",
+     "depth_m": 1006.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3637 (AQD 5943)",
+     "depth_m": 1201.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC0500",
+   "oceanops": {
+    "id": 1128636,
+    "ref": "5801008_002"
+   },
+   "wmo": "5801008",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-05-06",
+    "lat": -27.326,
+    "lon": 153.899,
+    "cruise": null,
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2019-09-24",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "1332",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9171",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9895",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9335",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4782",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "15121",
+     "depth_m": 463.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "14254",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3998",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9911",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9905",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3999",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4777",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "9788",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "A3L-5175 (AQD 9964)",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4780",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4800",
+   "oceanops": {
+    "id": 1128652,
+    "ref": "5801013_003"
+   },
+   "wmo": "5801013",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-14",
+    "lat": -27.105,
+    "lon": 155.305,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-14",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -4791.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8087",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20276",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7902",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7901",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4891",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7896",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4170",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4686",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5069 (AQD 6837)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-4777",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6275",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9168",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17742",
+     "depth_m": 410.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5012 (AQD 9851)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14029",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4683",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4909 (AQD 9844)",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20265",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-6986 (AQD-12045)",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6284",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13260",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7900",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6286",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5070 (AQD 6829)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6276",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5065 (AQD 9826)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9170",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5476 (AQD 6831)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4678",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4700",
+   "oceanops": {
+    "id": 1128649,
+    "ref": "5801012_003"
+   },
+   "wmo": "5801012",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-16",
+    "lat": -27.208,
+    "lon": 154.649,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-17",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -4779.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20264",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13269",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8086",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5061 (AQD 9891)",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17677",
+     "depth_m": 120.1,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5009 (AQD 9890)",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7894",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7759",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "17054",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13088",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20275",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9167",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13259",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11404",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3994",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5068 (AQD 9882)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8665",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4682",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6283",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4891 (AQD 9872)",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9169",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4781",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6285",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4677",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5011 (AQD 9870)",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4690",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4685",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6274",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5008 (AQD 9889)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4200",
+   "oceanops": {
+    "id": 1128646,
+    "ref": "5801011_003"
+   },
+   "wmo": "5801011",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-20",
+    "lat": -27.2506,
+    "lon": 154.298,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-20",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -4267.0,
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5013 (AQD 9898)",
+     "depth_m": 4180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6264",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13086",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16374",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9336",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13264",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5006 (AQD 9892)",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16429",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "5721",
+     "depth_m": 4180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5060 (AQD 9896)",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5007 (AQD 9895)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4684",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6282",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13258",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8664",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3991",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7893",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20263",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9181",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9896",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4681",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20274",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20270",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3992",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9192",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "23601",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4689",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5064 (AQD 9894)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3200",
+   "oceanops": {
+    "id": 1128643,
+    "ref": "5801010_003"
+   },
+   "wmo": "5801010",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-23",
+    "lat": -27.284,
+    "lon": 154.136,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-24",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -3185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6263",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4888 (AQD 9842)",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20273",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13262",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8663",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14462",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "23160",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-5475 (AQD 8391)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7904",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3990",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13085",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6268",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20262",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9180",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20269",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3989",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4885 (AQD 9470)",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4688",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "8295",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9906",
+     "depth_m": 3080.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6281",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "16072",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13257",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4680",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4881 (AQD 9893)",
+     "depth_m": 3080.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6278",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2000",
+   "oceanops": {
+    "id": 1128640,
+    "ref": "5801009_003"
+   },
+   "wmo": "5801009",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-26",
+    "lat": -27.314,
+    "lon": 153.999,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-27",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -1905.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13261",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3987",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9179",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14034",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14397",
+     "depth_m": 650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3655 (AQD 5961)",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13079",
+     "depth_m": 610.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9194",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6280",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6277",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "13256",
+     "depth_m": 485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20268",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6279",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8078",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20271",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3864",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4614 (AQD 6622)",
+     "depth_m": 1810.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "4299",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14168",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4679",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-4604 (AQD 6508)",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "17958",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "7903",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC0500",
+   "oceanops": {
+    "id": 1128637,
+    "ref": "5801008_003"
+   },
+   "wmo": "5801008",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-27",
+    "lat": -27.329,
+    "lon": 153.9,
+    "cruise": "in2019_v05",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2021-05-28",
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "water_depth_m": -545.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6267",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9165",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9181",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20277",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-1278 (AQD 1490)",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "20266",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8076",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9189",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8075",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "12474",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16431",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39plus",
+     "serial": "39p-8077",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14030",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4800",
+   "oceanops": {
+    "id": 1140170,
+    "ref": "5801013_004"
+   },
+   "wmo": "5801013",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-05-17",
+    "lat": -27.1026,
+    "lon": 155.306,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4796.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22650",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8435",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16679",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8519",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13087",
+     "depth_m": 4717.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9341",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-5323",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15883",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9187",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9174",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9964",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1502",
+     "depth_m": 4717.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4171",
+     "depth_m": 246.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5908",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5975",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "23200",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14489",
+     "depth_m": 240.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22596",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4168",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5928",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13081",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8108",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13082",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "1331",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "16432",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5878",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4675",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "6272",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9827",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4591",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5937",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8448",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4500",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9889",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4700",
+   "oceanops": {
+    "id": 1140169,
+    "ref": "5801012_004"
+   },
+   "wmo": "5801012",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-05-20",
+    "lat": -27.2015,
+    "lon": 154.639,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4779.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15021",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-5318",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8518",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "6273",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13078",
+     "depth_m": 4704.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9340",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4592",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13268",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9173",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22595",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15134",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8377",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4890",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9908",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4613",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "9134",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4326",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5971",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9882",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13084",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9840",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "1332",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14434",
+     "depth_m": 240.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4169",
+     "depth_m": 246.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9820",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4676",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22649",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1484",
+     "depth_m": 4704.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "3758",
+     "depth_m": 1050.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_BROADBAND_150",
+     "serial": "24667",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC4200",
+   "oceanops": {
+    "id": 1140168,
+    "ref": "5801011_004"
+   },
+   "wmo": "5801011",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-05-24",
+    "lat": -27.2478,
+    "lon": 154.286,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4244.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9190",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15121",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22594",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9193",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9171",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9183",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-5297",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-5314",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5950",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6718",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14345",
+     "depth_m": 240.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8690",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9841",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13083",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13267",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22648",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9907",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "9133",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9337",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4201",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8517",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9191",
+     "depth_m": 4193.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24475",
+     "depth_m": 1050.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4889",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_BROADBAND_150",
+     "serial": "22801",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "14035",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9898",
+     "depth_m": 246.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15133",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1414",
+     "depth_m": 4193.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9848",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC3200",
+   "oceanops": {
+    "id": 1140167,
+    "ref": "5801010_004"
+   },
+   "wmo": "5801010",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-05-27",
+    "lat": -27.2811,
+    "lon": 154.135,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -3287.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22593",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9166",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8522",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24473",
+     "depth_m": 1050.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22647",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4888",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_BROADBAND_150",
+     "serial": "17959",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9182",
+     "depth_m": 3094.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11402",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13265",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9188",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5977",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-4034",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-4033",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9905",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9335",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13080",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9897",
+     "depth_m": 246.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8516",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1401",
+     "depth_m": 3094.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9496",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9186",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13266",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5943",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14292",
+     "depth_m": 240.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15131",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4594",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4199",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC0500",
+   "oceanops": {
+    "id": 1140165,
+    "ref": "5801008_004"
+   },
+   "wmo": "5801008",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-06-01",
+    "lat": -27.3256,
+    "lon": 153.9,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -547.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9175",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9911",
+     "depth_m": 477.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15105",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "14254",
+     "depth_m": 440.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4779",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15884",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4780",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4777",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "13263",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22652",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9184",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "9788",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22597",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9899",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9190",
+     "depth_m": 477.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "IMOS-EAC",
+   "site_id": 159,
+   "name": "IMOS-EAC2000",
+   "oceanops": {
+    "id": 1140166,
+    "ref": "5801009_004"
+   },
+   "wmo": "5801009",
+   "programme": "OS-CSIRO",
+   "country": "Australia",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-06-02",
+    "lat": -27.3126,
+    "lon": 154.002,
+    "cruise": "in2021_v03",
+    "ship": "Investigator",
+    "ship_ices": "096U"
+   },
+   "recovered": {
+    "date": "2022-07-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1898.0,
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5938",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11405",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "4887",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "23198",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9185",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15022",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9900",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4596",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9333",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15132",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9895",
+     "depth_m": 246.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8520",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22599",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22645",
+     "depth_m": 1824.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9176",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-4031",
+     "depth_m": 1750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14890",
+     "depth_m": 1050.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11401",
+     "depth_m": 460.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_P",
+     "serial": "8436",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "22646",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8461",
+     "depth_m": 1824.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4197",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "T-4030",
+     "depth_m": 1300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "5976",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_BROADBAND_150",
+     "serial": "16413",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "24659",
+     "depth_m": 240.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

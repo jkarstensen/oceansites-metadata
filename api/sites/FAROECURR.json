@@ -1,0 +1,5335 @@
+{
+ "site": "FAROECURR",
+ "deployments": [
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_01",
+   "oceanops": {
+    "id": 1130090,
+    "ref": "6801005"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -962.0,
+   "deployed": {
+    "date": "1994-10-22",
+    "lat": 62.9182,
+    "lon": -6.0772,
+    "cruise": "9484",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1995-02-17",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1287",
+     "depth_m": 654.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NC_01",
+   "oceanops": {
+    "id": 1132135,
+    "ref": "TMP1582481010"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1730.0,
+   "deployed": {
+    "date": "1994-10-22",
+    "lat": 63.27,
+    "lon": -6.11,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1995-02-17"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1285",
+     "depth_m": null,
+     "height_m": 616.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_01",
+   "oceanops": {
+    "id": 1132115,
+    "ref": "TMP-1340401494"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -302.0,
+   "deployed": {
+    "date": "1996-01-24",
+    "lat": 62.71,
+    "lon": -6.09
+   },
+   "recovered": {
+    "date": "1996-05-26"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 301.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_02",
+   "oceanops": {
+    "id": 1132116,
+    "ref": "TMP-427286888"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -292.0,
+   "deployed": {
+    "date": "1996-06-16",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "1997-05-22"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 291.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NC_02",
+   "oceanops": {
+    "id": 1132136,
+    "ref": "TMP-328412618"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1731.0,
+   "deployed": {
+    "date": "1996-06-16",
+    "lat": 63.27,
+    "lon": -6.11,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1997-05-22"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1285",
+     "depth_m": 640.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_02",
+   "oceanops": {
+    "id": 1130091,
+    "ref": "6801005_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -907.0,
+   "deployed": {
+    "date": "1997-06-13",
+    "lat": 62.9136,
+    "lon": -6.0826,
+    "cruise": "9748",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1998-06-13",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1284",
+     "depth_m": 659.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NC_03",
+   "oceanops": {
+    "id": 1132137,
+    "ref": "TMP1739613305"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1733.0,
+   "deployed": {
+    "date": "1997-06-13",
+    "lat": 63.27,
+    "lon": -6.11,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1998-06-13"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1285",
+     "depth_m": 659.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_03",
+   "oceanops": {
+    "id": 1132117,
+    "ref": "TMP1405853517"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -300.0,
+   "deployed": {
+    "date": "1997-06-14",
+    "lat": 62.71,
+    "lon": -6.09
+   },
+   "recovered": {
+    "date": "1998-06-09"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 299.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NWNA",
+   "oceanops": {
+    "id": 1027991,
+    "ref": "TMP8BY3M1STP9"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1997-06-15",
+    "lat": 62.7,
+    "lon": -6.1
+   },
+   "recovered": {
+    "date": "2014-06-05",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-ND_01",
+   "oceanops": {
+    "id": 1132140,
+    "ref": "TMP-769053195"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1283.0,
+   "deployed": {
+    "date": "1997-11-11",
+    "lat": 62.96,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1998-06-13"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1245",
+     "depth_m": 670.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_03",
+   "oceanops": {
+    "id": 1130092,
+    "ref": "6801005_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -961.0,
+   "deployed": {
+    "date": "1998-07-04",
+    "lat": 62.919,
+    "lon": -6.0758,
+    "cruise": "9848",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1999-06-19",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1245",
+     "depth_m": 708.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NC_04",
+   "oceanops": {
+    "id": 1132138,
+    "ref": "TMP138100500"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1728.0,
+   "deployed": {
+    "date": "1998-07-05",
+    "lat": 63.27,
+    "lon": -6.1,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1999-06-19"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 655.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_04",
+   "oceanops": {
+    "id": 1132118,
+    "ref": "TMP1196997142"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -297.0,
+   "deployed": {
+    "date": "1998-07-07",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "1999-07-02"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 296.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_05",
+   "oceanops": {
+    "id": 1132119,
+    "ref": "TMP20069769"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -295.0,
+   "deployed": {
+    "date": "1999-07-02",
+    "lat": 62.7,
+    "lon": -6.06
+   },
+   "recovered": {
+    "date": "2000-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 294.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_04",
+   "oceanops": {
+    "id": 1130093,
+    "ref": "6801005_003"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -947.0,
+   "deployed": {
+    "date": "1999-07-02",
+    "lat": 62.9169,
+    "lon": -6.0875,
+    "cruise": "9948",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "1999-07-07"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 705.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NC_05",
+   "oceanops": {
+    "id": 1132139,
+    "ref": "TMP-1991170902"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1740.0,
+   "deployed": {
+    "date": "1999-07-02",
+    "lat": 63.27,
+    "lon": -6.11,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2000-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": 667.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_05",
+   "oceanops": {
+    "id": 1130094,
+    "ref": "6801005_004"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -957.0,
+   "deployed": {
+    "date": "1999-08-20",
+    "lat": 62.9189,
+    "lon": -6.0842,
+    "cruise": "9956",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2000-06-16",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 715.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_01",
+   "oceanops": {
+    "id": 1132141,
+    "ref": "TMP-101128735"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -456.0,
+   "deployed": {
+    "date": "2000-07-06",
+    "lat": 62.79,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2001-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 455.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_06",
+   "oceanops": {
+    "id": 1132120,
+    "ref": "TMP-142841628"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -297.0,
+   "deployed": {
+    "date": "2000-07-07",
+    "lat": 62.7,
+    "lon": -6.07
+   },
+   "recovered": {
+    "date": "2001-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 296.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_06",
+   "oceanops": {
+    "id": 1130095,
+    "ref": "6801005_005"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -954.0,
+   "deployed": {
+    "date": "2000-07-07",
+    "lat": 62.9184,
+    "lon": -6.0837,
+    "cruise": "0048",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2001-06-16",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 712.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NF_01",
+   "oceanops": {
+    "id": 1132149,
+    "ref": "TMP1773322143"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -697.0,
+   "deployed": {
+    "date": "2000-07-07",
+    "lat": 62.88,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2001-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1285",
+     "depth_m": 689.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_01",
+   "oceanops": {
+    "id": 1132150,
+    "ref": "TMP1317574720"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1816.0,
+   "deployed": {
+    "date": "2000-07-07",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2001-06-16"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": 643.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_07",
+   "oceanops": {
+    "id": 1132121,
+    "ref": "TMP-854412064"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -298.0,
+   "deployed": {
+    "date": "2001-07-06",
+    "lat": 62.7,
+    "lon": -6.07
+   },
+   "recovered": {
+    "date": "2002-06-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 297.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_07",
+   "oceanops": {
+    "id": 1130096,
+    "ref": "6801005_006"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -980.0,
+   "deployed": {
+    "date": "2001-07-06",
+    "lat": 62.9236,
+    "lon": -6.0836,
+    "cruise": "0148",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2002-06-15",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 738.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_02",
+   "oceanops": {
+    "id": 1132151,
+    "ref": "TMP-1981977198"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1811.0,
+   "deployed": {
+    "date": "2001-07-06",
+    "lat": 63.11,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2002-06-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 638.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_08",
+   "oceanops": {
+    "id": 1132122,
+    "ref": "TMP-1164534754"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -301.0,
+   "deployed": {
+    "date": "2002-07-05",
+    "lat": 62.7,
+    "lon": -6.07
+   },
+   "recovered": {
+    "date": "2003-06-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 300.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_08",
+   "oceanops": {
+    "id": 1130097,
+    "ref": "6801005_007"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -981.0,
+   "deployed": {
+    "date": "2002-07-05",
+    "lat": 62.9213,
+    "lon": -6.0856,
+    "cruise": "0248",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2003-06-14",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 739.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_03",
+   "oceanops": {
+    "id": 1132152,
+    "ref": "TMP567672105"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1801.0,
+   "deployed": {
+    "date": "2002-07-05",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2003-06-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 628.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_09",
+   "oceanops": {
+    "id": 1132123,
+    "ref": "TMP-148912795"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -294.0,
+   "deployed": {
+    "date": "2003-07-04",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2004-06-11"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 293.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_09",
+   "oceanops": {
+    "id": 1130098,
+    "ref": "6801005_008"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -955.0,
+   "deployed": {
+    "date": "2003-07-05",
+    "lat": 62.9179,
+    "lon": -6.0853,
+    "cruise": "0348",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2004-06-11",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 701.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_04",
+   "oceanops": {
+    "id": 1132153,
+    "ref": "TMP1288933936"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1799.0,
+   "deployed": {
+    "date": "2003-07-05",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2004-06-11"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 626.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_10",
+   "oceanops": {
+    "id": 1132124,
+    "ref": "TMP579569644"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -293.0,
+   "deployed": {
+    "date": "2004-07-02",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2005-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 292.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_10",
+   "oceanops": {
+    "id": 1130099,
+    "ref": "6801005_009"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -987.0,
+   "deployed": {
+    "date": "2004-07-02",
+    "lat": 62.9207,
+    "lon": -6.0818,
+    "cruise": "0448",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2005-05-20",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 733.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_02",
+   "oceanops": {
+    "id": 1132142,
+    "ref": "TMP171817435"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -455.0,
+   "deployed": {
+    "date": "2004-07-02",
+    "lat": 62.79,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2005-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 454.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_05",
+   "oceanops": {
+    "id": 1132154,
+    "ref": "TMP111416785"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1798.0,
+   "deployed": {
+    "date": "2004-07-02",
+    "lat": 63.1,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2005-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 624.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_11",
+   "oceanops": {
+    "id": 1132125,
+    "ref": "TMP-525085139"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -303.0,
+   "deployed": {
+    "date": "2005-06-11",
+    "lat": 62.7,
+    "lon": -6.07
+   },
+   "recovered": {
+    "date": "2006-05-23"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 302.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_11",
+   "oceanops": {
+    "id": 1130100,
+    "ref": "6801005_010"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -956.0,
+   "deployed": {
+    "date": "2005-06-11",
+    "lat": 62.9172,
+    "lon": -6.0837,
+    "cruise": "0544",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2006-01-27"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 702.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_03",
+   "oceanops": {
+    "id": 1132143,
+    "ref": "TMP1765315432"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -456.0,
+   "deployed": {
+    "date": "2005-06-11",
+    "lat": 62.79,
+    "lon": -6.07,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2006-05-23"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 455.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_06",
+   "oceanops": {
+    "id": 1132155,
+    "ref": "TMP-1645106862"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1803.0,
+   "deployed": {
+    "date": "2005-06-11",
+    "lat": 63.11,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2006-05-22"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 629.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_12",
+   "oceanops": {
+    "id": 1130101,
+    "ref": "6801005_011"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -942.0,
+   "deployed": {
+    "date": "2006-02-16",
+    "lat": 62.9158,
+    "lon": -6.0838,
+    "cruise": "0608",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2006-05-22",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 688.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_12",
+   "oceanops": {
+    "id": 1132126,
+    "ref": "TMP-730435393"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -304.0,
+   "deployed": {
+    "date": "2006-06-09",
+    "lat": 62.71,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2007-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 303.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_13",
+   "oceanops": {
+    "id": 1130102,
+    "ref": "6801005_012"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -958.0,
+   "deployed": {
+    "date": "2006-06-09",
+    "lat": 62.9167,
+    "lon": -6.0826,
+    "cruise": "0644",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2007-05-18",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 704.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_04",
+   "oceanops": {
+    "id": 1132144,
+    "ref": "TMP-333636229"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -462.0,
+   "deployed": {
+    "date": "2006-06-09",
+    "lat": 62.8,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2007-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 461.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_07",
+   "oceanops": {
+    "id": 1132156,
+    "ref": "TMP1560860353"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1808.0,
+   "deployed": {
+    "date": "2006-06-09",
+    "lat": 63.1,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2007-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 640.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_13",
+   "oceanops": {
+    "id": 1132127,
+    "ref": "TMP1051134010"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -303.0,
+   "deployed": {
+    "date": "2007-06-08",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2008-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 302.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_14",
+   "oceanops": {
+    "id": 1130103,
+    "ref": "6801005_013"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -955.0,
+   "deployed": {
+    "date": "2007-06-08",
+    "lat": 62.7034,
+    "lon": -6.0785,
+    "cruise": "0744",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2008-05-18",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 701.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_05",
+   "oceanops": {
+    "id": 1132145,
+    "ref": "TMP-1748822704"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -450.0,
+   "deployed": {
+    "date": "2007-06-08",
+    "lat": 62.79,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2008-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 449.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_08",
+   "oceanops": {
+    "id": 1132157,
+    "ref": "TMP-263476757"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1804.0,
+   "deployed": {
+    "date": "2007-06-08",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2008-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 636.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_14",
+   "oceanops": {
+    "id": 1132128,
+    "ref": "TMP-1518469004"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -296.0,
+   "deployed": {
+    "date": "2008-06-05",
+    "lat": 62.7,
+    "lon": -6.09
+   },
+   "recovered": {
+    "date": "2009-05-15"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 295.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_15",
+   "oceanops": {
+    "id": 1130104,
+    "ref": "6801005_014"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -953.0,
+   "deployed": {
+    "date": "2008-06-06",
+    "lat": 62.9181,
+    "lon": -6.0863,
+    "cruise": "0836",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2009-05-15",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 699.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_06",
+   "oceanops": {
+    "id": 1132146,
+    "ref": "TMP389320803"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -457.0,
+   "deployed": {
+    "date": "2008-06-06",
+    "lat": 62.79,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2009-05-15"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 456.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_09",
+   "oceanops": {
+    "id": 1132158,
+    "ref": "TMP-166799148"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1796.0,
+   "deployed": {
+    "date": "2008-06-06",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2009-05-15"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 628.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_15",
+   "oceanops": {
+    "id": 1132129,
+    "ref": "TMP156443591"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -301.0,
+   "deployed": {
+    "date": "2009-06-05",
+    "lat": 62.7,
+    "lon": -6.09
+   },
+   "recovered": {
+    "date": "2010-05-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 300.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_16",
+   "oceanops": {
+    "id": 1130105,
+    "ref": "6801005_015"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -959.0,
+   "deployed": {
+    "date": "2009-06-05",
+    "lat": 62.9174,
+    "lon": -6.0856,
+    "cruise": "0944",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2010-05-14",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 705.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_07",
+   "oceanops": {
+    "id": 1132147,
+    "ref": "TMP736340663"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -455.0,
+   "deployed": {
+    "date": "2009-06-05",
+    "lat": 62.79,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2010-05-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 454.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_10",
+   "oceanops": {
+    "id": 1132159,
+    "ref": "TMP562929745"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1810.0,
+   "deployed": {
+    "date": "2009-06-05",
+    "lat": 63.11,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2010-05-14"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": 642.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_16",
+   "oceanops": {
+    "id": 1132130,
+    "ref": "TMP107183295"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -298.0,
+   "deployed": {
+    "date": "2010-06-04",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2011-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 297.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_17",
+   "oceanops": {
+    "id": 1130106,
+    "ref": "6801005_016"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -961.0,
+   "deployed": {
+    "date": "2010-06-04",
+    "lat": 62.914,
+    "lon": -6.0816,
+    "cruise": "1020",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2011-05-20",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 707.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NE_08",
+   "oceanops": {
+    "id": 1132148,
+    "ref": "TMP-8810168"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -456.0,
+   "deployed": {
+    "date": "2010-06-04",
+    "lat": 62.79,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2011-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1244",
+     "depth_m": null,
+     "height_m": 455.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_11",
+   "oceanops": {
+    "id": 1132160,
+    "ref": "TMP-1046677202"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1796.0,
+   "deployed": {
+    "date": "2010-06-04",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2011-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": null,
+     "height_m": 628.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_17",
+   "oceanops": {
+    "id": 1132131,
+    "ref": "TMP671688441"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -298.0,
+   "deployed": {
+    "date": "2011-06-10",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2012-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 297.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_18",
+   "oceanops": {
+    "id": 1130107,
+    "ref": "6801005_017"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -951.0,
+   "deployed": {
+    "date": "2011-06-10",
+    "lat": 62.9159,
+    "lon": -6.0833,
+    "cruise": "1122",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2012-05-20",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_12",
+   "oceanops": {
+    "id": 1132161,
+    "ref": "TMP548234375"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1813.0,
+   "deployed": {
+    "date": "2011-06-10",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2012-05-20"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1292",
+     "depth_m": 645.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_18",
+   "oceanops": {
+    "id": 1132132,
+    "ref": "TMP-649284856"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -300.0,
+   "deployed": {
+    "date": "2012-06-07",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2013-05-17"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 299.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_19",
+   "oceanops": {
+    "id": 1130108,
+    "ref": "6801005_018"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -961.0,
+   "deployed": {
+    "date": "2012-06-08",
+    "lat": 62.9188,
+    "lon": -6.0796,
+    "cruise": "1224",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2013-05-17",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 707.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_19",
+   "oceanops": {
+    "id": 1132133,
+    "ref": "TMP453420466"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -300.0,
+   "deployed": {
+    "date": "2013-06-09",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2014-05-15"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 299.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_20",
+   "oceanops": {
+    "id": 1130109,
+    "ref": "6801005_019"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -964.0,
+   "deployed": {
+    "date": "2013-06-09",
+    "lat": 62.9161,
+    "lon": -6.0822,
+    "cruise": "1326",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2014-05-15",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 710.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_13",
+   "oceanops": {
+    "id": 1132162,
+    "ref": "TMP582983244"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1808.0,
+   "deployed": {
+    "date": "2013-06-09",
+    "lat": 63.1,
+    "lon": -6.1,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2014-05-15"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1644",
+     "depth_m": 640.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NA_20",
+   "oceanops": {
+    "id": 1132134,
+    "ref": "TMP1168314615"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -300.0,
+   "deployed": {
+    "date": "2014-06-05",
+    "lat": 62.7,
+    "lon": -6.08
+   },
+   "recovered": {
+    "date": "2015-05-25"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 299.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_21",
+   "oceanops": {
+    "id": 1130110,
+    "ref": "6801005_020"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -958.0,
+   "deployed": {
+    "date": "2014-06-05",
+    "lat": 62.9137,
+    "lon": -6.0834,
+    "cruise": "1422",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2015-05-25",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 705.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NG_14",
+   "oceanops": {
+    "id": 1132163,
+    "ref": "TMP954005733"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1802.0,
+   "deployed": {
+    "date": "2014-06-06",
+    "lat": 63.1,
+    "lon": -6.08,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2015-05-25"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1644",
+     "depth_m": null,
+     "height_m": 634.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NT_01",
+   "oceanops": {
+    "id": 1119476,
+    "ref": "TMP873481036"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-10-18",
+    "lat": 62.8,
+    "lon": -6.1,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "6787",
+     "depth_m": 450.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_22",
+   "oceanops": {
+    "id": 1130111,
+    "ref": "6801005_021"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -947.0,
+   "deployed": {
+    "date": "2015-06-14",
+    "lat": 62.9162,
+    "lon": -6.0838,
+    "cruise": "1524",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2016-05-19",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1644",
+     "depth_m": 693.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NH_01",
+   "oceanops": {
+    "id": 1132164,
+    "ref": "TMP-390020343"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -1802.0,
+   "deployed": {
+    "date": "2015-06-14",
+    "lat": 63.5,
+    "lon": -6.07,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2016-05-19"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": null,
+     "height_m": 634.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_23",
+   "oceanops": {
+    "id": 1130112,
+    "ref": "6801005_022"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -968.0,
+   "deployed": {
+    "date": "2016-05-19",
+    "lat": 62.917,
+    "lon": -6.0825,
+    "cruise": "1620",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2017-05-22",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1644",
+     "depth_m": 714.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_24",
+   "oceanops": {
+    "id": 1130113,
+    "ref": "6801005_023"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -961.0,
+   "deployed": {
+    "date": "2017-06-09",
+    "lat": 62.9195,
+    "lon": -6.0818,
+    "cruise": "1726",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2018-05-18",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_PRES",
+     "serial": "6094",
+     "depth_m": 711.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1577",
+     "depth_m": 710.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NI_01",
+   "oceanops": {
+    "id": 1132165,
+    "ref": "TMP707570842"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -156.0,
+   "deployed": {
+    "date": "2017-06-09",
+    "lat": 62.58,
+    "lon": -6.09,
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2018-05-18"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": 155.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_25",
+   "oceanops": {
+    "id": 1130114,
+    "ref": "6801005_024"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -961.0,
+   "deployed": {
+    "date": "2018-06-16",
+    "lat": 62.9188,
+    "lon": -6.0814,
+    "cruise": "1828",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2019-05-17",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_PRES",
+     "serial": "6094",
+     "depth_m": 710.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "1644",
+     "depth_m": 708.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_26",
+   "oceanops": {
+    "id": 1027990,
+    "ref": "6801005_025"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -950.0,
+   "deployed": {
+    "date": "2019-06-08",
+    "lat": 62.9154,
+    "lon": -6.0873,
+    "cruise": "1924",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2020-05-25",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "06504",
+     "depth_m": 702.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_27",
+   "oceanops": {
+    "id": 1130115,
+    "ref": "6801005_026"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -965.0,
+   "deployed": {
+    "date": "2020-06-14",
+    "lat": 62.9164,
+    "lon": -6.0837,
+    "cruise": "2024",
+    "ship": "Magnus Heinason",
+    "ship_ices": "26MH"
+   },
+   "recovered": {
+    "date": "2021-05-20",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 715.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "06504",
+     "depth_m": 717.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_28",
+   "oceanops": {
+    "id": 1140337,
+    "ref": "6801005_027"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -963.0,
+   "deployed": {
+    "date": "2021-06-14",
+    "lat": 62.9206,
+    "lon": -6.0632,
+    "cruise": "2126",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "recovered": {
+    "date": "2022-05-16",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "06504",
+     "depth_m": 715.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 713.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_29",
+   "oceanops": {
+    "id": 1153407,
+    "ref": "6801005_028"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -963.0,
+   "deployed": {
+    "date": "2022-09-01",
+    "lat": 62.9165,
+    "lon": -6.0856,
+    "cruise": "2238",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "recovered": {
+    "date": "2023-05-18",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 713.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "06504",
+     "depth_m": 715.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_30",
+   "oceanops": {
+    "id": 1153406,
+    "ref": "6801005_029"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -964.0,
+   "deployed": {
+    "date": "2023-06-12",
+    "lat": 62.9163,
+    "lon": -6.0855,
+    "cruise": "2328",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "recovered": {
+    "date": "2024-05-16",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 714.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "FAROECURR",
+   "site_id": 822,
+   "name": "FAROECURR-NB_31",
+   "oceanops": {
+    "id": 1211437,
+    "ref": "6801005_030"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "6801005",
+   "programme": "OS-HAV-FAROE",
+   "country": "Denmark",
+   "status": "data retrieved",
+   "water_depth_m": -965.0,
+   "deployed": {
+    "date": "2024-06-10",
+    "lat": 62.916,
+    "lon": -6.0828,
+    "cruise": "2424",
+    "ship": "Jakup Sverri",
+    "ship_ices": "FORS"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "Star-Oddi Starmon-TD",
+     "serial": "D0311",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "19518",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "site": "R16S80.5E",
+ "deployments": [
+  {
+   "site": "R16S80.5E",
+   "site_id": 511,
+   "name": "R16S80.5E",
+   "oceanops": {
+    "id": 504629,
+    "ref": "5600053"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5600053",
+   "programme": "TAO_RAMA_US-INDIA",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-06-01",
+    "lat": -16.01,
+    "lon": 80.46
+   },
+   "recovered": {
+    "date": "2017-01-18"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface salinity",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

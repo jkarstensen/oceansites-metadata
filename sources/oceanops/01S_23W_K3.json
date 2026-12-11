@@ -1,0 +1,309 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "01S_23W_K3",
+   "site_id": 1428,
+   "name": "01S_23W_K3_01",
+   "oceanops": {
+    "id": 1131226,
+    "ref": "3801013"
+   },
+   "wmo": "3801013",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-06-18",
+    "lat": -0.75,
+    "lon": -23.0,
+    "cruise": "06M320060606",
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2008-03-04",
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "water_depth_m": -3700.0,
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "22",
+     "depth_m": 47.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00922",
+     "depth_m": 83.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00936",
+     "depth_m": 205.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "00267",
+     "depth_m": 307.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09816",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09819",
+     "depth_m": 702.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "27",
+     "depth_m": 307.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "145",
+     "depth_m": 857.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00925",
+     "depth_m": 144.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09349",
+     "depth_m": 558.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "01S_23W_K3",
+   "site_id": 1428,
+   "name": "01S_23W_K3_02",
+   "oceanops": {
+    "id": 1131228,
+    "ref": "3801013_001"
+   },
+   "wmo": "3801013",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-03-04",
+    "lat": -0.749,
+    "lon": -22.995,
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2009-11-06",
+    "cruise": null,
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "water_depth_m": -3670.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02250",
+     "depth_m": 144.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "46",
+     "depth_m": 295.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09933",
+     "depth_m": 698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "329",
+     "depth_m": 853.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "03173",
+     "depth_m": 553.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01269",
+     "depth_m": 96.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "68",
+     "depth_m": 62.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09833",
+     "depth_m": 997.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "01S_23W_K3",
+   "site_id": 1428,
+   "name": "01S_23W_K3_03",
+   "oceanops": {
+    "id": 1131227,
+    "ref": "3801013_002"
+   },
+   "wmo": "3801013",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-11-12",
+    "lat": -0.7492,
+    "lon": -22.9957,
+    "cruise": null,
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2011-06-02",
+    "cruise": "06M220110511",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -3674.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09818",
+     "depth_m": 690.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "WHOI_MOORED_PROFILER",
+     "serial": "106",
+     "depth_m": 1496.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "299",
+     "depth_m": 845.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "12538",
+     "depth_m": 545.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

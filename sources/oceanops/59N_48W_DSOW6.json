@@ -1,0 +1,77 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "59N_48W_DSOW6",
+   "site_id": 1437,
+   "name": "59N_48W_DSOW6_01",
+   "oceanops": {
+    "id": 1131109,
+    "ref": "4801046"
+   },
+   "wmo": "4801046",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-06-10",
+    "lat": 58.7333,
+    "lon": -48.1668,
+    "cruise": null,
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -3348.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10635",
+     "depth_m": 2818.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000_IM",
+     "serial": "P26209-11",
+     "depth_m": 2819.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-15",
+     "depth_m": 3324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10689",
+     "depth_m": 3323.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ]
+  }
+ ]
+}

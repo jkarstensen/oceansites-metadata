@@ -1,0 +1,95 @@
+{
+ "site": "OCEANS",
+ "deployments": [
+  {
+   "site": "OCEANS",
+   "site_id": 1806,
+   "name": "OCEANS_01",
+   "oceanops": {
+    "id": 1132959,
+    "ref": "TMP537352035"
+   },
+   "platform_type": "Subsea Cable Observing System",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -20.0,
+   "deployed": {
+    "date": "2014-08-12",
+    "lat": 34.6833,
+    "lon": 139.445
+   },
+   "recovered": {
+    "date": "2015-01-09"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OCEANS",
+   "site_id": 1806,
+   "name": "OCEANS_02",
+   "oceanops": {
+    "id": 1132960,
+    "ref": "TMP-1241878689"
+   },
+   "platform_type": "Subsea Cable Observing System",
+   "country": "Japan",
+   "status": "data retrieved",
+   "water_depth_m": -20.0,
+   "deployed": {
+    "date": "2015-09-05",
+    "lat": 34.6833,
+    "lon": 139.445
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

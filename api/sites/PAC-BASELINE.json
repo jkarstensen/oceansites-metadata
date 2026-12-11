@@ -1,0 +1,58 @@
+{
+ "site": "PAC-BASELINE",
+ "deployments": [
+  {
+   "site": "PAC-BASELINE",
+   "site_id": 314,
+   "name": "PAC-BASELINE",
+   "oceanops": {
+    "id": 1028101,
+    "ref": "TMPB7F64E29W9"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-MNR",
+   "country": "China",
+   "status": "in water",
+   "deployed": {
+    "lat": 17.29,
+    "lon": 150.65
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 2800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment date",
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

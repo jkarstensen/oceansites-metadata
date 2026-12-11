@@ -1,0 +1,1016 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_1",
+   "oceanops": {
+    "id": 1126159,
+    "ref": "2300492"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-03-20",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Mar_2011",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2011-12-11",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEATEX_MRU",
+     "serial": "5947",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "60637134",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "F4130019",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "771732.0013",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D613",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_2",
+   "oceanops": {
+    "id": 1126160,
+    "ref": "2300492_001"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-12-12",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Dec_2011",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2012-09-19",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "780199.001",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C0420028",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "60772519",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "513",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "6423",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_3",
+   "oceanops": {
+    "id": 1126161,
+    "ref": "2300492_002"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-09-19",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Sep_2012",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2013-05-06",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9429",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9458",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "60637140",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "37211F3",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "16915",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "771732.0016",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9433",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "01913",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37208F3",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "2351",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C0420010",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "8884",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_4",
+   "oceanops": {
+    "id": 1126162,
+    "ref": "2300492_003"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-05-07",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Apr_2013",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2013-08-18",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C0420042",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61075826",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "791608.0009",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "5945",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_5",
+   "oceanops": {
+    "id": 1126163,
+    "ref": "2300492_004"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-08-20",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "Boat",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2014-05-22",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C0420042",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61075826",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "791608.0009",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "5945",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_6",
+   "oceanops": {
+    "id": 1126164,
+    "ref": "2300492_005"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-05-24",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_May_2014",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2014-12-14",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "791060.0006",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C1050024",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61075820",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "3733",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_7",
+   "oceanops": {
+    "id": 1126165,
+    "ref": "2300492_006"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-12-14",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Dec_2014",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2016-03-26",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D604",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "780199.001",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C1050023",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61327213",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "5946",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_8",
+   "oceanops": {
+    "id": 1126166,
+    "ref": "2300492_007"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-03-26",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Mar_2016",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2017-03-06",
+    "cruise": null,
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "12622",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61456841",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D612",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "812131.0029",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "H2030004",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "11628",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_9",
+   "oceanops": {
+    "id": 1126167,
+    "ref": "2300492_008"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-03-07",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SM_Mar_2017",
+    "ship": "Sagar Manjusha",
+    "ship_ices": "411S"
+   },
+   "recovered": {
+    "date": "2018-01-02",
+    "cruise": null,
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "60637136",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "C0420036",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9978",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "830364.0002",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D566",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_10",
+   "oceanops": {
+    "id": 1126168,
+    "ref": "2300492_009"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-01-02",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SK344",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2018-11-10",
+    "cruise": null,
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D613",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "N0820489",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "790715.0005",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61327221",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14946",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_11",
+   "oceanops": {
+    "id": 1127816,
+    "ref": "2300492_010"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-11-10",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SK353",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2019-11-28",
+    "cruise": null,
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D612",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "N0820502",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "791060.0009",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61799664",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "14947",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-CB02",
+   "site_id": 129,
+   "name": "CB02_12",
+   "oceanops": {
+    "id": 1127823,
+    "ref": "2300492_011"
+   },
+   "wmo": "2300492",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-11-28",
+    "lat": 10.8,
+    "lon": 72.2,
+    "cruise": "SK363",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2020-11-12",
+    "cruise": null,
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61765420",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D561",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "16590",
+     "depth_m": 1.5,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "N0820487",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "812131.0007",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    }
+   ]
+  }
+ ]
+}

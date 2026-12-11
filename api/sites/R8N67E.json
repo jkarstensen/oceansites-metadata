@@ -1,0 +1,326 @@
+{
+ "site": "R8N67E",
+ "deployments": [
+  {
+   "site": "R8N67E",
+   "site_id": 783,
+   "name": "8N67E",
+   "oceanops": {
+    "id": 1119265,
+    "ref": "2300012"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300012",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-06-21",
+    "lat": 8.0,
+    "lon": 67.0,
+    "cruise": "IO2-18-RB",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2019-11-05"
+   },
+   "instruments": [
+    {
+     "model": "GENERIC_SST THERMOMETER",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "GENERIC_THERMOMETER",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "3 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "3 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R8N67E",
+   "site_id": 783,
+   "name": "8N67E",
+   "oceanops": {
+    "id": 1128542,
+    "ref": "2300012_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300012",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-11-05",
+    "lat": 8.0,
+    "lon": 67.0,
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "recovered": {
+    "date": "2024-08-10",
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "instruments": [
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "10 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "3 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R8N67E",
+   "site_id": 783,
+   "name": "8N67E",
+   "oceanops": {
+    "id": 1173577,
+    "ref": "2300012_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300012",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2024-08-10",
+    "lat": 7.94,
+    "lon": 67.1,
+    "cruise": "IO2-23-SN",
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

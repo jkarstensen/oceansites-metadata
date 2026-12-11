@@ -1,0 +1,6433 @@
+{
+ "site": "PAP",
+ "deployments": [
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-2",
+   "oceanops": {
+    "id": 1109967,
+    "ref": "TMP241578640"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-10-06",
+    "lat": 49.0,
+    "lon": -16.5
+   },
+   "recovered": {
+    "date": "2003-07-08"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2487",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2492",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2493",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1715",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2488",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2490",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2491",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2489",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "955",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109964,
+    "ref": "6801011_000"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "6801011",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-10-08",
+    "lat": 48.984,
+    "lon": -16.424,
+    "cruise": "74E320020927",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2003-07-08",
+    "cruise": "06PO20030704",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2492",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2487",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2493",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2491",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2489",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1715",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2488",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "955",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2490",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109963,
+    "ref": "TMP234445413"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-07-12",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "PO300-1",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2003-11-16"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2812",
+     "depth_m": 290.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2718",
+     "depth_m": 370.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2809",
+     "depth_m": 57.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2974",
+     "depth_m": 166.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "HYDROSCAT-2-CHL",
+     "serial": "H2020343",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2934",
+     "depth_m": 217.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 32.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2933",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132766,
+    "ref": "TMP8VJ0Y3RGBT"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-07-12",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "PO300-1",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2004-06-24"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109962,
+    "ref": "TMP916085504"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-11-17",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "PO306",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2004-06-20"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2934",
+     "depth_m": 107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2809",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2933",
+     "depth_m": 1002.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "24",
+     "depth_m": 67.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2974",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "27",
+     "depth_m": 803.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2718",
+     "depth_m": 153.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "HYDROSCAT-2-CHL",
+     "serial": "H2020343",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2812",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "28",
+     "depth_m": 1013.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 12
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-2",
+   "oceanops": {
+    "id": 1109966,
+    "ref": "TMP601783184"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-11-17",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "PO306",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2004-06-18"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2974",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "28",
+     "depth_m": 1013.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2809",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "27",
+     "depth_m": 803.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2933",
+     "depth_m": 1002.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2934",
+     "depth_m": 107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "24",
+     "depth_m": 67.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2718",
+     "depth_m": 153.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2812",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109961,
+    "ref": "TMP764579665"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-22",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CD158",
+    "ship": "Ocean Researcher",
+    "ship_ices": "74OA"
+   },
+   "recovered": {
+    "date": "2005-07-18"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2974",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3415",
+     "depth_m": 1003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "954",
+     "depth_m": 67.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2934",
+     "depth_m": 107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 38.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2809",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "961",
+     "depth_m": 252.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3416",
+     "depth_m": 603.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "HYDROSCAT-2-CHL",
+     "serial": "H2020343",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1520",
+     "depth_m": 803.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2718",
+     "depth_m": 152.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 12
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-2",
+   "oceanops": {
+    "id": 1109965,
+    "ref": "TMP236332161"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-22",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CD158",
+    "ship": "Ocean Researcher",
+    "ship_ices": "74OA"
+   },
+   "recovered": {
+    "date": "2005-07-08"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3415",
+     "depth_m": 1003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "961",
+     "depth_m": 252.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2809",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2486",
+     "depth_m": 38.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2934",
+     "depth_m": 107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3416",
+     "depth_m": 603.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2718",
+     "depth_m": 152.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "954",
+     "depth_m": 67.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "2974",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1520",
+     "depth_m": 803.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132765,
+    "ref": "TMPEDHINP4LOD"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-24",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CD158",
+    "ship": "Ocean Researcher",
+    "ship_ices": "74OA"
+   },
+   "recovered": {
+    "date": "2005-07-10"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-2",
+   "oceanops": {
+    "id": 1028200,
+    "ref": "TMPF9PF8BW6SR"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-07-07",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "D296",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2006-01-01"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Conductivity",
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1132763,
+    "ref": "TMPJ2EFM8OJB7"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-07-10",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "D296",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2007-06-22"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132764,
+    "ref": "TMP24FHQDSDQ8"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-07-10",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "D296",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2006-06-20"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132762,
+    "ref": "TMPO0REN7UTWW"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-06-20",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "D306",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2007-06-20"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132761,
+    "ref": "TMPJ19HK9J4H8"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-06-20",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CE716",
+    "ship": "Celtic Explorer",
+    "ship_ices": "45CE"
+   },
+   "recovered": {
+    "date": "2009-07-17"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109960,
+    "ref": "TMP682208774"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-06-22",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CE0716",
+    "ship": "Celtic Explorer",
+    "ship_ices": "45CE"
+   },
+   "recovered": {
+    "date": "2007-08-03"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3279",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3889",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4460",
+     "depth_m": 130.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4063",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4061",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3280",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4465",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4073",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4463",
+     "depth_m": 45.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4798",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3795",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "4069",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 12
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1109959,
+    "ref": "TMP752272230"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-07-17",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "D341",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2009-07-20"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "4465",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4465",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4460",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3889",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109958,
+    "ref": "TMP872112346"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-05-29",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JR221",
+    "ship": "Noosfera"
+   },
+   "recovered": {
+    "date": "2011-07-28",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "217",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "238",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "NAS 3X",
+     "serial": "2675",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "2100989",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ISUS_V3",
+     "serial": "60",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "29-099-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6905",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "125",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
+     "serial": "12430-01",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 15
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "3 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "6200442_014",
+   "oceanops": {
+    "id": 1148909,
+    "ref": "6200442_014"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "6200442",
+   "programme": "UK-MO_MB",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4850.0,
+   "deployed": {
+    "date": "2010-09-19",
+    "lat": 48.9932,
+    "lon": -16.3695,
+    "cruise": "CE10005",
+    "ship": "Celtic Explorer",
+    "ship_ices": "45CE"
+   },
+   "recovered": {
+    "date": "2011-01-23",
+    "cruise": "JC62",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "instruments": [
+    {
+     "model": "ROTRONIC_HYGROCLIP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "DRUCK_RPT350",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 1.8,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6907",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC WS2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SENSING DEVICES SL100",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1133216,
+    "ref": "TMP-1202475314"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-09-19",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CE10005",
+    "ship": "Celtic Explorer",
+    "ship_ices": "45CE"
+   },
+   "recovered": {
+    "date": "2011-07-29"
+   },
+   "instruments": [
+    {
+     "model": "SATLANTIC_OCR507_ICSWR10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "ISUS_V3",
+     "serial": "60",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "219",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6907",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-095-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR_507",
+     "serial": "201",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "29-100-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "238",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "125",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "2100989",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "NAS 3X",
+     "serial": "2673",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1109957,
+    "ref": "TMP729294670"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4844.0,
+   "deployed": {
+    "date": "2010-09-20",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "CE10005",
+    "ship": "Celtic Explorer",
+    "ship_ices": "45CE"
+   },
+   "recovered": {
+    "date": "2011-07-28"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "12688",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 12432-01",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "520",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "9686",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 12432-03",
+     "depth_m": 4700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1132760,
+    "ref": "TMPQ32CAW2HE2"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4814.0,
+   "deployed": {
+    "date": "2011-07-27",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC062",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2012-05-05"
+   },
+   "instruments": [
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 12432-06",
+     "depth_m": 4714.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "524",
+     "depth_m": 3054.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4460",
+     "depth_m": 3014.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "425",
+     "depth_m": 4714.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 12432-02",
+     "depth_m": 3014.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "532",
+     "depth_m": 3054.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109956,
+    "ref": "TMP248310727"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4813.0,
+   "deployed": {
+    "date": "2011-07-29",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC062-2011",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2012-05-02"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6917",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ISUS_V3",
+     "serial": "59",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "217",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NAS 3X",
+     "serial": "2675",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "9030",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "29-099-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 16
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "6 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1110026,
+    "ref": "TMP982560144"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4832.0,
+   "deployed": {
+    "date": "2012-05-05",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC071_2012",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2013-04-19"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "423",
+     "depth_m": 3034.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "522",
+     "depth_m": 4734.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 1242-03",
+     "depth_m": 3034.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "ML 12432-04",
+     "depth_m": 4734.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9477",
+     "depth_m": 4734.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "520",
+     "depth_m": 2984.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "6200442_013",
+   "oceanops": {
+    "id": 1148908,
+    "ref": "6200442_013"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "6200442",
+   "programme": "UK-MO_MB",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4850.0,
+   "deployed": {
+    "date": "2012-05-06",
+    "lat": 48.9932,
+    "lon": -16.3695,
+    "cruise": "JC71",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2013-04-20",
+    "cruise": "JC85",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "9030",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC WS2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "6916",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "219",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SENSING DEVICES SL100",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "DRUCK_RPT350",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 1.8,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109955,
+    "ref": "TMP330218446"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4843.0,
+   "deployed": {
+    "date": "2012-05-06",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC071-2012",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2013-01-07",
+    "cruise": "JC071-2012"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "219",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "102",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "238",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "008",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-095-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ISUS_V3",
+     "serial": "238",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "225",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "9030",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NAS 3X",
+     "serial": "2673",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6916",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "29-100-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 16
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the recovery ship",
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1107955,
+    "ref": "TMP612438066"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4845.0,
+   "deployed": {
+    "date": "2013-04-21",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC085_2013",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2014-07-25"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "4460",
+     "depth_m": 4845.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "11262-02",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-04",
+     "depth_m": 3090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-01",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "532",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "3 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109954,
+    "ref": "TMP356965779"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4802.0,
+   "deployed": {
+    "date": "2013-04-25",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC085-2013",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2014-01-18"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "217",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "63",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "2100989",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "33-152-16",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6912",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "125",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3050",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "ISUS_V3",
+     "serial": "59",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR_507",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "10535",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6909",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "27",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR_507",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "WETLABS_HYDROCYCLE_PHOSPHATE_ANALYSER",
+     "serial": "164",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "PO4= (phosphate)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "24",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109953,
+    "ref": "TMP453924430"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4749.0,
+   "deployed": {
+    "date": "2014-07-15",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "M108",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2015-03-01"
+   },
+   "instruments": [
+    {
+     "model": "SEAPHOX",
+     "serial": "111",
+     "depth_m": null,
+     "height_m": 1.0,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "1339",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "1130",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "105",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "9030",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "29-099-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10315",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SP101-SM PH",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "34-201-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SUNA_V2",
+     "serial": "391",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
+     "serial": "12860-01",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 17
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "2 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1123835,
+    "ref": "TMP-951062459"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4840.0,
+   "deployed": {
+    "date": "2015-06-28",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY032_2015",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2016-04-23"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9476",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9968",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-05",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-06",
+     "depth_m": 3090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8449",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "520",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-02",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "6200442_012",
+   "oceanops": {
+    "id": 1148907,
+    "ref": "6200442_012"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "6200442",
+   "programme": "UK-MO_MB",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4850.0,
+   "deployed": {
+    "date": "2015-07-01",
+    "lat": 49.0278,
+    "lon": -16.3302,
+    "cruise": "DY032",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2016-04-25",
+    "cruise": "DY050",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10535",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "13397",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC WS2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "DRUCK_RPT350",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 1.8,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SENSING DEVICES SL100",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "2001",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1109952,
+    "ref": "TMP135592738"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4837.0,
+   "deployed": {
+    "date": "2015-07-01",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY032-2015",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2016-03-23"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "2001",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ISUS",
+     "serial": "59",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "257",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10535",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "164",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "287",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "63",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "1614",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "13397",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3050",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "2103960",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "26-049-09",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "34-200-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "113",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SP101-SM PH",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "2 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1123836,
+    "ref": "TMP431010002"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4810.0,
+   "deployed": {
+    "date": "2016-04-24",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY050",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2016-04-26"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "3709475",
+     "depth_m": 4735.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9969",
+     "depth_m": 4734.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12168-02",
+     "depth_m": 2997.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "543",
+     "depth_m": 3065.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8420",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12168-01",
+     "depth_m": 4732.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": " 12168-02",
+     "depth_m": 3130.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1028199,
+    "ref": "TMPI2SESZN90Y"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4837.0,
+   "deployed": {
+    "date": "2016-04-28",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY050",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2017-04-01",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEAPHOX",
+     "serial": "111",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "105",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSWR10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10315",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9469",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "34-201-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "1130",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "177",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "26-099-15",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SUNA_V2",
+     "serial": "391",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SP101-SM PH",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 19
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "5 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1123641,
+    "ref": "TMP-1119159589"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4846.0,
+   "deployed": {
+    "date": "2017-04-18",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY077",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2019-06-20"
+   },
+   "instruments": [
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "287",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10535",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "164",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3050",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "33-152-16",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SUNA_V2",
+     "serial": "745",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "13397",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSWR10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "63",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-200-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "1614",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "257",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_IDO",
+     "serial": "9030",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SP101-SM PH",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1123837,
+    "ref": "TMP1715790026"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4845.0,
+   "deployed": {
+    "date": "2017-04-20",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY077",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2018-05-24"
+   },
+   "instruments": [
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "11804-02",
+     "depth_m": 3090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-04",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9476",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9986",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "11804-03",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-03",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9926",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1123838,
+    "ref": "TMP1003706861"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4809.0,
+   "deployed": {
+    "date": "2018-05-25",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC165_2018",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2019-06-29"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "",
+     "depth_m": 4809.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12033",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12168-04",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12432-06",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12168-03",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "2 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "6200442_011",
+   "oceanops": {
+    "id": 1148906,
+    "ref": "6200442_011"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "6200442",
+   "programme": "UK-MO_MB",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4850.0,
+   "deployed": {
+    "date": "2018-06-04",
+    "lat": 48.9656,
+    "lon": -16.3691,
+    "cruise": "JC165",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2019-06-25",
+    "cruise": "DY103",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6975",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10315",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GILL_WINDSONIC WS2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 4.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6907",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "1278",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "16503",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "DRUCK_RPT350",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 1.8,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_HYGROCLIP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SENSING DEVICES SL100",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "4 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1122687,
+    "ref": "TMP1752402440"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4807.0,
+   "deployed": {
+    "date": "2018-06-04",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "JC165",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2019-07-03"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "16503",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "105",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "111",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10315",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SUNA_V2",
+     "serial": "698",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "2075",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-201-45",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR504_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "38-506-31",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "458",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "113",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "3 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1129625,
+    "ref": "TMPVSGCVS9MA4"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4840.0,
+   "deployed": {
+    "date": "2019-06-29",
+    "lat": 48.97,
+    "lon": -16.46,
+    "cruise": "DY103",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2020-11-21"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9469",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "13585",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "ML11804-04",
+     "depth_m": 3026.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "MCC11804-06",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "13569",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "11262-03",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1129626,
+    "ref": "TMPF2PZES38T8"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4844.0,
+   "deployed": {
+    "date": "2019-07-03",
+    "lat": 48.97,
+    "lon": -16.37,
+    "cruise": "DY103",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2020-11-21"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "16503",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SATLANTIC_SEAFET_pH",
+     "serial": "63",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "9475",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR_507",
+     "serial": "226",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "1428",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "38-560-75",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "219",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR_507",
+     "serial": "230",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "WETLABS_HYDROCYCLE_PHOSPHATE_ANALYSER",
+     "serial": "458",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "PO4= (phosphate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6907",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10315",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3050",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "2103960",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SUNA",
+     "serial": "745",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-201-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_SEAFET_pH",
+     "serial": "257",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_R10W",
+     "serial": "124",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Radiance"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "1278",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 19
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1133211,
+    "ref": "TMP-579416000"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4844.0,
+   "deployed": {
+    "date": "2020-11-21",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY116",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2021-04-03"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "21210",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "269",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "39-599-50A",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6904",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "1282",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1133212,
+    "ref": "TMP-297000308"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4847.0,
+   "deployed": {
+    "date": "2020-11-21",
+    "lat": 49.0,
+    "lon": -16.5,
+    "cruise": "DY116",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2021-04-05"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "12462",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8351",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6178",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "3 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-3",
+   "oceanops": {
+    "id": 1136906,
+    "ref": "TMPIQS9RKGDRH"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4847.0,
+   "deployed": {
+    "date": "2021-03-31",
+    "lat": 48.9951,
+    "lon": -16.4048,
+    "cruise": "DY130",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "12455",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "13585",
+     "depth_m": 3125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "11262-03",
+     "depth_m": 3127.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "",
+     "depth_m": 3180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "13569",
+     "depth_m": 4731.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "11804-04",
+     "depth_m": 4733.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "PAP",
+   "site_id": 311,
+   "name": "PAP-1",
+   "oceanops": {
+    "id": 1136909,
+    "ref": "TMPE8ICBKHV7S"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-04-03",
+    "lat": 48.9667,
+    "lon": -16.4445,
+    "cruise": "DY130",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4271",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6909",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SUNA_V2",
+     "serial": "698",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "WETLABS_HYDROCYCLE_PHOSPHATE_ANALYSER",
+     "serial": "164",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "PO4= (phosphate)"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSA",
+     "serial": "226/230",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Irradiance"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSWR10W",
+     "serial": "113",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4268",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "21100373",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4270",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "29-097-45?",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "Bioshutter",
+     "serial": "123",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4267",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "41-824-50A",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSW",
+     "serial": "200",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "1279",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ProOceanus_mini_TDGP",
+     "serial": "39-616-31",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Total Dissolved Gas Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "16503",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4266",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "21549",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4218",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6911",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Bioshutter",
+     "serial": "168",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "4269",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "1299",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_3919",
+     "serial": "139",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 26
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "26 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "site": "01N_23W_K2",
+ "deployments": [
+  {
+   "site": "01N_23W_K2",
+   "site_id": 1427,
+   "name": "01N_23W_K2_01",
+   "oceanops": {
+    "id": 1131223,
+    "ref": "3801012"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "3801012",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4310.0,
+   "deployed": {
+    "date": "2006-06-20",
+    "lat": 0.75,
+    "lon": -23.0,
+    "cruise": "06M320060606",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2008-02-29",
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00780",
+     "depth_m": 138.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00921",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "00589",
+     "depth_m": 301.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09346",
+     "depth_m": 397.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09964",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00381",
+     "depth_m": 87.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "05881",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "26",
+     "depth_m": 51.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "11",
+     "depth_m": 301.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09932",
+     "depth_m": 552.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "01N_23W_K2",
+   "site_id": 1427,
+   "name": "01N_23W_K2-02",
+   "oceanops": {
+    "id": 1131224,
+    "ref": "3801012_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "3801012",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4320.0,
+   "deployed": {
+    "date": "2008-03-06",
+    "lat": 0.7528,
+    "lon": -22.988,
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2009-11-03",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02251",
+     "depth_m": 143.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "31",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02249",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "57",
+     "depth_m": 64.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02290",
+     "depth_m": 553.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "151",
+     "depth_m": 855.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09311",
+     "depth_m": 1009.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10658",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "01N_23W_K2",
+   "site_id": 1427,
+   "name": "01N_23W_K2_03",
+   "oceanops": {
+    "id": 1131225,
+    "ref": "3801012_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "3801012",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4304.0,
+   "deployed": {
+    "date": "2009-11-03",
+    "lat": 0.7522,
+    "lon": -22.988,
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2011-06-04",
+    "cruise": "06M220110511",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10077",
+     "depth_m": 698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "WHOI_MOORED_PROFILER",
+     "serial": "110",
+     "depth_m": 1485.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "183",
+     "depth_m": 844.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02330",
+     "depth_m": 553.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name"
+   ]
+  }
+ ]
+}

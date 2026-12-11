@@ -1,0 +1,143 @@
+{
+ "site": "SOG",
+ "deployments": [
+  {
+   "site": "SOG",
+   "site_id": 216,
+   "name": "SOG-1",
+   "oceanops": {
+    "id": 1109829,
+    "ref": "TMP420702986"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-04-30",
+    "lat": -18.54,
+    "lon": -25.1
+   },
+   "recovered": {
+    "date": "2009-05-19"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SOG",
+   "site_id": 216,
+   "name": "SOG-1",
+   "oceanops": {
+    "id": 1028135,
+    "ref": "TMPWWALUVHAQZ"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-20",
+    "lat": -18.54,
+    "lon": -25.1
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "7432",
+     "depth_m": 2600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean Current - Speed",
+      "Time"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12668",
+     "depth_m": 2600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

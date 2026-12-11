@@ -1,0 +1,49 @@
+{
+ "site": "RATS",
+ "deployments": [
+  {
+   "site": "RATS",
+   "site_id": 213,
+   "name": "RATS",
+   "oceanops": {
+    "id": 1028133,
+    "ref": "TMPL68Y3362F5"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-BAS",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1997-12-31",
+    "lat": -67.0,
+    "lon": -68.0
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

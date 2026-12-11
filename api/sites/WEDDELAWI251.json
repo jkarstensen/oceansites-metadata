@@ -1,0 +1,136 @@
+{
+ "site": "WEDDELAWI251",
+ "deployments": [
+  {
+   "site": "WEDDELAWI251",
+   "site_id": 1387,
+   "name": "AWI251-2",
+   "oceanops": {
+    "id": 1127149,
+    "ref": "7801009_001"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801009",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -331.0,
+   "deployed": {
+    "date": "2017-01-29",
+    "lat": -61.02,
+    "lon": -55.98,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2019-02-01"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "WEDDELAWI251",
+   "site_id": 1387,
+   "name": "AWI251-3",
+   "oceanops": {
+    "id": 1127150,
+    "ref": "7801009_002"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801009",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-02-01",
+    "lat": -61.02,
+    "lon": -55.98,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2096",
+     "depth_m": 322.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ACOUSTIC_ZOOPLANKTON_FISH_PROFILER",
+     "serial": "55037",
+     "depth_m": 288.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
+     ]
+    },
+    {
+     "model": "RDINSTRUMENTS_QUARTERMASTER_150kHz",
+     "serial": "5373",
+     "depth_m": 322.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

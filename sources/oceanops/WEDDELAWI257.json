@@ -1,0 +1,96 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "WEDDELAWI257",
+   "site_id": 1386,
+   "name": "AWI257-1",
+   "oceanops": {
+    "id": 1127147,
+    "ref": "7801010"
+   },
+   "wmo": "7801010",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-01-23",
+    "lat": -64.22,
+    "lon": -47.49,
+    "cruise": null,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2019-01-27",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4293.0,
+   "instruments": []
+  },
+  {
+   "site": "WEDDELAWI257",
+   "site_id": 1386,
+   "name": "AWI257-2",
+   "oceanops": {
+    "id": 1127148,
+    "ref": "7801010_001"
+   },
+   "wmo": "7801010",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-27",
+    "lat": -64.22,
+    "lon": -47.49,
+    "cruise": null,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4215.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9493",
+     "depth_m": 4285.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "11888",
+     "depth_m": 813.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "10944",
+     "depth_m": 814.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

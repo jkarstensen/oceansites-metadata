@@ -1,0 +1,167 @@
+{
+ "site": "A5",
+ "deployments": [
+  {
+   "site": "A5",
+   "site_id": 84,
+   "name": "A5_001",
+   "oceanops": {
+    "id": 1128885,
+    "ref": "4801025"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801025",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-07-15",
+    "lat": 65.74,
+    "lon": -168.1847
+   },
+   "recovered": {
+    "date": "2012-07-11"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "A5",
+   "site_id": 84,
+   "name": "A5",
+   "oceanops": {
+    "id": 1028003,
+    "ref": "TMP7XO88PTGBP"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-MNR",
+   "country": "China",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-04-01",
+    "lat": 9.4,
+    "lon": 57.5,
+    "ship": "Lisiguang"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SENTRY",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "HUKSEFLUX_SR20-D2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "AXYS_WAVE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "CS215",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "7 instrument(s) without serial number",
+    "7 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

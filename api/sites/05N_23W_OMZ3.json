@@ -1,0 +1,2187 @@
+{
+ "site": "05N_23W_OMZ3",
+ "deployments": [
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_01",
+   "oceanops": {
+    "id": 1131251,
+    "ref": "1801010"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2006-07-03",
+    "lat": 5.0,
+    "lon": -23.0,
+    "cruise": "06M320060606",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2008-02-27",
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02478",
+     "depth_m": 1044.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MCLANE_MOORED_PROFILER",
+     "serial": "11617",
+     "depth_m": 616.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01682",
+     "depth_m": 103.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "62",
+     "depth_m": 57.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "03173",
+     "depth_m": 57.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10779",
+     "depth_m": 1045.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_02",
+   "oceanops": {
+    "id": 1131250,
+    "ref": "1801010_001"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4216.0,
+   "deployed": {
+    "date": "2008-02-27",
+    "lat": 5.015,
+    "lon": -23.0,
+    "cruise": "35A320080223",
+    "ship": "L'Atalante",
+    "ship_ices": "35A3"
+   },
+   "recovered": {
+    "date": "2009-10-31",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02247",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "03196",
+     "depth_m": 1023.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00941",
+     "depth_m": 76.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "09345",
+     "depth_m": 1022.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MOORED_PROFILER",
+     "serial": "12201",
+     "depth_m": 594.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "71",
+     "depth_m": 76.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_03",
+   "oceanops": {
+    "id": 1131249,
+    "ref": "1801010_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4208.0,
+   "deployed": {
+    "date": "2009-10-31",
+    "lat": 5.0,
+    "lon": -23.0,
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2011-05-15",
+    "cruise": "06M220110511",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01144",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00936",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01071",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01132",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06861",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06860",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01138",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06862",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01142",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02395",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00946",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01136",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01323",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01321",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06859",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "29",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01070",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01160",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name"
+   ]
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_04",
+   "oceanops": {
+    "id": 1131248,
+    "ref": "1801010_003"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2011-05-15",
+    "lat": 5.015,
+    "lon": -23.0,
+    "cruise": "06M220110511",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2012-10-30",
+    "cruise": "06M220121024",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01281",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06859",
+     "depth_m": 98.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00217",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01134",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01073",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01074",
+     "depth_m": 98.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06861",
+     "depth_m": 499.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06862",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "03196",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "66",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06860",
+     "depth_m": 295.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01282",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02290",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01135",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02614",
+     "depth_m": 397.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00148",
+     "depth_m": 295.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00215",
+     "depth_m": 499.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00147",
+     "depth_m": 397.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ5_01",
+   "oceanops": {
+    "id": 1131247,
+    "ref": "1801012"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801012",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4370.0,
+   "deployed": {
+    "date": "2012-10-31",
+    "lat": 4.6,
+    "lon": -23.416,
+    "cruise": "06M220121024",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2014-04-28",
+    "cruise": "06M320140419",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02251",
+     "depth_m": 204.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06857",
+     "depth_m": 299.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01133",
+     "depth_m": 804.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "64",
+     "depth_m": 101.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02246",
+     "depth_m": 503.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01462",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06863",
+     "depth_m": 102.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01468",
+     "depth_m": 204.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01144",
+     "depth_m": 102.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02250",
+     "depth_m": 401.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06856",
+     "depth_m": 598.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01550",
+     "depth_m": 804.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17570",
+     "depth_m": 802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01467",
+     "depth_m": 299.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00944",
+     "depth_m": 401.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01138",
+     "depth_m": 503.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02245",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01469",
+     "depth_m": 598.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_22W_OMZ4_01",
+   "oceanops": {
+    "id": 1131246,
+    "ref": "1801011"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801011",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3650.0,
+   "deployed": {
+    "date": "2012-11-01",
+    "lat": 4.5333,
+    "lon": -22.416,
+    "cruise": "06M220121024",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2014-04-30",
+    "cruise": "06M320140419",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01470",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02048",
+     "depth_m": 399.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02249",
+     "depth_m": 501.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06858",
+     "depth_m": 596.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06854",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02279",
+     "depth_m": 698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "72",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00219",
+     "depth_m": 501.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00375",
+     "depth_m": 202.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00379",
+     "depth_m": 802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01599",
+     "depth_m": 202.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "03144",
+     "depth_m": 802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00214",
+     "depth_m": 596.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01463",
+     "depth_m": 698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "17590",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00940",
+     "depth_m": 399.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06855",
+     "depth_m": 294.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01465",
+     "depth_m": 294.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_05",
+   "oceanops": {
+    "id": 1131243,
+    "ref": "1801010_004"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2012-11-02",
+    "lat": 5.0167,
+    "lon": -23.0,
+    "cruise": "06M220121024",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "recovered": {
+    "date": "2014-04-29",
+    "cruise": "06M320140419",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01134",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00215",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00206",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00148",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06860",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01682",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08947",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06859",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01072",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01074",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06861",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08945",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "06779",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "66",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08946",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01135",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02395",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00216",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_06",
+   "oceanops": {
+    "id": 1131244,
+    "ref": "1801010_005"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2014-04-29",
+    "lat": 5.0167,
+    "lon": -23.0,
+    "cruise": "06M320140419",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2015-09-18",
+    "cruise": "06M320150908",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03411",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02934",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01138",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02263",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01133",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01467",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03753",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02492",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01468",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "34",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01144",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01469",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02809",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01462",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02627",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00944",
+     "depth_m": 99.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02617",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02248",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_07",
+   "oceanops": {
+    "id": 1131242,
+    "ref": "1801010_006"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2015-09-19",
+    "lat": 5.0167,
+    "lon": -23.0,
+    "cruise": "06M320150908",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2016-09-11",
+    "cruise": "06M320160829",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "71",
+     "depth_m": 97.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08947",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02257",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02488",
+     "depth_m": 98.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10694",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00942",
+     "depth_m": 697.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01461",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01470",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10653",
+     "depth_m": 595.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "06860",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01465",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00147",
+     "depth_m": 98.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00219",
+     "depth_m": 296.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01069",
+     "depth_m": 801.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "01181",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08945",
+     "depth_m": 398.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00148",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "08946",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 18
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "05N_23W_OMZ3",
+   "site_id": 1432,
+   "name": "05N_23W_OMZ3_08",
+   "oceanops": {
+    "id": 1131245,
+    "ref": "1801010_007"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1801010",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4210.0,
+   "deployed": {
+    "date": "2016-09-11",
+    "lat": 5.0134,
+    "lon": -22.9999,
+    "cruise": "06M320160829",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2018-02-21",
+    "cruise": "06M320180213",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01463",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03754",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00216",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02247",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00206",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "10696",
+     "depth_m": 802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10709",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "01722",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM_PRES",
+     "serial": "10609",
+     "depth_m": 599.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_PRES",
+     "serial": "10641",
+     "depth_m": 4184.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "01721",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01469",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00215",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02330",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01074",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02933",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00375",
+     "depth_m": 802.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "79",
+     "depth_m": 96.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00944",
+     "depth_m": 599.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 19
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

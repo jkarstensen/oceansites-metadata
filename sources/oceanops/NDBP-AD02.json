@@ -1,0 +1,119 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "NDBP-AD02",
+   "site_id": 87,
+   "name": "AD02",
+   "oceanops": {
+    "id": 466003,
+    "ref": "2300097"
+   },
+   "wmo": "2300097",
+   "programme": "INDIA-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-31",
+    "lat": 15.5,
+    "lon": 69.27,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2016-10-31",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP102A",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NDBP-AD02",
+   "site_id": 87,
+   "name": "AD02",
+   "oceanops": {
+    "id": 1107925,
+    "ref": "TMP472256873"
+   },
+   "wmo": null,
+   "programme": "OS-NIOT",
+   "country": "India",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-31",
+    "lat": 15.5,
+    "lon": 69.27,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": []
+  }
+ ]
+}

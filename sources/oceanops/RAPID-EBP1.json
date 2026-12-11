@@ -1,0 +1,167 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "RAPID-EBP1",
+   "site_id": 192,
+   "name": "RAPID-EBP1_1",
+   "oceanops": {
+    "id": 1129758,
+    "ref": "TMPZF3XRVFSBQ"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-11-25",
+    "lat": 23.8083,
+    "lon": -24.1083,
+    "cruise": "CD177 ",
+    "ship": "Ocean Researcher",
+    "ship_ices": "74OA"
+   },
+   "recovered": {
+    "date": "2008-10-31",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5094.0,
+   "instruments": []
+  },
+  {
+   "site": "RAPID-EBP1",
+   "site_id": 192,
+   "name": "RAPID-EBP1_2",
+   "oceanops": {
+    "id": 1129759,
+    "ref": "TMPBCO766URF7"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-11-15",
+    "lat": 23.823,
+    "lon": -24.0998,
+    "cruise": "D334 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1000.0,
+   "instruments": []
+  },
+  {
+   "site": "RAPID-EBP1",
+   "site_id": 192,
+   "name": "RAPID-EB1L13_13",
+   "oceanops": {
+    "id": 1133104,
+    "ref": "1801024_006"
+   },
+   "wmo": "1801024",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-10-29",
+    "lat": 23.7985,
+    "lon": -24.1292,
+    "cruise": "JC174",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5093.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0419",
+     "depth_m": 5093.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0033",
+     "depth_m": 5093.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "RAPID-EBP1",
+   "site_id": 192,
+   "name": "RAPID-EB1L14_14",
+   "oceanops": {
+    "id": 1133105,
+    "ref": "1801025_006"
+   },
+   "wmo": "1801025",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2020-03-17",
+    "lat": 23.7978,
+    "lon": -24.144,
+    "cruise": "JC192",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5075.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0029",
+     "depth_m": 5075.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE26",
+     "serial": "0389",
+     "depth_m": 5075.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ]
+  }
+ ]
+}

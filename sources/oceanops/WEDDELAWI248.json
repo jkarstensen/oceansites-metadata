@@ -1,0 +1,107 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "WEDDELAWI248",
+   "site_id": 1383,
+   "name": "AWI248-1",
+   "oceanops": {
+    "id": 1127138,
+    "ref": "7801006"
+   },
+   "wmo": "7801006",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-12-27",
+    "lat": -65.97,
+    "lon": -12.25,
+    "cruise": null,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2017-01-02",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5011.0,
+   "instruments": []
+  },
+  {
+   "site": "WEDDELAWI248",
+   "site_id": 1383,
+   "name": "AWI248-2",
+   "oceanops": {
+    "id": 1127139,
+    "ref": "7801006_001"
+   },
+   "wmo": "7801006",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-01-02",
+    "lat": -65.97,
+    "lon": -12.23,
+    "cruise": null,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2019-01-06",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5047.0,
+   "instruments": []
+  },
+  {
+   "site": "WEDDELAWI248",
+   "site_id": 1383,
+   "name": "AWI248-3",
+   "oceanops": {
+    "id": 1127140,
+    "ref": "7801006_002"
+   },
+   "wmo": "7801006",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-07",
+    "lat": -65.97,
+    "lon": -12.23,
+    "cruise": null,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4950.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "8123",
+     "depth_m": 5003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

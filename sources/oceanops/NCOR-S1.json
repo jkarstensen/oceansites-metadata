@@ -1,0 +1,77 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "NCOR-S1",
+   "site_id": 299,
+   "name": "NCOR-S1",
+   "oceanops": {
+    "id": 1028082,
+    "ref": "TMPCSC1G2YYP1"
+   },
+   "wmo": null,
+   "programme": "OS-JAMSTEC",
+   "country": "Japan",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-01-01",
+    "lat": 30.0,
+    "lon": 145.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2010-11-02",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "2730",
+     "depth_m": 5890.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "NCOR-S1",
+   "site_id": 299,
+   "name": "TMP-1725636896",
+   "oceanops": {
+    "id": 1130830,
+    "ref": "TMP-1725636896"
+   },
+   "wmo": null,
+   "programme": "OS-JAMSTEC",
+   "country": "Japan",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-01-10",
+    "lat": 30.0,
+    "lon": 145.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2011-07-24",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -5920.0,
+   "instruments": []
+  }
+ ]
+}

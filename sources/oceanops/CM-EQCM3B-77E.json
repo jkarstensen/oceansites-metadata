@@ -1,0 +1,47 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "CM-EQCM3B-77E",
+   "site_id": 140,
+   "name": "CM-EQCM3B-77E",
+   "oceanops": {
+    "id": 1027940,
+    "ref": "TMP0WIUM8HXEQ"
+   },
+   "wmo": null,
+   "programme": "OS-NIO",
+   "country": "India",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-02-14",
+    "lat": -1.0,
+    "lon": 77.0,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "10170",
+     "depth_m": 4770.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "site": "SWIR HYDROTHERMAL",
+ "deployments": [
+  {
+   "site": "SWIR HYDROTHERMAL",
+   "site_id": 243,
+   "name": "SWIR-HYDROTHERMAL",
+   "oceanops": {
+    "id": 1028142,
+    "ref": "TMP3JBVFA1VI6"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-MNR",
+   "country": "China",
+   "status": "in water",
+   "deployed": {
+    "lat": -38.8,
+    "lon": 49.9
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 2300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment date",
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

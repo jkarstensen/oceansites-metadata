@@ -1,0 +1,4389 @@
+{
+ "site": "SATS",
+ "deployments": [
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2007_001",
+   "oceanops": {
+    "id": 1112014,
+    "ref": "6201030"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2007-06-26",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2007-11-10"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "  B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": "  312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": "  37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "  2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": " 12434",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": "  C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": "C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": "  133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2007_002",
+   "oceanops": {
+    "id": 1135029,
+    "ref": "6201030_001"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2007-11-10",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2008-03-14"
+   },
+   "instruments": [
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530036",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "12434",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2008_001",
+   "oceanops": {
+    "id": 1135030,
+    "ref": "6201030_002"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2008-03-14",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2008-05-08"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530036",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "4623",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2008_002",
+   "oceanops": {
+    "id": 1135031,
+    "ref": "6201030_003"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2008-05-08",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2008-08-16"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530036",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2008_003",
+   "oceanops": {
+    "id": 1135032,
+    "ref": "6201030_004"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2008-08-16",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2008-12-07"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530036",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2008_004",
+   "oceanops": {
+    "id": 1135033,
+    "ref": "6201030_005"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2008-12-07",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2009-02-02"
+   },
+   "instruments": [
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "7089",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2009_001",
+   "oceanops": {
+    "id": 1135034,
+    "ref": "6201030_006"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2009-02-19",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2009-04-02"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13220",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2009_002",
+   "oceanops": {
+    "id": 1135035,
+    "ref": "6201030_007"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2009-04-02",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2009-06-04"
+   },
+   "instruments": [
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 2075B",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13220",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2009_003",
+   "oceanops": {
+    "id": 1135036,
+    "ref": "6201030_008"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2009-06-04",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2009-12-12"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13231",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2009_004",
+   "oceanops": {
+    "id": 1135037,
+    "ref": "6201030_009"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2009-12-13",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2010-03-03"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "12919",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2010_001",
+   "oceanops": {
+    "id": 1135038,
+    "ref": "6201030_010"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2010-04-05",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2010-05-27"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "12922",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2010_002",
+   "oceanops": {
+    "id": 1135039,
+    "ref": "6201030_011"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2010-05-27",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2010-08-27"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "15975",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2010_003",
+   "oceanops": {
+    "id": 1135040,
+    "ref": "6201030_012"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2010-08-28",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2010-12-04"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "16410",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2010_004",
+   "oceanops": {
+    "id": 1135041,
+    "ref": "6201030_013"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2010-12-05",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2011-03-02"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "9539",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2011_001",
+   "oceanops": {
+    "id": 1135042,
+    "ref": "6201030_014"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2011-03-26",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2011-05-29"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2011_002",
+   "oceanops": {
+    "id": 1135043,
+    "ref": "6201030_015"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2011-05-29",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2012-03-03"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2011_003",
+   "oceanops": {
+    "id": 1135044,
+    "ref": "6201030_016"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2011-05-29",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2012-03-03"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2012_001",
+   "oceanops": {
+    "id": 1135045,
+    "ref": "6201030_017"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2012-03-03",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2012-10-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13229",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 312",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2012_002",
+   "oceanops": {
+    "id": 1135046,
+    "ref": "6201030_018"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2012-10-06",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2013-03-22"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13226",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2013_001",
+   "oceanops": {
+    "id": 1135047,
+    "ref": "6201030_019"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2013-03-22",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2013-11-22"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13226",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2013_002",
+   "oceanops": {
+    "id": 1135048,
+    "ref": "6201030_020"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2013-11-22",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2014-03-07"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13226",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2014_001",
+   "oceanops": {
+    "id": 1135049,
+    "ref": "6201030_021"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2014-03-07",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2014-07-29"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "13226",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2014_002",
+   "oceanops": {
+    "id": 1135050,
+    "ref": "6201030_022"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2014-07-29",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2014-11-24"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "11609",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 893",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2014_003",
+   "oceanops": {
+    "id": 1135051,
+    "ref": "6201030_023"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2014-11-24",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2015-07-21"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP60365-8035",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "11609",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2015_001",
+   "oceanops": {
+    "id": 1135052,
+    "ref": "6201030_024"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2015-04-12",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2015-05-25"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP60365-8035",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "11609",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2015_002",
+   "oceanops": {
+    "id": 1135053,
+    "ref": "6201030_025"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2015-05-25",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2015-07-21"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP60365-8035",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "11609",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2015_003",
+   "oceanops": {
+    "id": 1135054,
+    "ref": "6201030_026"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2015-08-12",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2015-11-07"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " D3240009",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4339",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "16408",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2015_004",
+   "oceanops": {
+    "id": 1135055,
+    "ref": "6201030_027"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2015-11-07",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2017-05-23"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "16408",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2017_001",
+   "oceanops": {
+    "id": 1135056,
+    "ref": "6201030_028"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2017-05-23",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2018-05-15"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " C0530029",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "12433",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 7
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "7 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2018_001",
+   "oceanops": {
+    "id": 1135057,
+    "ref": "6201030_029"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2018-05-17",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2018-11-16"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " N2110534",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP54124-6458",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "18133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "FUGRO_OCEANOR",
+     "serial": " 342",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2018_002",
+   "oceanops": {
+    "id": 1135058,
+    "ref": "6201030_030"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2018-11-16",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2019-02-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "18133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " N2110534",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "FUGRO_OCEANOR",
+     "serial": " 342",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2019_001",
+   "oceanops": {
+    "id": 1135059,
+    "ref": "6201030_031"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2019-02-06",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2019-04-10"
+   },
+   "instruments": [
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " B4820008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "FUGRO_OCEANOR",
+     "serial": " 355",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " N2110534",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "18133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2019_002",
+   "oceanops": {
+    "id": 1135060,
+    "ref": "6201030_032"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2019-04-10",
+    "lat": 43.8,
+    "lon": -3.78,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2019-10-27"
+   },
+   "instruments": [
+    {
+     "model": "FUGRO_OCEANOR",
+     "serial": " 355",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": " 12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": " 37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": " X3710008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": " N2110534",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "18133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": " 134",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": " 579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "8 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2019_003",
+   "oceanops": {
+    "id": 1128793,
+    "ref": "6201030_033"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2019-10-27",
+    "lat": 43.91,
+    "lon": -3.77,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2020-01-27"
+   },
+   "instruments": [
+    {
+     "model": "TCM2.5",
+     "serial": "1051595",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Platform Orientation"
+     ]
+    },
+    {
+     "model": "OMEGA",
+     "serial": "579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4165",
+     "serial": "1728",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SIP",
+     "serial": "37SIP33873-4927",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3971",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "RM YOUNG_04106",
+     "serial": "18133",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB220",
+     "serial": "X3710008",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": "N2110534",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "FUGRO_OCEANOR",
+     "serial": "355",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "12847",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 10
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "10 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2020_001",
+   "oceanops": {
+    "id": 1144887,
+    "ref": "6201030_034"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2020-01-27",
+    "lat": 43.91,
+    "lon": -3.77,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2020-05-30"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2020_002",
+   "oceanops": {
+    "id": 1144888,
+    "ref": "6201030_035"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2020-05-30",
+    "lat": 43.91,
+    "lon": -3.77,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2020-10-10"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2020_003",
+   "oceanops": {
+    "id": 1144889,
+    "ref": "6201030_036"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2020-10-10",
+    "lat": 43.91,
+    "lon": -3.77,
+    "ship": "Investigador I",
+    "ship_ices": "29IN"
+   },
+   "recovered": {
+    "date": "2023-01-31"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "SATS",
+   "site_id": 601,
+   "name": "SATS_2023_001",
+   "oceanops": {
+    "id": 1149739,
+    "ref": "6201030_037"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "wmo": "6201030",
+   "programme": "SPAIN-IEO",
+   "country": "Spain",
+   "status": "data retrieved",
+   "water_depth_m": -2850.0,
+   "deployed": {
+    "date": "2023-03-02",
+    "lat": 43.896,
+    "lon": -3.768,
+    "cruise": "RADCAN202303",
+    "ship": "Angeles Alvarino",
+    "ship_ices": "29AJ"
+   },
+   "recovered": {
+    "date": "2023-10-30"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

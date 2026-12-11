@@ -1,0 +1,107 @@
+{
+ "site": "CUGN Line 80",
+ "deployments": [
+  {
+   "site": "CUGN Line 80",
+   "site_id": 1221,
+   "name": "CALCOFI-080-055",
+   "oceanops": {
+    "id": 1028019,
+    "ref": "TMPWKF6YRWPMI"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-01",
+    "lat": 34.32,
+    "lon": -120.8
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "CUGN Line 80",
+   "site_id": 1221,
+   "name": "CCE1-14",
+   "oceanops": {
+    "id": 1130687,
+    "ref": "4801002_013"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801002",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -4000.0,
+   "deployed": {
+    "date": "2021-06-17",
+    "lat": 33.458,
+    "lon": -122.5065,
+    "cruise": "RB-2102",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2022-10-28",
+    "ship": "Marcus G. Langseth",
+    "ship_ices": "33H3"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

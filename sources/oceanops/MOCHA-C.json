@@ -1,0 +1,208 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "MOCHA-C",
+   "site_id": 1581,
+   "name": "WBC_1",
+   "oceanops": {
+    "id": 1129728,
+    "ref": "4801016"
+   },
+   "wmo": "4801016",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-03-24",
+    "lat": 26.514,
+    "lon": -76.104,
+    "cruise": "AE1404 ",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2015-10-13",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4809.0,
+   "instruments": []
+  },
+  {
+   "site": "MOCHA-C",
+   "site_id": 1581,
+   "name": "WBC_2",
+   "oceanops": {
+    "id": 1129729,
+    "ref": "4801016_001"
+   },
+   "wmo": "4801016",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-10-14",
+    "lat": 26.5126,
+    "lon": -75.8942,
+    "cruise": "EN570 ",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2017-01-20",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4809.0,
+   "instruments": []
+  },
+  {
+   "site": "MOCHA-C",
+   "site_id": 1581,
+   "name": "WBC_3",
+   "oceanops": {
+    "id": 1129730,
+    "ref": "4801016_002"
+   },
+   "wmo": "4801016",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-05-18",
+    "lat": 26.5122,
+    "lon": -75.8956,
+    "cruise": "EN598 ",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2018-11-26",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4819.0,
+   "instruments": []
+  },
+  {
+   "site": "MOCHA-C",
+   "site_id": 1581,
+   "name": "WBC_4",
+   "oceanops": {
+    "id": 1129731,
+    "ref": "4801016_003"
+   },
+   "wmo": "4801016",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-11-27",
+    "lat": 26.5117,
+    "lon": -76.1073,
+    "cruise": "EA1833",
+    "ship": "Atlantic Explorer",
+    "ship_ices": "33H4"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4819.0,
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11747",
+     "depth_m": 1600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6144",
+     "depth_m": 2000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11638",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11676",
+     "depth_m": 1200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12213",
+     "depth_m": 4500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11743",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11759",
+     "depth_m": 3000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11570",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

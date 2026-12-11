@@ -1,0 +1,203 @@
+{
+ "site": "KORS I-ORS",
+ "deployments": [
+  {
+   "site": "KORS I-ORS",
+   "site_id": 1142,
+   "name": "I-ORS Meteological",
+   "oceanops": {
+    "id": 1123315,
+    "ref": "TMP925890660"
+   },
+   "platform_type": "Fixed Station",
+   "programme": "KORS Pilot",
+   "country": "Korea (Republic Of)",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-07-01",
+    "lat": 32.1228,
+    "lon": 125.182
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "VAISALA_PTB210",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 34.5,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "VAISALA_HMP155",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 41.5,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05106",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 42.5,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "3 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "KORS I-ORS",
+   "site_id": 1142,
+   "name": "I-ORS Oceanographic",
+   "oceanops": {
+    "id": 1123278,
+    "ref": "TMP1388991189"
+   },
+   "platform_type": "Subsea Cable Observing System",
+   "programme": "KORS Pilot",
+   "country": "Korea (Republic Of)",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-11-01"
+   },
+   "recovered": {
+    "date": "2015-01-01"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 49.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 4.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 9.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 18.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 28.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 6.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": 14.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 8
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "8 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

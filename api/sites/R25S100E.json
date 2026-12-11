@@ -1,0 +1,70 @@
+{
+ "site": "R25S100E",
+ "deployments": [
+  {
+   "site": "R25S100E",
+   "site_id": 268,
+   "name": "R25S100E",
+   "oceanops": {
+    "id": 1015200,
+    "ref": "5600055"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "5600055",
+   "programme": "TAO_RAMA_US-INDIA",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-01-01",
+    "lat": -25.0,
+    "lon": 100.0
+   },
+   "recovered": {
+    "date": "2014-12-01"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

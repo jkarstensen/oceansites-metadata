@@ -1,0 +1,209 @@
+{
+ "site": "WBTS-D Latitude",
+ "deployments": [
+  {
+   "site": "WBTS-D Latitude",
+   "site_id": 143,
+   "name": "RAPID-WB4L13_13",
+   "oceanops": {
+    "id": 1133045,
+    "ref": "4801067_006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801067",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4704.0,
+   "deployed": {
+    "date": "2018-11-18",
+    "lat": 26.4792,
+    "lon": -75.7257,
+    "cruise": "JC174",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0037",
+     "depth_m": 4704.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0040",
+     "depth_m": 4704.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "WBTS-D Latitude",
+   "site_id": 143,
+   "name": "D-Latitude",
+   "oceanops": {
+    "id": 1028108,
+    "ref": "TMP0CTWSKW0DF"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-NOAA-AOML",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-11-25",
+    "lat": 26.5019,
+    "lon": -75.7053,
+    "ship": "Sanco Atlantic",
+    "ship_ices": "BHDW"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "URI_6.2c",
+     "serial": "323",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "WBTS-D Latitude",
+   "site_id": 143,
+   "name": "RAPID-WB4L14_14",
+   "oceanops": {
+    "id": 1136808,
+    "ref": "4801066_006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801066",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -4690.0,
+   "deployed": {
+    "date": "2021-01-01",
+    "lat": 26.4745,
+    "lon": -75.7135,
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0085",
+     "depth_m": 4690.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0431",
+     "depth_m": 4690.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

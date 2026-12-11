@@ -1,0 +1,49 @@
+{
+ "site": "ASOF-W-SHELF",
+ "deployments": [
+  {
+   "site": "ASOF-W-SHELF",
+   "site_id": 92,
+   "name": "ADCPFWF",
+   "oceanops": {
+    "id": 1028009,
+    "ref": "TMPE3NO1MALRS"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -1740.0,
+   "deployed": {
+    "date": "2010-01-01",
+    "lat": 63.04,
+    "lon": -40.86
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4890 @@
+{
+ "site": "NTAS",
+ "deployments": [
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS1",
+   "oceanops": {
+    "id": 1110024,
+    "ref": "4800401"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2002-03-06",
+   "water_depth_m": 4982.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2001-03-31",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "OC-365",
+    "ship": "Oceanus",
+    "ship_ices": "32OC"
+   },
+   "recovered": {
+    "date": "2002-03-06",
+    "cruise": "RB-02-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys1/214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys1/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys2/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys1/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys2/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys1/210",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys1/mcat1726",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2001_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "174",
+     "depth_m": 7.8,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2001_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2001_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2001_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS2"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS2",
+   "oceanops": {
+    "id": 1110023,
+    "ref": "4800401_001"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2003-02-16",
+   "water_depth_m": 5042.5,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2002-03-05",
+    "lat": 14.7,
+    "lon": -50.9,
+    "cruise": "RB-02-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2003-02-16",
+    "cruise": "OC-385-05",
+    "ship": "Oceanus",
+    "ship_ices": "32OC"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys1/214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys1/211",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys2/226",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys1/212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys1/213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys1/214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys1/mcat2053",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2002_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "432",
+     "depth_m": 6.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2002_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2002_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2002_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS3"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS3",
+   "oceanops": {
+    "id": 1110022,
+    "ref": "4800401_002"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2004-02-19",
+   "water_depth_m": 4977.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2003-02-15",
+    "lat": 14.8,
+    "lon": -50.0,
+    "cruise": "OC-385-05",
+    "ship": "Oceanus",
+    "ship_ices": "32OC"
+   },
+   "recovered": {
+    "date": "2004-02-19",
+    "cruise": "RB-04-01",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys2/215",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys2/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys1/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys2/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys2/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys2/210",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys1/mcat1726",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2003_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Teledyne-RDI Workhorse Sentinel ADCP 300kHz",
+     "serial": "2601",
+     "depth_m": 30.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current"
+     ],
+     "file": "OS_NTAS_2003_D_surfV.cdl",
+     "accuracy": null,
+     "mount": null
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2003_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2003_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS4"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS4",
+   "oceanops": {
+    "id": 1110021,
+    "ref": "4800401_003"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2005-03-13",
+   "water_depth_m": 5048.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2004-02-21",
+    "lat": 14.7,
+    "lon": -50.9,
+    "cruise": "RB-04-01",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2005-03-13",
+    "cruise": "RB-05-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys1/226",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys1/202",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys1/207",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys1/212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys1/211",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys1/214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys2/2054",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2004_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Teledyne-RDI Workhorse Sentinel ADCP 300kHz",
+     "serial": "2125",
+     "depth_m": 22.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current"
+     ],
+     "file": "OS_NTAS_2004_D_surfV.cdl",
+     "accuracy": null,
+     "mount": null
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2004_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2004_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS5"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS5",
+   "oceanops": {
+    "id": 1110020,
+    "ref": "4800401_004"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2006-02-28",
+   "water_depth_m": 5107.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2005-03-11",
+    "lat": 14.7,
+    "lon": -51.0,
+    "cruise": "RB-05-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2006-02-28",
+    "cruise": "RB-06-01",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys1/218",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys2/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys1/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys1/210",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys1/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys1/210",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys1/1725",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2005_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "1226",
+     "depth_m": 6.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2005_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2005_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2005_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS6"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS6",
+   "oceanops": {
+    "id": 1110019,
+    "ref": "4800401_005"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2007-04-24",
+   "water_depth_m": 5013.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2006-02-25",
+    "lat": 14.8,
+    "lon": -50.9,
+    "cruise": "RB-06-01",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2007-04-24",
+    "cruise": "RB-07-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "lgr09/HRH227",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "lgr09/BPR213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "lgr09/LWR206",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "lgr09/SWR216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "lgr09/PRC214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys/WND214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys/SBE37_2053",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2006_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "1961",
+     "depth_m": 6.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2006_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 8,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2006_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2006_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS7"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "instrument counts differ between sources: data files 8, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS7",
+   "oceanops": {
+    "id": 1110018,
+    "ref": "4800401_006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2008-07-29",
+   "water_depth_m": 4983.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2007-04-19",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "RB-07-02",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2008-07-29",
+    "cruise": "Oceanus449-1",
+    "ship": "Oceanus",
+    "ship_ices": "32OC"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "lgr21/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "lgr21/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "lgr03/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "lgr21/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "lgr03/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "lgr21/",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "lgr21/",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      100.0,
+      150.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_T30min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      90.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_TS5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "1226",
+     "depth_m": 6.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2007_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 12,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2007_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2007_D_T30min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2007_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2007_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2007_D_TS5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2007_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS8"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 12, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS8",
+   "oceanops": {
+    "id": 1110017,
+    "ref": "4800401_007"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2009-07-01",
+   "water_depth_m": 5045.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2008-07-28",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "Oceanus449-1",
+    "ship": "Oceanus",
+    "ship_ices": "32OC"
+   },
+   "recovered": {
+    "date": "2009-07-01",
+    "cruise": "RB 09-03",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "lgr16/221",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "lgr16/216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "lgr16/212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "lgr16/501",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "lgr16/213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "lgr16/222",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "lgr16/3604",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      90.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_T15min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      80.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_TS5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "432",
+     "depth_m": 6.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2008_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 12,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2008_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2008_D_T15min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2008_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2008_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2008_D_TS5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2008_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 12, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS9",
+   "oceanops": {
+    "id": 1110016,
+    "ref": "4800401_008"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2010-12-11",
+   "water_depth_m": 4990.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2009-06-29",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "RB 09-03",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2010-12-11",
+    "cruise": "RB 10-09",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "503",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "222",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "204",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "3605",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      10.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_T10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Teledyne-RDI Aquadopp_CM and RDI Workhorse",
+     "serial": "1226",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      2.0,
+      6.0
+     ],
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2009_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 12,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2009_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2009_D_T10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2009_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2009_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2009_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2009_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "5 instrument(s) without serial number",
+    "1 instrument(s) without depth or height",
+    "instrument counts differ between sources: data files 12, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS10",
+   "oceanops": {
+    "id": 1110015,
+    "ref": "4800401_009"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2011-11-28",
+   "water_depth_m": 5034.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2010-12-10",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "RB 10-09",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2011-11-28",
+    "cruise": "RB 11-03",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys2/213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys2/203",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys1/209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys1/226",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys1/216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys2/206",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys2/3604",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      10.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_T10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "5973",
+     "depth_m": 12.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2010_D_surfV.cdl",
+     "accuracy": null,
+     "mount": null
+    }
+   ],
+   "instrument_counts": {
+    "data files": 12,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2010_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2010_D_T10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2010_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2010_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2010_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2010_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 12, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS11",
+   "oceanops": {
+    "id": 1110014,
+    "ref": "4800401_010"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2012-05-02",
+   "water_depth_m": 4978.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2011-11-25",
+    "lat": 14.8,
+    "lon": -51.0,
+    "cruise": "RB 11-03",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2012-12-04",
+    "cruise": "PC 12-08",
+    "ship": "Pisces",
+    "ship_ices": "334B"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "lgr6/501",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "lgr6/505",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "lgr3/207",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "lgr3/211",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "lgr3/212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "lgr6/344",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "lgr6/3605",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 16",
+     "serial": "2323",
+     "depth_m": 4940.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_deepTS-SBE16-2323.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 16",
+     "serial": "2324",
+     "depth_m": 4940.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_deepTS-SBE16-2324.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      10.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_T10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9407",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2011_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 14,
+    "OceanOPS": 1
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2011_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2011_D_deepTS-SBE16-2323.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2011_D_deepTS-SBE16-2324.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2011_D_T10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2011_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2011_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2011_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2011_D_surfV.cdl"
+   ],
+   "notes": [
+    "buoy went adrift in May 2012; meteorological data end on 2 May 2012"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "derived from cruise name",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 14, OceanOPS 1"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS12",
+   "oceanops": {
+    "id": 1110013,
+    "ref": "4800401_011"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2013-10-24",
+   "water_depth_m": 5035.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2012-12-03",
+    "lat": 14.7492166666667,
+    "lon": -50.9496,
+    "cruise": "PC 12-08",
+    "ship": "Pisces",
+    "ship_ices": "334B"
+   },
+   "recovered": {
+    "date": "2013-10-25",
+    "cruise": "RB 13-05",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys2/231",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys2/503",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "sys2/224",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "sys2/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "sys2/206",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "sys2/207",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "sys1/1836",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 16",
+     "serial": "1877",
+     "depth_m": 4998.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_deepTS-SBE16-1877.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      10.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_T10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9467",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2012_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 13,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2012_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2012_D_deepTS-SBE16-1877.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2012_D_T10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2012_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2012_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2012_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2012_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 13, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS13",
+   "oceanops": {
+    "id": 1110012,
+    "ref": "4800401_012"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2014-09-22",
+   "water_depth_m": 4975.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2013-10-23",
+    "lat": 14.82525,
+    "lon": -51.0167166666667,
+    "cruise": "RB-13-05",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2014-12-15",
+    "cruise": "EN-549",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "501",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "505",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "211",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M. Young 50202 Precipitation Gauge",
+     "serial": "212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0671",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": "Lab calibration, 1 mm/hr (Serra et al., 2001).  Manufacturer spec fpr rain level is 1 mm",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "219",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "3601",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 16",
+     "serial": "2323",
+     "depth_m": 4927.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_deepTS-SBE16-2323.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 16",
+     "serial": "2324",
+     "depth_m": 4927.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_deepTS-SBE16-2324.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 5.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      45.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9407",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2013_D_surfV.cdl",
+     "accuracy": null,
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 13,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2013_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2013_D_deepTS-SBE16-2323.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2013_D_deepTS-SBE16-2324.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2013_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2013_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2013_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2013_D_surfV.cdl"
+   ],
+   "notes": [
+    "buoy went adrift in September 2014; deployed on RB-13-05 (Ronald H. Brown), not Endeavor as in OceanOPS"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "Project Office / PI",
+    "deployed.ship_ices": "Project Office / PI",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "3 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 13, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS14",
+   "oceanops": {
+    "id": 1110011,
+    "ref": "4800401_013"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2016-02-04",
+   "water_depth_m": 5027.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2014-12-13",
+    "lat": 14.744,
+    "lon": -50.9618333333333,
+    "cruise": "EN549",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "recovered": {
+    "date": "2016-02-04",
+    "cruise": "EN573",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "221",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "219",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": "UOP lab calibration: 0.2 mb; Mfgr: 0.02% F.S.",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",
+     "serial": "209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2\\t(Colbo & Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Laboratory Precision Spectral Pyranometer (PSP)",
+     "serial": "214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": "Comparison to standard, 2 W/m^2 \\t(Colbo &amp; Weller, 2008)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Vaisala WXT520",
+     "serial": "005",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0683",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": "5%",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R. M. Young 5103 Wind Monitor",
+     "serial": "206",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": "UOP lab calibration, 1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37-SM",
+     "serial": "1836",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11392",
+     "depth_m": 4989.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_deepTS-SBE37WP-11392.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11393",
+     "depth_m": 4989.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_deepTS-SBE37WP-11393.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      10.0,
+      160.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_T10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      5.0,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_T5min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      25.0,
+      65.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_TS10min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": 0.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_TS1min.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9467",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2014_D_surfV.cdl",
+     "accuracy": null,
+     "mount": null
+    }
+   ],
+   "instrument_counts": {
+    "data files": 14,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2014_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2014_D_deepTS-SBE37WP-11392.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2014_D_deepTS-SBE37WP-11393.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2014_D_T10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2014_D_T5min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2014_D_TS10min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/temperature/OS_NTAS_2014_D_TS1min.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2014_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "4 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 14, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS15",
+   "oceanops": {
+    "id": 1110010,
+    "ref": "4800401_014"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2017-01-31",
+   "water_depth_m": 4983.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2016-02-02",
+    "lat": 14.825,
+    "lon": -51.0163,
+    "cruise": "EN573",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "recovered": {
+    "date": "2017-01-31",
+    "cruise": "EN590",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "sys2/156",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "sys2/212",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Infrared Radiometer (PIR)",
+     "serial": "sys2/208",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Spectral Pyranometer (PSP)",
+     "serial": "sys2/503",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Vaisala WXT520",
+     "serial": "wxt520/006",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0683",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 05103 wind monitor",
+     "serial": "sys2/239",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37",
+     "serial": "sys1/3601",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "temperature"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "WHOI and Star Engineering ASIMet Logger",
+     "serial": "lgr5, lgr6",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL1401",
+     "variables": [
+      "salinity"
+     ],
+     "file": "OS_NTAS_2016_D_M.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      0.78,
+      70.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2016_D_TS.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "12688",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2016_D_surfV.cdl",
+     "accuracy": null,
+     "mount": null
+    }
+   ],
+   "instrument_counts": {
+    "data files": 10,
+    "OceanOPS": 0
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2016_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2016_D_TS.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2016_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "1 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 10, OceanOPS 0"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS16",
+   "oceanops": {
+    "id": 1107936,
+    "ref": "4800401_015"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2018-06-12",
+   "water_depth_m": 5040.0,
+   "pi": "Albert Plueddemann",
+   "institution": "WHOI",
+   "deployed": {
+    "date": "2017-01-30",
+    "lat": 14.754,
+    "lon": -50.951,
+    "cruise": "EN590",
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "recovered": {
+    "date": "2018-06-12",
+    "cruise": "PC1803",
+    "ship": "Pisces",
+    "ship_ices": "334B"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "226",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "505",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Infrared Radiometer (PIR)",
+     "serial": "254",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Spectral Pyranometer (PSP)",
+     "serial": "209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Vaisala WXT520",
+     "serial": "1",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0683",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": "better than 5%",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 05103 wind monitor",
+     "serial": "207",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": "1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37",
+     "serial": "2054",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2017_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      0.75,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2017_D_TS.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11392",
+     "depth_m": 4962.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2017_D_deepTS-SBE37WP-11392.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11393",
+     "depth_m": 4962.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2017_D_deepTS-SBE37WP-11393.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9407",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2017_D_surfV.cdl",
+     "accuracy": "speed: 0.5cm/s + 1% of measured value, direction: 2 degrees, temperature: 0.1 degC, pressure: 0.5%",
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 11,
+    "OceanOPS": 31
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2017_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2017_D_TS.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2017_D_deepTS-SBE37WP-11392.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2017_D_deepTS-SBE37WP-11393.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2017_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "derived from cruise name",
+    "instruments": "data files"
+   },
+   "issues": [
+    "1 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 11, OceanOPS 31"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS17",
+   "oceanops": {
+    "id": 1115251,
+    "ref": "4800401_016"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2020-01-16",
+   "water_depth_m": 5021.0,
+   "pi": "Albert Plueddemann",
+   "institution": "Woods Hole Oceanographic Institution",
+   "deployed": {
+    "date": "2018-06-11",
+    "lat": 14.824,
+    "lon": -51.017,
+    "cruise": "PC 18-03",
+    "ship": "Pisces",
+    "ship_ices": "334B"
+   },
+   "recovered": {
+    "date": "2020-01-16",
+    "cruise": "RB 20-01",
+    "ship_ices": "33RO",
+    "ship": "Ronald H. Brown"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "299",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Infrared Radiometer (PIR)",
+     "serial": "253",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Spectral Pyranometer (PSP)",
+     "serial": "213",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Vaisala WXT520",
+     "serial": "202",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0683",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": "better than 5%",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 05103 wind monitor",
+     "serial": "210",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0260",
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": "1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37",
+     "serial": null,
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2018_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "(not in file header)",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": [
+      0.75,
+      110.0
+     ],
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2018_D_TS.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11380",
+     "depth_m": 4983.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2018_D_deepTS-SBE37WP-11380.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11381",
+     "depth_m": 4983.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2018_D_deepTS-SBE37WP-11381.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "12688",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2018_D_surfV.cdl",
+     "accuracy": "speed: 0.5cm/s + 1% of measured value, direction: 2 degrees, temperature: 0.1 degC, pressure: 0.5%",
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 11,
+    "OceanOPS": 6
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2018_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2018_D_TS.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2018_D_deepTS-SBE37WP-11380.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2018_D_deepTS-SBE37WP-11381.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2018_D_surfV.cdl"
+   ],
+   "notes": [],
+   "sources": [
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "data files",
+    "recovered.ship_ices": "derived from cruise name",
+    "recovered.ship": "ICES code",
+    "instruments": "data files"
+   },
+   "issues": [
+    "2 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 11, OceanOPS 6"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS18",
+   "oceanops": {
+    "id": 1126935,
+    "ref": "4800401_017"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401.",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2020-04-28",
+   "water_depth_m": 5055.0,
+   "pi": "Albert Plueddemann",
+   "institution": "Woods Hole Oceanographic Institution",
+   "deployed": {
+    "date": "2020-01-10",
+    "lat": 14.739,
+    "lon": -50.97,
+    "cruise": "RB-20-01",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2020-04-01"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "223",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0617",
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0708",
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Infrared Radiometer (PIR)",
+     "serial": "206",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0083",
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Spectral Pyranometer (PSP)",
+     "serial": "214",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0666",
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Vaisala WXT520",
+     "serial": "209",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": "TOOL0683",
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": "",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 05103 wind monitor",
+     "serial": "225",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": "1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37",
+     "serial": "3602",
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11392",
+     "depth_m": 5017.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020_D_deepTS-SBE37WP-11392.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "11393",
+     "depth_m": 5017.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020_D_deepTS-SBE37WP-11393.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "9407",
+     "depth_m": 5.7,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020_D_surfV.cdl",
+     "accuracy": "speed: 0.5cm/s + 1% of measured value, direction: 2 degrees, temperature: 0.1 degC, pressure: 0.5%",
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 10,
+    "OceanOPS": 38
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2020_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2020_D_deepTS-SBE37WP-11392.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2020_D_deepTS-SBE37WP-11393.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2020_D_surfV.cdl"
+   ],
+   "notes": [
+    "buoy went adrift in April 2020; recovery cruise to be confirmed by WHOI"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "data files"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "instrument counts differ between sources: data files 10, OceanOPS 38"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS19",
+   "oceanops": {
+    "id": 1132453,
+    "ref": "4800401_018"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "48401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "data_end": "2021-11-13",
+   "water_depth_m": 4985.0,
+   "pi": "Albert Plueddemann",
+   "institution": "Woods Hole Oceanographic Institution",
+   "deployed": {
+    "date": "2020-10-22",
+    "lat": 14.825,
+    "lon": -51.016,
+    "cruise": "RB-20-06",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2021-11-11",
+    "cruise": "PC-21-07",
+    "ship_ices": "334B",
+    "ship": "Pisces"
+   },
+   "instruments": [
+    {
+     "model": "Rotronic MP-101A",
+     "serial": "258",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "air temperature",
+      "relative humidity"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Heise DXD",
+     "serial": "502",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "air pressure"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Infrared Radiometer (PIR)",
+     "serial": "253",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "longwave radiation"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Eppley Precision Spectral Pyranometer (PSP)",
+     "serial": "216",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "shortwave radiation"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": null,
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 50202 Self-siphoning rain gauge",
+     "serial": "218",
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "precipitation"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": "Manufacturer spec, 1 mm, Lab calibration, 1 mm/hr (Serra et al.,2001)",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "R.M.Young 05103 wind monitor",
+     "serial": null,
+     "depth_m": null,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "wind"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": "1%, 3 degrees",
+     "mount": "on surface buoy tower"
+    },
+    {
+     "model": "Seabird Electronics SBE 37",
+     "serial": null,
+     "depth_m": 1.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020-10_D_M.cdl",
+     "accuracy": null,
+     "mount": "below surface buoy hull"
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "12246",
+     "depth_m": 4983.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020-10_D_deepTS-SBE37WP-12246.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Sea-Bird SBE 37WP",
+     "serial": "12247",
+     "depth_m": 4983.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "pressure",
+      "salinity",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020-10_D_deepTS-SBE37WP-12247.cdl",
+     "accuracy": null,
+     "mount": null
+    },
+    {
+     "model": "Nortek Aquadopp_CM",
+     "serial": "12688",
+     "depth_m": 13.0,
+     "height_m": null,
+     "depth_range_m": null,
+     "l22": null,
+     "variables": [
+      "current",
+      "pressure",
+      "temperature"
+     ],
+     "file": "OS_NTAS_2020-10_D_surfV.cdl",
+     "accuracy": "speed: 0.5cm/s + 1% of measured value, direction: 2 degrees, temperature: 0.1 degC, pressure: 0.5%",
+     "mount": "on mooring line of surface mooring"
+    }
+   ],
+   "instrument_counts": {
+    "data files": 10,
+    "OceanOPS": 34
+   },
+   "links": [
+    "https://uop.whoi.edu/currentprojects/NTAS/data/OS_NTAS_2020-10_D_M.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2020-10_D_deepTS-SBE37WP-12246.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/deepTS/OS_NTAS_2020-10_D_deepTS-SBE37WP-12247.cdl",
+    "https://uop.whoi.edu/currentprojects/NTAS/data/vel/OS_NTAS_2020-10_D_surfV.cdl"
+   ],
+   "notes": [
+    "recovery cruise taken to be the cruise that deployed NTAS20"
+   ],
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "data files",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "data_end": "data files",
+    "water_depth_m": "data files",
+    "pi": "data files",
+    "institution": "data files",
+    "deployed.date": "data files",
+    "deployed.lat": "data files",
+    "deployed.lon": "data files",
+    "deployed.cruise": "data files",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "Project Office / PI",
+    "recovered.ship_ices": "derived from cruise name",
+    "recovered.ship": "ICES code",
+    "instruments": "data files"
+   },
+   "issues": [
+    "2 instrument(s) without serial number",
+    "instrument counts differ between sources: data files 10, OceanOPS 34"
+   ]
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "name": "NTAS20",
+   "oceanops": {
+    "id": 1140415,
+    "ref": "4800401_019"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4800401",
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -5044.0,
+   "deployed": {
+    "date": "2021-11-12",
+    "lat": 14.7483,
+    "lon": -50.9367,
+    "cruise": "PC-21-07",
+    "ship": "Pisces",
+    "ship_ices": "334B"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8752",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5283",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "6983",
+     "depth_m": 0.9,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8743",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "669",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "7697",
+     "depth_m": 15.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "7695",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "684",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "685",
+     "depth_m": 55.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5287",
+     "depth_m": 160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11393",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5286",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "6979",
+     "depth_m": 0.9,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RBR_SOLO_D",
+     "serial": "78198",
+     "depth_m": 6.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RBR_SOLO_D",
+     "serial": "78197",
+     "depth_m": 83.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8744",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5284",
+     "depth_m": 130.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12391",
+     "depth_m": 54.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8746",
+     "depth_m": 45.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8751",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8748",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8749",
+     "depth_m": 65.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "683",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5285",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11392",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "6982",
+     "depth_m": 0.9,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARODDI_CTD",
+     "serial": "5282",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_ADCM",
+     "serial": "5973",
+     "depth_m": 13.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8750",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "686",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8745",
+     "depth_m": 35.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8747",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8753",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8754",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "6980",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "23281",
+     "depth_m": 85.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_ADCM",
+     "serial": "9407",
+     "depth_m": 5.7,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 37
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "2 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

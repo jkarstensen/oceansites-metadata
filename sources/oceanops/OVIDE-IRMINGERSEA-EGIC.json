@@ -1,0 +1,516 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2D",
+   "oceanops": {
+    "id": 1132234,
+    "ref": "4801035"
+   },
+   "wmo": "4801035",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-11",
+    "lat": 59.8158,
+    "lon": -42.3187,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2006-06-22",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -518.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4611",
+     "depth_m": 196.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12678",
+     "depth_m": 218.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12679",
+     "depth_m": 417.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2E",
+   "oceanops": {
+    "id": 1132235,
+    "ref": "4801036"
+   },
+   "wmo": "4801036",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-11",
+    "lat": 59.9055,
+    "lon": -42.595,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2005-09-07",
+    "cruise": "CFER1",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "water_depth_m": -189.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4506",
+     "depth_m": 189.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ADCP_300K",
+     "serial": "3835",
+     "depth_m": 189.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2A",
+   "oceanops": {
+    "id": 1132231,
+    "ref": "4801032"
+   },
+   "wmo": "4801032",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-13",
+    "lat": 59.6537,
+    "lon": -41.7933,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2006-06-17",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -1893.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM7",
+     "serial": "9940",
+     "depth_m": 191.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "2345",
+     "depth_m": 169.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10231",
+     "depth_m": 1596.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10234",
+     "depth_m": 1792.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10229",
+     "depth_m": 693.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10230",
+     "depth_m": 1194.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2B",
+   "oceanops": {
+    "id": 1132232,
+    "ref": "4801033"
+   },
+   "wmo": "4801033",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-13",
+    "lat": 59.7535,
+    "lon": -42.1242,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2006-06-21",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -1732.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10245",
+     "depth_m": 1629.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10244",
+     "depth_m": 1430.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4609",
+     "depth_m": 186.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10240",
+     "depth_m": 614.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10243",
+     "depth_m": 1022.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10238",
+     "depth_m": 206.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2C",
+   "oceanops": {
+    "id": 1132233,
+    "ref": "4801034"
+   },
+   "wmo": "4801034",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-06-13",
+    "lat": 59.8015,
+    "lon": -42.277,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2005-09-07",
+    "cruise": "CFER1",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "water_depth_m": -1028.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10235",
+     "depth_m": 627.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12288",
+     "depth_m": 828.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4610",
+     "depth_m": 219.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ADCP_75K",
+     "serial": "991",
+     "depth_m": 530.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12514",
+     "depth_m": 926.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2C_Bis",
+   "oceanops": {
+    "id": 1132236,
+    "ref": "4801034_001"
+   },
+   "wmo": "4801034",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-09-18",
+    "lat": 59.7947,
+    "lon": -42.269,
+    "cruise": "CFER1",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2006-06-22",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -1135.0,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10232",
+     "depth_m": 1033.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1593",
+     "depth_m": 1039.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "4008",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_75K",
+     "serial": "881",
+     "depth_m": 536.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "454",
+     "depth_m": 940.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10233",
+     "depth_m": 933.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10743",
+     "depth_m": 733.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2E_Bis",
+   "oceanops": {
+    "id": 1132237,
+    "ref": "4801036_001"
+   },
+   "wmo": "4801036",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-09-18",
+    "lat": 59.9313,
+    "lon": -42.9683,
+    "cruise": "CFER1",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2020-07-01",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "water_depth_m": -185.0,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "3999",
+     "depth_m": 185.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_300K",
+     "serial": "3835",
+     "depth_m": 185.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

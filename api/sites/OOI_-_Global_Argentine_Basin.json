@@ -1,0 +1,160 @@
+{
+ "site": "OOI - Global Argentine Basin",
+ "deployments": [
+  {
+   "site": "OOI - Global Argentine Basin",
+   "site_id": 1501,
+   "name": "Global Argentine Basin Apex Surface Mooring (GA01SUMO)",
+   "oceanops": {
+    "id": 1028095,
+    "ref": "3301751"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "3301751",
+   "programme": "OS - OOI - Coastal and Global Scale Nodes",
+   "country": "United States",
+   "status": "data retrieved",
+   "water_depth_m": -5200.0,
+   "deployed": {
+    "date": "2015-03-15",
+    "lat": -42.5193,
+    "lon": -42.9223,
+    "cruise": "33AT20150308",
+    "ship": "Atlantis",
+    "ship_ices": "33AT"
+   },
+   "recovered": {
+    "date": "2018-01-14",
+    "cruise": "33AT20180105",
+    "ship": "Atlantis",
+    "ship_ices": "33AT"
+   },
+   "instruments": [
+    {
+     "model": "ASIMet LOGR53",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Downwelling Shortwave Flux In Air",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Long-wave radiation (downwelling)",
+      "Rain",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+_V2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SAMI",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4831",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SAMI_CO2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "WETLABS_ECO_TRIPLET",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration",
+      "Fluorescence (DOM)"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "9 instrument(s) without serial number",
+    "9 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

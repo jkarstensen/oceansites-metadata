@@ -1,0 +1,139 @@
+{
+ "site": "WEDDELAWI257",
+ "deployments": [
+  {
+   "site": "WEDDELAWI257",
+   "site_id": 1386,
+   "name": "AWI257-1",
+   "oceanops": {
+    "id": 1127147,
+    "ref": "7801010"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801010",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4293.0,
+   "deployed": {
+    "date": "2017-01-23",
+    "lat": -64.22,
+    "lon": -47.49,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2019-01-27"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "WEDDELAWI257",
+   "site_id": 1386,
+   "name": "AWI257-2",
+   "oceanops": {
+    "id": 1127148,
+    "ref": "7801010_001"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801010",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4215.0,
+   "deployed": {
+    "date": "2019-01-27",
+    "lat": -64.22,
+    "lon": -47.49,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9493",
+     "depth_m": 4285.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "11888",
+     "depth_m": 813.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "10944",
+     "depth_m": 814.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

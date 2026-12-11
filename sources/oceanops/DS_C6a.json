@@ -1,0 +1,96 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "DS_C6a",
+   "site_id": 1731,
+   "name": "DS_C6a",
+   "oceanops": {
+    "id": 1132053,
+    "ref": "TMP-20172470"
+   },
+   "wmo": null,
+   "programme": "OS-UW",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-09-12",
+    "lat": 67.0375,
+    "lon": -56.6769,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2009-10-11",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3311",
+     "depth_m": 388.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": "7671",
+     "depth_m": 387.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "DS_C6a",
+   "site_id": 1731,
+   "name": "DS_C6a",
+   "oceanops": {
+    "id": 1132054,
+    "ref": "TMP-1742817910"
+   },
+   "wmo": null,
+   "programme": "OS-UW",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-10-20",
+    "lat": 67.071,
+    "lon": -56.678,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2010-09-08",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": "4019",
+     "depth_m": 275.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

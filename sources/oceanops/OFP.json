@@ -1,0 +1,94 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "OFP",
+   "site_id": 305,
+   "name": "OFP",
+   "oceanops": {
+    "id": 1028093,
+    "ref": "TMPMCBDA2PKST"
+   },
+   "wmo": null,
+   "programme": "OS-BIOS",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2020-08-09",
+    "lat": 31.91,
+    "lon": -64.08,
+    "cruise": null,
+    "ship": "Sanco Atlantic",
+    "ship_ices": "BHDW"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4500.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 1500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "",
+     "depth_m": 3200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

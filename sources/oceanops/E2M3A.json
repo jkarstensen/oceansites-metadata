@@ -1,0 +1,2043 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_01",
+   "oceanops": {
+    "id": 1109858,
+    "ref": "6100278"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-11-01",
+    "lat": 41.8336,
+    "lon": 17.75,
+    "cruise": "VECTOR-AM3-2006",
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "recovered": {
+    "date": "2007-04-12",
+    "cruise": null,
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_02",
+   "oceanops": {
+    "id": 1128594,
+    "ref": "6100278_001"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-04-01",
+    "lat": 41.8336,
+    "lon": 17.7498,
+    "cruise": "VECTOR-AM3-2007",
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "recovered": {
+    "date": "2008-01-26",
+    "cruise": null,
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "water_depth_m": -1204.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_03",
+   "oceanops": {
+    "id": 1128595,
+    "ref": "6100278_002"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-01-27",
+    "lat": 41.8377,
+    "lon": 17.756,
+    "cruise": "VECTOR-AM3-2008",
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "recovered": {
+    "date": "2008-10-18",
+    "cruise": null,
+    "ship": "Minerva Uno",
+    "ship_ices": "48QL"
+   },
+   "water_depth_m": -1204.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_04",
+   "oceanops": {
+    "id": 1128596,
+    "ref": "6100278_003"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-10-25",
+    "lat": 41.8355,
+    "lon": 17.745,
+    "cruise": "EuroSITES-ADR02",
+    "ship": "Urania",
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2009-07-19",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1204.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1190.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_05",
+   "oceanops": {
+    "id": 1128597,
+    "ref": "6100278_004"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-10-15",
+    "lat": 41.5265,
+    "lon": 18.076,
+    "cruise": "EuroSITES",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2010-04-05",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1187.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_06",
+   "oceanops": {
+    "id": 1128598,
+    "ref": "6100278_005"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-05-27",
+    "lat": 41.5322,
+    "lon": 18.083,
+    "cruise": "EuroSITES",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2012-05-25",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1193.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_07",
+   "oceanops": {
+    "id": 1128599,
+    "ref": "6100278_006"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-05-25",
+    "lat": 41.532,
+    "lon": 18.086,
+    "cruise": "EuroSITES",
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2013-03-23",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1175.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "19",
+     "depth_m": 1170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4514",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_08",
+   "oceanops": {
+    "id": 1128600,
+    "ref": "6100278_007"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-03-26",
+    "lat": 41.5193,
+    "lon": 18.089,
+    "cruise": "RITMARE01",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2013-11-17",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4596",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4593",
+     "depth_m": 1172.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "591",
+     "depth_m": 1180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_09",
+   "oceanops": {
+    "id": 1128601,
+    "ref": "6100278_008"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-11-26",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03 -RIT02",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2014-03-07",
+    "cruise": null,
+    "ship": "Urania",
+    "ship_ices": null
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10598",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 565.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 365.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10597",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 765.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1161.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1156.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20470",
+     "depth_m": 360.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_10",
+   "oceanops": {
+    "id": 1128602,
+    "ref": "6100278_009"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-03-12",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03-RIT03",
+    "ship": "Urania",
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2014-09-10",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10598",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4514",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 117.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_11",
+   "oceanops": {
+    "id": 1128603,
+    "ref": "6100278_010"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-09-14",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03-RIT03",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2015-03-26",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 117.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4593",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4514",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_12",
+   "oceanops": {
+    "id": 1128604,
+    "ref": "6100278_011"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-04-01",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03-RIT04",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2015-10-29",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4513",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "13121",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4593",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_13",
+   "oceanops": {
+    "id": 1128605,
+    "ref": "6100278_012"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-10-26",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03-RIT05",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2017-03-18",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4514",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1164.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 325.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4513",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "13121",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_14",
+   "oceanops": {
+    "id": 1128607,
+    "ref": "6100278_013"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-03-26",
+    "lat": 41.5324,
+    "lon": 18.087,
+    "cruise": "FIX03-RIT07",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2018-10-07",
+    "cruise": null,
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "13121",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4593",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6273",
+     "depth_m": 325.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1164.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4514",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_15",
+   "oceanops": {
+    "id": 1027950,
+    "ref": "6100278_014"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-10-09",
+    "lat": 41.5367,
+    "lon": 18.208,
+    "cruise": "FIXO3-EMSO08",
+    "ship": "Ogs-Explora",
+    "ship_ices": "48AZ"
+   },
+   "recovered": {
+    "date": "2019-10-19",
+    "cruise": null,
+    "ship": "Laura Bassi",
+    "ship_ices": "487A"
+   },
+   "water_depth_m": -1185.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4514",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "4515",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NKE_SP2T",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "10599",
+     "depth_m": 1164.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NKE_SP2T",
+     "serial": "10598",
+     "depth_m": 325.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "1230",
+     "depth_m": 1170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5057",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NKE_SP2T",
+     "serial": "13121",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_16",
+   "oceanops": {
+    "id": 1128606,
+    "ref": "6100278_015"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-10-20",
+    "lat": 41.5356,
+    "lon": 18.054,
+    "cruise": "FIXO3-EMSO09",
+    "ship": "Laura Bassi",
+    "ship_ices": "487A"
+   },
+   "recovered": {
+    "date": "2021-11-13",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1160.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "13121",
+     "depth_m": 736.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NKE_SP2T",
+     "serial": "34101",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4514",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10599",
+     "depth_m": 1164.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4515",
+     "depth_m": 525.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+",
+     "serial": "6274",
+     "depth_m": 325.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS5",
+     "serial": "",
+     "depth_m": 110.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "1230",
+     "depth_m": 1170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "20370",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "E2M3A",
+   "site_id": 149,
+   "name": "E2M3A_17",
+   "oceanops": {
+    "id": 1148566,
+    "ref": "6100278_016"
+   },
+   "wmo": "6100278",
+   "programme": "OS-OGS",
+   "country": "Italy",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2021-11-13",
+    "lat": 41.5361,
+    "lon": 18.065,
+    "cruise": "FIX03-EMSO10",
+    "ship": "G. Dallaporta",
+    "ship_ices": "48DP"
+   },
+   "recovered": {
+    "date": "2022-10-29",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -1187.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "13121",
+     "depth_m": 1160.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NKE_WiSensTD_1000",
+     "serial": "5244",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "9974",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": "10597",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NKE_WiSensTD_1000",
+     "serial": "4E80",
+     "depth_m": 750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ADCP_RDI_150kHz",
+     "serial": "8116",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_SIGNATURE_55",
+     "serial": "45311-1-1106",
+     "depth_m": 320.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4513",
+     "depth_m": 750.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS3",
+     "serial": "",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NKE_WiSensTD_1000",
+     "serial": " 4E7F",
+     "depth_m": 170.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NKE_WiSensTD_1000",
+     "serial": "5248",
+     "depth_m": 550.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4593",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_IW_RCM",
+     "serial": "2359",
+     "depth_m": 1165.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NKE_WiSensTD_1000",
+     "serial": "5246",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "TECHNICAP_PPS3",
+     "serial": "",
+     "depth_m": 1150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ]
+  }
+ ]
+}

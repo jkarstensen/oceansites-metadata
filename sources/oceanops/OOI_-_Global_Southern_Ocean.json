@@ -1,0 +1,130 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "OOI - Global Southern Ocean",
+   "site_id": 1502,
+   "name": "Global Southern Ocean Apex Surface Mooring (GS01SUMO)",
+   "oceanops": {
+    "id": 1028098,
+    "ref": "3401722"
+   },
+   "wmo": "3401722",
+   "programme": "OS - OOI - Coastal and Global Scale Nodes",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-02-18",
+    "lat": -54.4068,
+    "lon": -89.2796,
+    "cruise": "33AT20150212",
+    "ship": "Atlantis",
+    "ship_ices": "33AT"
+   },
+   "recovered": {
+    "date": "2020-01-20",
+    "cruise": "74EQ20200116",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "water_depth_m": -4800.0,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ASIMet LOGR53",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Downwelling Shortwave Flux In Air",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Long-wave radiation (downwelling)",
+      "Rain",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "WETLABS_ECO_TRIPLET",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SAMI_CO2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16+_V2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4831",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SAMI",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    }
+   ]
+  }
+ ]
+}

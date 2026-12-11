@@ -1,0 +1,111 @@
+{
+ "site": "11S_34W_K5",
+ "deployments": [
+  {
+   "site": "11S_34W_K5",
+   "site_id": 1425,
+   "name": "11S_34W_K5_01",
+   "oceanops": {
+    "id": 1131155,
+    "ref": "3801005"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "3801005",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4600.0,
+   "deployed": {
+    "date": "2000-03-21",
+    "lat": -11.47,
+    "lon": -34.215,
+    "cruise": "06M320000316",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2002-02-04",
+    "cruise": "33RO20020201",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "03",
+     "depth_m": 1897.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "FSI_ACM_PLUS",
+     "serial": "1374",
+     "depth_m": 2397.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "16",
+     "depth_m": 3998.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "141",
+     "depth_m": 1404.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "FSI_ACM_PLUS",
+     "serial": "1376",
+     "depth_m": 3404.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

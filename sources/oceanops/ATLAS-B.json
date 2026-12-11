@@ -1,0 +1,47 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "ATLAS-B",
+   "site_id": 96,
+   "name": "ATLAS-B",
+   "oceanops": {
+    "id": 1028012,
+    "ref": "3100376"
+   },
+   "wmo": "3100376",
+   "programme": "OS-USP",
+   "country": "Brazil",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-04-20",
+    "lat": -28.49,
+    "lon": -44.02,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": -4000.0,
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 4000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "site": "DS_C6",
+ "deployments": [
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132043,
+    "ref": "TMP-1958207243"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-09-24",
+    "lat": 67.0694,
+    "lon": -56.6814
+   },
+   "recovered": {
+    "date": "2005-09-07"
+   },
+   "instruments": [
+    {
+     "model": "UPWARD_LOOKING_SONAR",
+     "serial": "306",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3300",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "5572",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3877",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132044,
+    "ref": "TMP1150109628"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2005-09-15",
+    "lat": 67.0706,
+    "lon": -56.6826
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3305",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "6403",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3877",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132045,
+    "ref": "TMP-2046954486"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-10-17",
+    "lat": 67.0698,
+    "lon": -56.6812
+   },
+   "recovered": {
+    "date": "2007-10-06"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3298",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "UPWARD_LOOKING_SONAR",
+     "serial": "305",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3743",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132046,
+    "ref": "TMP-1678157701"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-10-15",
+    "lat": 67.0708,
+    "lon": -56.682
+   },
+   "recovered": {
+    "date": "2008-09-03"
+   },
+   "instruments": [
+    {
+     "model": "UPWARD_LOOKING_SONAR",
+     "serial": "47",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3301",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "5032",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "9714",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132047,
+    "ref": "TMP-455699492"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-09-16",
+    "lat": 67.0713,
+    "lon": -56.6808
+   },
+   "recovered": {
+    "date": "2009-10-11"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3300",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "3306",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132048,
+    "ref": "TMP725859395"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-10-18",
+    "lat": 67.071,
+    "lon": -56.68
+   },
+   "recovered": {
+    "date": "2010-09-08"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "4259",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "UPWARD_LOOKING_SONAR",
+     "serial": "17",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7255",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132049,
+    "ref": "TMP1854026177"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-09-13",
+    "lat": 67.072,
+    "lon": -56.681
+   },
+   "recovered": {
+    "date": "2011-10-04"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "4602",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3836",
+     "depth_m": 106.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3310",
+     "depth_m": 251.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3297",
+     "depth_m": 106.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132050,
+    "ref": "TMP1674920006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-10-04",
+    "lat": 67.071,
+    "lon": -56.681
+   },
+   "recovered": {
+    "date": "2013-09-15"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5535",
+     "depth_m": 251.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "5529",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "5002",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "15907",
+     "depth_m": 104.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8402",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132051,
+    "ref": "TMP-1824305340"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-09-16",
+    "lat": 67.071,
+    "lon": -56.683
+   },
+   "recovered": {
+    "date": "2015-09-10"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8400",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3300",
+     "depth_m": 104.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3310",
+     "depth_m": 251.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "4154",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3750",
+     "depth_m": 104.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132052,
+    "ref": "TMP840727321"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-UW",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-09-10",
+    "lat": 67.07,
+    "lon": -56.682
+   },
+   "recovered": {
+    "date": "2017-09-12"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8409",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3836",
+     "depth_m": 104.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "464",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "7258",
+     "depth_m": 104.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

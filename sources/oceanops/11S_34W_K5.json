@@ -1,0 +1,84 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "11S_34W_K5",
+   "site_id": 1425,
+   "name": "11S_34W_K5_01",
+   "oceanops": {
+    "id": 1131155,
+    "ref": "3801005"
+   },
+   "wmo": "3801005",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-03-21",
+    "lat": -11.47,
+    "lon": -34.215,
+    "cruise": "06M320000316",
+    "ship": "Meteor",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2002-02-04",
+    "cruise": "33RO20020201",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "water_depth_m": -4600.0,
+   "instruments": [
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "03",
+     "depth_m": 1897.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "FSI_ACM_PLUS",
+     "serial": "1374",
+     "depth_m": 2397.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "16",
+     "depth_m": 3998.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "141",
+     "depth_m": 1404.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "FSI_ACM_PLUS",
+     "serial": "1376",
+     "depth_m": 3404.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

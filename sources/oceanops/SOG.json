@@ -1,0 +1,108 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "SOG",
+   "site_id": 216,
+   "name": "SOG-1",
+   "oceanops": {
+    "id": 1109829,
+    "ref": "TMP420702986"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-04-30",
+    "lat": -18.54,
+    "lon": -25.1,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": "2009-05-19",
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "site": "SOG",
+   "site_id": 216,
+   "name": "SOG-1",
+   "oceanops": {
+    "id": 1028135,
+    "ref": "TMPWWALUVHAQZ"
+   },
+   "wmo": null,
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-20",
+    "lat": -18.54,
+    "lon": -25.1,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "7432",
+     "depth_m": 2600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean Current - Speed",
+      "Time"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12668",
+     "depth_m": 2600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ]
+  }
+ ]
+}

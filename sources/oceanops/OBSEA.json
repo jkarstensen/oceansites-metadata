@@ -1,0 +1,177 @@
+{
+ "source": "OceanOPS",
+ "retrieved": "2026-12-11T15:20:53.138178Z",
+ "deployments": [
+  {
+   "site": "OBSEA",
+   "site_id": 2081,
+   "name": "OBSEA",
+   "oceanops": {
+    "id": 1148554,
+    "ref": "6103565"
+   },
+   "wmo": "6103565",
+   "programme": "EMSO-UPC",
+   "country": "Spain",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "in water",
+   "deployed": {
+    "date": "2009-03-14",
+    "lat": 41.1814,
+    "lon": 1.7518,
+    "cruise": "Obsea 2009",
+    "ship": "Sarmiento De Gamboa",
+    "ship_ices": "29AH"
+   },
+   "recovered": {
+    "date": null,
+    "cruise": null,
+    "ship": null,
+    "ship_ices": null
+   },
+   "water_depth_m": null,
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE16+_V2",
+     "serial": "16P57353-6479",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ANB_AQ50 pH sensor",
+     "serial": "888888",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "TRILLIUM_120P",
+     "serial": "899",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "seismic velocity"
+     ]
+    },
+    {
+     "model": "AIRMAR_200WX",
+     "serial": "60390327",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP_PRES",
+     "serial": "37SMP47472-5496",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "Naxys Ehyd 02345 ethernet hydrophone",
+     "serial": "SN: 0010 (PN: 2345)",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "NORTEK_AWAC",
+     "serial": " WAV 5931",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound",
+      "Dominant wave direction",
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "CytoSub_Shallow",
+     "serial": "CS-117",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)",
+      "Ocean suspended sediments concentration",
+      "Particle size"
+     ]
+    },
+    {
+     "model": "BC Electronics SA8065.101 Multiparam Probe",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "Sea water oxidation",
+      "pH"
+     ]
+    },
+    {
+     "model": "GENERIC_CAMERA",
+     "serial": "IPC608_8BC7_166",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Video footage"
+     ]
+    },
+    {
+     "model": "GENERIC_CAMERA",
+     "serial": "IPC538AI20220318AAWRJ62303301",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Video footage"
+     ]
+    },
+    {
+     "model": "Turner Designs_C3 Submersible Fluorometer",
+     "serial": "2300642",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "GENERIC_CAMERA",
+     "serial": "GNC328G2-XD20240125AAWRAZ9393661",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Video footage"
+     ]
+    },
+    {
+     "model": "UVP6LP",
+     "serial": " 000238lp",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Particle size"
+     ]
+    }
+   ]
+  }
+ ]
+}
