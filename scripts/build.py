@@ -27,6 +27,9 @@ SCALARS = ('wmo', 'programme', 'country', 'platform_type', 'status', 'data_end',
 API = os.path.join(ROOT, 'api')
 
 
+SITE_FILES = {}   # site -> {'periods': [...], 'info': {...}, 'files': [...]} from multi-deployment NetCDF files
+
+
 def load():
     recs = []
     for src, _ in PRIO:
@@ -38,7 +41,10 @@ def load():
                     recs.append((src, d))
         else:
             for p in sorted(glob.glob(os.path.join(ROOT, 'sources', src, '*.json'))):
-                for d in json.load(open(p)).get('deployments', []):
+                j = json.load(open(p))
+                if j.get('sensor_periods'):
+                    SITE_FILES[j['site']] = {'periods': j['sensor_periods'], 'info': j.get('site_info', {}), 'files': j.get('files', [])}
+                for d in j.get('deployments', []):
                     recs.append((src, d))
     return recs
 
@@ -126,8 +132,32 @@ def merge(g, ships):
             out['instruments'] = d['instruments']; prov['instruments'] = label[s]; break
     else:
         out['instruments'] = []
-    out['instrument_counts'] = {label[s]: len(d.get('instruments') or []) for s, d in srcs if 'instruments' in d}
-    out['links'] = sorted({l for s, d in srcs for l in d.get('links') or []})
+    sf = SITE_FILES.get(out['site']) or SITE_FILES.get(g['_site'])
+    if sf and prov.get('instruments') in (None, 'OceanOPS') and out['deployed'].get('date'):
+        a, b = out['deployed']['date'], out['recovered'].get('date') or out.get('data_end') or a
+        use = [dict(p) for p in sf['periods'] if not p.get('ship_based') and (p.get('start') or '0') < b and (p.get('end') or '9999') > a]
+        if use:
+            for p in use:
+                p.pop('ship_based', None)
+            n_oo = len(out['instruments'])
+            out['instruments'] = use; prov['instruments'] = 'data files'
+            srcs.append(('files', {'instruments': use}))
+        for f in sf['files']:
+            if not f.get('ship_based') and (f.get('start') or '0') <= b and (f.get('end') or '9999') >= a:
+                out.setdefault('_file_links', []).append(f['url'])
+        info = sf['info']
+        if not out.get('pi') and info.get('principal_investigator'):
+            out['pi'] = info['principal_investigator']; prov['pi'] = 'data files'
+        if not out.get('water_depth_m') and info.get('bottom_depth'):
+            m = re.search(r'\d+(\.\d+)?', info['bottom_depth'])
+            if m:
+                out['water_depth_m'] = float(m.group(0)); prov['water_depth_m'] = 'data files'
+    cnt = {}
+    for s, d in srcs:
+        if 'instruments' in d:
+            cnt[label[s]] = max(cnt.get(label[s], 0), len(d.get('instruments') or []))
+    out['instrument_counts'] = cnt
+    out['links'] = sorted({l for s, d in srcs for l in d.get('links') or []} | set(out.pop('_file_links', [])))
     out['notes'] = [n for s, d in srcs for n in (d.get('notes') or ([d['note']] if d.get('note') else []))]
     out['sources'] = sorted({label[s] for s, d in srcs}, key=[l for _, l in PRIO].index)
     out['provenance'] = prov

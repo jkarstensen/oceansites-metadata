@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install pyyaml
+      - run: pip install pyyaml netCDF4
 
       - name: Read OceanOPS
         run: |
@@ -36,8 +36,15 @@ jobs:
         continue-on-error: true
         run: |
           if [ "${{ github.event_name }}" != "schedule" ] || [ "$(date -u +%u)" = "1" ]; then
-            python -c "import json; [print(a['site'], a['url']) for a in json.load(open('archives.json'))['archives']]" |
-              while read site url; do python scripts/from_cdl.py "$site" "$url" || echo "could not read $url"; done
+            python - <<'PY' > /tmp/jobs.sh
+          import json, shlex
+          for a in json.load(open('archives.json'))['archives']:
+              if a.get('type', 'cdl') == 'cdl':
+                  print(f"python scripts/from_cdl.py {shlex.quote(a['site'])} {shlex.quote(a['url'])} || echo 'could not read {a['url']}'")
+              else:
+                  print(f"python scripts/from_netcdf.py {shlex.quote(a['site'])} {' '.join(map(shlex.quote, a['urls']))} || echo 'could not read {a['site']} files'")
+          PY
+            bash /tmp/jobs.sh
           fi
 
       - name: Merge, check and publish api/

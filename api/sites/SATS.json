@@ -27,85 +27,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": "  B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": "  312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": "  37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": "  2075B",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2007-07-01",
+     "end": "2008-05-08",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "oxygen"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
-     "serial": " 12434",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": "  C0530029",
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
+     "serial": "12434",
+     "start": "2007-07-01",
+     "end": "2008-03-14",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
      "serial": "C0530029",
+     "start": "2007-07-01",
+     "end": "2007-11-10",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Relative humidity (with respect to water)"
+      "relative humidity"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": "  133",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "air pressure"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 8
+    "OceanOPS": 8,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -121,12 +198,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "8 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 8, data files 11"
    ]
   },
   {
@@ -155,77 +234,162 @@
    },
    "instruments": [
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530036",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 133",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2007-07-01",
+     "end": "2008-05-08",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "oxygen"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "position"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "12434",
+     "start": "2007-07-01",
+     "end": "2008-03-14",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530036",
+     "start": "2007-11-10",
+     "end": "2008-12-07",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -241,12 +405,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -275,77 +441,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530036",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 133",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2007-07-01",
+     "end": "2008-05-08",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "oxygen"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "position"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "air temperature"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530036",
+     "start": "2007-11-10",
+     "end": "2008-12-07",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "4623",
+     "start": "2008-03-14",
+     "end": "2008-08-16",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -361,12 +612,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -395,77 +648,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
-     "serial": "13229",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "air temperature"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530036",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "pitch"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530036",
+     "start": "2007-11-10",
+     "end": "2008-12-07",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
+     "serial": "4623",
+     "start": "2008-03-14",
+     "end": "2008-08-16",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -481,12 +819,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -515,77 +855,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530036",
+     "start": "2007-11-10",
+     "end": "2008-12-07",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13229",
+     "start": "2008-08-16",
+     "end": "2008-12-07",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530036",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -601,12 +1026,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -635,77 +1062,162 @@
    },
    "instruments": [
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "7089",
+     "start": "2008-12-07",
+     "end": "2009-02-02",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2008-12-07",
+     "end": "2009-04-02",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -721,12 +1233,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -755,77 +1269,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2008-12-07",
+     "end": "2009-04-02",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13220",
+     "start": "2009-02-19",
+     "end": "2009-06-04",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -841,12 +1440,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -875,77 +1476,162 @@
    },
    "instruments": [
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 2075B",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "pitch"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13220",
+     "start": "2009-02-19",
+     "end": "2009-06-04",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -961,12 +1647,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -995,77 +1683,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "0174",
+     "start": "2007-07-01",
+     "end": "2009-12-12",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13231",
+     "start": "2009-06-04",
+     "end": "2009-12-12",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1081,12 +1854,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1115,77 +1890,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2008-05-08",
+     "end": "2010-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "12919",
+     "start": "2009-12-13",
+     "end": "2010-03-03",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "pitch"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1201,12 +2061,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1235,77 +2097,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2010-04-05",
+     "end": "2010-12-04",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "12922",
+     "start": "2010-04-05",
+     "end": "2010-05-27",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1321,12 +2268,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1355,77 +2304,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2010-04-05",
+     "end": "2010-12-04",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "15975",
+     "start": "2010-05-27",
+     "end": "2010-08-27",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1441,12 +2475,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1475,77 +2511,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2010-04-05",
+     "end": "2010-12-04",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "16410",
+     "start": "2010-08-28",
+     "end": "2010-12-04",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1561,12 +2682,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1595,77 +2718,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2010-12-05",
+     "end": "2012-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "9539",
+     "start": "2010-12-05",
+     "end": "2011-03-02",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1681,12 +2889,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1715,77 +2925,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2009-04-02",
+     "end": "2011-05-29",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2010-12-05",
+     "end": "2012-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13229",
+     "start": "2011-03-26",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1801,12 +3096,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1835,77 +3132,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2010-12-05",
+     "end": "2012-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13229",
+     "start": "2011-03-26",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2011-05-29",
+     "end": "2013-11-22",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -1921,12 +3303,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -1955,77 +3339,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 312",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2010-12-05",
+     "end": "2012-03-03",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13229",
+     "start": "2011-03-26",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2011-05-29",
+     "end": "2013-11-22",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2041,12 +3510,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2075,77 +3546,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Omega O-905-44031",
+     "l22": null,
+     "serial": "312",
+     "start": "2007-07-01",
+     "end": "2012-10-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Monitor Young 04106-19",
+     "l22": "TOOL1428",
      "serial": "13229",
+     "start": "2011-03-26",
+     "end": "2012-10-06",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2011-05-29",
+     "end": "2013-11-22",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "relative humidity"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 312",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "oxygen"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2161,12 +3717,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2195,77 +3753,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2011-05-29",
+     "end": "2013-11-22",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "13226",
+     "start": "2012-10-07",
+     "end": "2014-07-29",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
+      "air temperature"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2281,12 +3924,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2315,77 +3960,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2011-05-29",
+     "end": "2013-11-22",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "13226",
+     "start": "2012-10-07",
+     "end": "2014-07-29",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 579",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "air temperature"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2401,12 +4131,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2435,77 +4167,162 @@
    },
    "instruments": [
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "position"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "13226",
+     "start": "2012-10-07",
+     "end": "2014-07-29",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2013-11-22",
+     "end": "2015-05-25",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2521,12 +4338,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2555,77 +4374,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "13226",
+     "start": "2012-10-07",
+     "end": "2014-07-29",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "air temperature"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2013-11-22",
+     "end": "2015-05-25",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2641,12 +4545,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2675,77 +4581,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "893",
+     "start": "2012-03-03",
+     "end": "2014-11-13",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2013-11-22",
+     "end": "2015-05-25",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "11609",
+     "start": "2014-07-29",
+     "end": "2015-07-21",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 893",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "OMEGA",
-     "serial": " 579",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2761,12 +4752,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -2795,77 +4788,189 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP60365-8035",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2007-07-01",
+     "end": "2015-03-17",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2013-11-22",
+     "end": "2015-05-25",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "11609",
+     "start": "2014-07-29",
+     "end": "2015-07-21",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2014-11-24",
+     "end": "2017-05-22",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "oxygen"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "60365-8035",
+     "start": "2015-04-12",
+     "end": "2015-07-21",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2015-05-25",
+     "end": "2015-07-21",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 13
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -2881,12 +4986,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 13"
    ]
   },
   {
@@ -2915,77 +5022,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP60365-8035",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air pressure"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "pitch"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2013-11-22",
+     "end": "2015-05-25",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "11609",
+     "start": "2014-07-29",
+     "end": "2015-07-21",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2014-11-24",
+     "end": "2017-05-22",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "60365-8035",
+     "start": "2015-04-12",
+     "end": "2015-07-21",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3001,12 +5193,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -3035,77 +5229,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP60365-8035",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "position"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "air pressure"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "pitch"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "11609",
+     "start": "2014-07-29",
+     "end": "2015-07-21",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2014-11-24",
+     "end": "2017-05-22",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "60365-8035",
+     "start": "2015-04-12",
+     "end": "2015-07-21",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2015-05-25",
+     "end": "2015-07-21",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3121,12 +5400,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 11"
    ]
   },
   {
@@ -3155,77 +5436,149 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " D3240009",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4339",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2014-11-24",
+     "end": "2017-05-22",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4339",
+     "start": "2015-08-11",
+     "end": "2015-11-06",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "D3240009",
+     "start": "2015-08-12",
+     "end": "2015-11-06",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 10
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3241,12 +5594,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 10"
    ]
   },
   {
@@ -3275,77 +5630,149 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2014-11-24",
+     "end": "2017-05-22",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2015-11-07",
+     "end": "2018-05-15",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2015-11-07",
+     "end": "2018-05-14",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 10
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3361,12 +5788,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 10"
    ]
   },
   {
@@ -3395,77 +5824,149 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " C0530029",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Antenna",
+     "l22": null,
+     "serial": "6833723",
+     "start": "2007-07-01",
+     "end": "2018-05-15",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "pitch"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2015-11-07",
+     "end": "2018-05-15",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "C0530029",
+     "start": "2015-11-07",
+     "end": "2018-05-14",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2017-05-23",
+     "end": "2019-10-25",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 7
+    "OceanOPS": 7,
+    "data files": 10
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3481,12 +5982,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "7 instrument(s) without depth or height"
+    "2 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 7, data files 10"
    ]
   },
   {
@@ -3515,86 +6018,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_HMP155",
-     "serial": " N2110534",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP54124-6458",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air pressure"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Air temperature"
+      "pitch"
      ]
     },
     {
-     "model": "FUGRO_OCEANOR",
-     "serial": " 342",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Dominant wave direction"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2017-05-23",
+     "end": "2019-10-25",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "position"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "54124-6458",
+     "start": "2018-05-17",
+     "end": "2018-11-14",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 8
+    "OceanOPS": 8,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3610,12 +6189,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "8 instrument(s) without depth or height"
+    "3 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 8, data files 11"
    ]
   },
   {
@@ -3644,86 +6225,162 @@
    },
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "wind"
      ]
     },
     {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
-     "serial": " N2110534",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "air pressure"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Atmospheric pressure"
+      "pitch"
      ]
     },
     {
-     "model": "FUGRO_OCEANOR",
-     "serial": " 342",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Dominant wave direction"
+      "air temperature"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2017-05-23",
+     "end": "2019-10-25",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "oxygen"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 8
+    "OceanOPS": 8,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3739,12 +6396,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "8 instrument(s) without depth or height"
+    "3 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 8, data files 11"
    ]
   },
   {
@@ -3773,86 +6432,162 @@
    },
    "instruments": [
     {
-     "model": "VAISALA_PTB220",
-     "serial": " B4820008",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "wind"
      ]
     },
     {
-     "model": "FUGRO_OCEANOR",
-     "serial": " 355",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Dominant wave direction"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " N2110534",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "B4820008",
+     "start": "2007-07-01",
+     "end": "2019-04-08",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "air pressure"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Air temperature"
+      "pitch"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2017-05-23",
+     "end": "2019-10-25",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 8
+    "OceanOPS": 8,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3868,12 +6603,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "8 instrument(s) without depth or height"
+    "3 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 8, data files 11"
    ]
   },
   {
@@ -3902,86 +6639,162 @@
    },
    "instruments": [
     {
-     "model": "FUGRO_OCEANOR",
-     "serial": " 355",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Dominant wave direction"
+      "wind"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": " 12847",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "wind"
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": " 37SIP33873-4927",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "VAISALA_PTB220",
-     "serial": " X3710008",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
-     "model": "VAISALA_HMP155",
-     "serial": " N2110534",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": " 134",
+     "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+     "l22": "TOOL0295",
+     "serial": "12847",
+     "start": "2009-12-14",
+     "end": "2019-10-25",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
      "variables": [
-      "Oxygen, dissolved"
+      "pitch"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": " 579",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "134",
+     "start": "2017-05-23",
+     "end": "2019-10-25",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
      "depth_m": null,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "position"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2019-10-25",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "X3710008",
+     "start": "2019-04-10",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 8
+    "OceanOPS": 8,
+    "data files": 11
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+    "https://www.seanoe.org/data/00960/107137/data/120327.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -3997,12 +6810,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "8 instrument(s) without depth or height"
+    "3 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 8, data files 11"
    ]
   },
   {
@@ -4031,105 +6846,135 @@
    },
    "instruments": [
     {
-     "model": "TCM2.5",
-     "serial": "1051595",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Platform Orientation"
+      "wind"
      ]
     },
     {
-     "model": "OMEGA",
-     "serial": "579",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "wind"
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4165",
-     "serial": "1728",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SIP",
-     "serial": "37SIP33873-4927",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "WETLABS_FLNTUSB",
-     "serial": "3971",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Diffuse attenuation coefficient (DAC), turbidity",
-      "Fluorescence (DOM)"
-     ]
-    },
-    {
-     "model": "RM YOUNG_04106",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
      "serial": "18133",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
+      "wind"
      ]
     },
     {
-     "model": "VAISALA_PTB220",
-     "serial": "X3710008",
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Atmospheric pressure"
+      "air temperature"
      ]
     },
     {
-     "model": "VAISALA_HMP155",
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
      "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature"
+      "relative humidity"
      ]
     },
     {
-     "model": "FUGRO_OCEANOR",
-     "serial": "355",
-     "depth_m": null,
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
      "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Dominant wave direction"
+      "temperature",
+      "salinity"
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_300",
-     "serial": "12847",
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "X3710008",
+     "start": "2019-04-10",
+     "end": "2020-12-11",
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Ocean Current - Speed"
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "1728",
+     "start": "2019-10-27",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 10
+    "OceanOPS": 10,
+    "data files": 9
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -4145,12 +6990,14 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "10 instrument(s) without depth or height"
+    "1 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 10, data files 9"
    ]
   },
   {
@@ -4177,13 +7024,137 @@
    "recovered": {
     "date": "2020-05-30"
    },
-   "instruments": [],
+   "instruments": [
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "X3710008",
+     "start": "2019-04-10",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "1728",
+     "start": "2019-10-27",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    }
+   ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 0,
+    "data files": 9
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -4198,12 +7169,15 @@
     "deployed.lon": "OceanOPS",
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS"
+    "recovered.date": "OceanOPS",
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "no instruments registered"
+    "1 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 0, data files 9"
    ]
   },
   {
@@ -4230,13 +7204,137 @@
    "recovered": {
     "date": "2020-10-10"
    },
-   "instruments": [],
+   "instruments": [
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "X3710008",
+     "start": "2019-04-10",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "1728",
+     "start": "2019-10-27",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    }
+   ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 0,
+    "data files": 9
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -4251,12 +7349,15 @@
     "deployed.lon": "OceanOPS",
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS"
+    "recovered.date": "OceanOPS",
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "no instruments registered"
+    "1 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 0, data files 9"
    ]
   },
   {
@@ -4283,13 +7384,150 @@
    "recovered": {
     "date": "2023-01-31"
    },
-   "instruments": [],
+   "instruments": [
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Omega/Fugro Oceanor 300006",
+     "l22": "TOOL0265",
+     "serial": "579",
+     "start": "2012-10-07",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air temperature"
+     ]
+    },
+    {
+     "model": "GPS Antenna PCTEL 3877D",
+     "l22": null,
+     "serial": "1",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "position"
+     ]
+    },
+    {
+     "model": "Vaisala HMP155",
+     "l22": "TOOL1673",
+     "serial": "N2110534",
+     "start": "2018-05-17",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "relative humidity"
+     ]
+    },
+    {
+     "model": "Sea-Bird SBE37 SIP MicroCAT",
+     "l22": "TOOL0020",
+     "serial": "33873-4927",
+     "start": "2018-11-16",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "temperature",
+      "salinity"
+     ]
+    },
+    {
+     "model": "Vaisala PTB220A",
+     "l22": "TOOL0672",
+     "serial": "X3710008",
+     "start": "2019-04-10",
+     "end": "2020-12-11",
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "air pressure"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "1728",
+     "start": "2019-10-27",
+     "end": "2020-12-11",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    },
+    {
+     "model": "Aanderaa Optode 3835",
+     "l22": "TOOL0103",
+     "serial": "857",
+     "start": "2021-01-17",
+     "end": "2021-09-12",
+     "depth_m": 3.0,
+     "height_m": null,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "oxygen"
+     ]
+    }
+   ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 0,
+    "data files": 10
    },
-   "links": [],
+   "links": [
+    "https://www.seanoe.org/data/00960/107137/data/120325.nc"
+   ],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -4304,12 +7542,15 @@
     "deployed.lon": "OceanOPS",
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS"
+    "recovered.date": "OceanOPS",
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no deployment cruise name",
     "no recovery cruise name",
-    "no instruments registered"
+    "1 instrument(s) without depth or height",
+    "instrument counts differ between sources: OceanOPS 0, data files 10"
    ]
   },
   {
@@ -4339,27 +7580,54 @@
    },
    "instruments": [
     {
-     "model": "",
-     "serial": "",
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "16408",
+     "start": null,
+     "end": null,
      "depth_m": null,
-     "height_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
      "variables": [
-      "Air temperature",
-      "Atmospheric pressure",
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface",
-      "Ocean Current - Speed",
-      "Ocean temperature",
-      "Significant wave height"
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "12433",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
+     ]
+    },
+    {
+     "model": "Monitor Youn",
+     "l22": "TOOL1428",
+     "serial": "18133",
+     "start": null,
+     "end": null,
+     "depth_m": null,
+     "height_m": 2.0,
+     "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+     "variables": [
+      "wind"
      ]
     }
    ],
+   "pi": "Dr. Raquel Somavilla",
    "instrument_counts": {
-    "OceanOPS": 1
+    "OceanOPS": 1,
+    "data files": 3
    },
    "links": [],
    "notes": [],
    "sources": [
+    "data files",
     "OceanOPS"
    ],
    "provenance": {
@@ -4376,13 +7644,12 @@
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
     "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "instruments": "data files",
+    "pi": "data files"
    },
    "issues": [
     "no recovery cruise name",
-    "1 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "1 instrument(s) without depth or height"
+    "instrument counts differ between sources: OceanOPS 1, data files 3"
    ]
   }
  ]
