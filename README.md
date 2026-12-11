@@ -2,8 +2,7 @@
 
 One record per mooring deployment: dates, position, cruises and ships (with ICES codes), PI, and the
 instruments with model, SeaVoX L22 code, serial number, depth and measured variables. Records are
-merged automatically from what already exists, checked, and published as open CSV/JSON in `api/`
-(browse at <https://www.oceansites.org/metadata/>).
+merged automatically from what already exists, checked, and published as open CSV/JSON in `api/`.
 
 PIs do not have to maintain anything here. Information is collected automatically; people only add
 what no file or database knows, and they can do that by email to projectoffice@oceansites.org.
