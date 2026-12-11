@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:20:53.138178Z",
+ "retrieved": "2026-12-11T15:30:13.159382Z",
  "deployments": [
   {
    "site": "T0N156E",
@@ -163,6 +163,16 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
+     "serial": "993",
+     "depth_m": 125.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
      "serial": "635",
      "depth_m": 200.0,
      "height_m": null,
@@ -173,8 +183,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "993",
-     "depth_m": 125.0,
+     "serial": "667",
+     "depth_m": 100.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -197,16 +207,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "667",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     }
    ]

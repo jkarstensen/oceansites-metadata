@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:20:53.138178Z",
+ "retrieved": "2026-12-11T15:30:13.159382Z",
  "deployments": [
   {
    "site": "unknown",
@@ -284,14 +284,12 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM_PRES",
-     "serial": "5282",
-     "depth_m": 100.0,
+     "model": "Teledyne/RDI DVS",
+     "serial": "17",
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -305,6 +303,17 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5282",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39_IM_P",
      "serial": "3324",
      "depth_m": 60.0,
@@ -312,15 +321,6 @@
      "variables": [
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "Teledyne/RDI DVS",
-     "serial": "17",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]
@@ -507,6 +507,15 @@
      ]
     },
     {
+     "model": "YOUNG_50202",
+     "serial": "1574",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39_IM_P",
      "serial": "3367",
      "depth_m": 80.0,
@@ -524,15 +533,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "YOUNG_50202",
-     "serial": "1574",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Rain"
      ]
     }
    ]
@@ -730,6 +730,15 @@
      ]
     },
     {
+     "model": "JAMMET_SWR",
+     "serial": "11022",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "8912",
      "depth_m": 100.0,
@@ -738,15 +747,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "JAMMET_SWR",
-     "serial": "11022",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
      ]
     },
     {

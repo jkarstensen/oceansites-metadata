@@ -185,21 +185,21 @@
      ]
     },
     {
-     "model": "TELEDYNE_ADCP",
-     "serial": "15147",
-     "depth_m": 0.8,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "VAISALA_PTB330",
      "serial": "F4550025",
      "depth_m": null,
      "height_m": 3.0,
      "variables": [
       "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "15147",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ],
@@ -378,8 +378,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8149",
-     "depth_m": 200.0,
+     "serial": "8142",
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -388,8 +388,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8142",
-     "depth_m": 10.0,
+     "serial": "8149",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -888,6 +888,15 @@
      ]
     },
     {
+     "model": "AANDERAA_OPTODE",
+     "serial": "F4550025",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "7992",
      "depth_m": 500.0,
@@ -895,15 +904,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE",
-     "serial": "F4550025",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
      ]
     }
    ],
@@ -1112,6 +1112,15 @@
      ]
     },
     {
+     "model": "TELEDYNE_ADCP",
+     "serial": "10088",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9607",
      "depth_m": 15.0,
@@ -1157,15 +1166,6 @@
      "height_m": 3.0,
      "variables": [
       "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "TELEDYNE_ADCP",
-     "serial": "10088",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ],
@@ -1924,15 +1924,6 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE",
-     "serial": "F4130011",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9566",
      "depth_m": 500.0,
@@ -1940,6 +1931,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "F4130011",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     },
     {
@@ -2156,6 +2156,15 @@
      ]
     },
     {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37446F3",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
      "model": "Teledyne/RDI DVS",
      "serial": "16112",
      "depth_m": 0.8,
@@ -2185,15 +2194,6 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE",
-     "serial": "F4130018",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "13091",
      "depth_m": 500.0,
@@ -2204,12 +2204,12 @@
      ]
     },
     {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "37446F3",
+     "model": "AANDERAA_OPTODE",
+     "serial": "F4130018",
      "depth_m": null,
      "height_m": 3.0,
      "variables": [
-      "Downwelling Shortwave Flux In Air"
+      "Oxygen, dissolved"
      ]
     }
    ],
@@ -2409,16 +2409,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9662",
-     "depth_m": 200.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "EPPLEY_LABORATORY_PIR",
      "serial": "17529",
      "depth_m": 10.0,
@@ -2438,8 +2428,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "9542",
-     "depth_m": 50.0,
+     "serial": "9662",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2453,6 +2443,16 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9542",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -2903,16 +2903,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "13099",
-     "depth_m": 5.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "",
      "serial": "",
      "depth_m": null,
@@ -2929,9 +2919,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9429",
-     "depth_m": 1.0,
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "13099",
+     "depth_m": 5.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2949,9 +2939,28 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9429",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "TELEDYNE_WORKHORSE_075",
      "serial": "8884",
      "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "10002",
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2965,15 +2974,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "Teledyne/RDI DVS",
-     "serial": "10002",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {

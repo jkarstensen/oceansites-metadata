@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:20:53.138178Z",
+ "retrieved": "2026-12-11T15:30:13.159382Z",
  "deployments": [
   {
    "site": "PAP",
@@ -3637,8 +3637,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "12168-01",
-     "depth_m": 4732.0,
+     "serial": " 12168-02",
+     "depth_m": 3130.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -3646,8 +3646,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": " 12168-02",
-     "depth_m": 3130.0,
+     "serial": "12168-01",
+     "depth_m": 4732.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -4573,13 +4573,12 @@
      ]
     },
     {
-     "model": "SATLANTIC_OCR504_ICSW",
-     "serial": "200",
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
      "depth_m": 30.0,
      "height_m": null,
      "variables": [
-      "Irradiance",
-      "Photosynthetically Active Radiation"
+      "pCO2"
      ]
     },
     {
@@ -4611,12 +4610,13 @@
      ]
     },
     {
-     "model": "ProOceanus_CO2-Pro Atmoshpere",
-     "serial": "33-146-45",
+     "model": "SATLANTIC_OCR504_ICSW",
+     "serial": "200",
      "depth_m": 30.0,
      "height_m": null,
      "variables": [
-      "pCO2"
+      "Irradiance",
+      "Photosynthetically Active Radiation"
      ]
     }
    ]

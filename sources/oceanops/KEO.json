@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:20:53.138178Z",
+ "retrieved": "2026-12-11T15:30:13.159382Z",
  "deployments": [
   {
    "site": "KEO",
@@ -1649,16 +1649,6 @@
     },
     {
      "model": "SEABIRD_SBE37",
-     "serial": "3802",
-     "depth_m": 5669.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
      "serial": "20433",
      "depth_m": 5.0,
      "height_m": null,
@@ -1737,32 +1727,12 @@
     },
     {
      "model": "SEABIRD_SBE37",
-     "serial": "6079",
-     "depth_m": 25.0,
+     "serial": "3802",
+     "depth_m": 5669.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
-     "serial": "7094",
-     "depth_m": 425.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "CYCLOPS_7_FLUOROMETER",
-     "serial": "",
-     "depth_m": 48.0,
-     "height_m": null,
-     "variables": [
-      "Backscatter",
-      "Chlorophyll concentration"
      ]
     },
     {
@@ -1804,6 +1774,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37",
+     "serial": "6079",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "ROTRONIC_THERMOMETER",
      "serial": "104889",
      "depth_m": null,
@@ -1828,6 +1808,26 @@
      "height_m": null,
      "variables": [
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7094",
+     "depth_m": 425.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
      ]
     }
    ]
