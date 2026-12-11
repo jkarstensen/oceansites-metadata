@@ -1,0 +1,3616 @@
+{
+ "source": "OceanSITES NetCDF files",
+ "site": "SATS",
+ "site_info": {
+  "wmo_platform_code": "6201030",
+  "principal_investigator": "Dr. Raquel Somavilla",
+  "institution": "Instituto Espanol de Oceanografia (IEO, CSIC).",
+  "bottom_depth": "2800 m",
+  "data_assembly_center": "IEO",
+  "project": "Santander Atlantic Time Series (SATS); RADiales del CANtabrico (RADCAN)"
+ },
+ "files": [
+  {
+   "url": "https://www.seanoe.org/data/00960/107137/data/120325.nc",
+   "id": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "title": "SATS AGL Buoy atmospheric and oceanographic hourly data",
+   "platform": "AGL buoy",
+   "source": "Moored surface buoy",
+   "start": "2007-07-01",
+   "end": "2021-09-12",
+   "ship_based": false
+  },
+  {
+   "url": "https://www.seanoe.org/data/00960/107137/data/120327.nc",
+   "id": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+   "title": "SATS AGL atmospheric and oceanographic Buoy ADCP data",
+   "platform": "AGL buoy",
+   "source": "Moored surface buoy",
+   "start": "2007-07-01",
+   "end": "2019-10-25",
+   "ship_based": false
+  },
+  {
+   "url": "https://www.seanoe.org/data/00960/107137/data/120324.nc",
+   "id": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "title": "SATS monthly CTD time series",
+   "platform": "Station 7 - CTD",
+   "source": "Research vessel -shipborne observation-",
+   "start": "2007-07-05",
+   "end": "2022-12-16",
+   "ship_based": true
+  }
+ ],
+ "sensor_periods": [
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "134",
+   "start": "2007-07-01",
+   "end": "2008-05-08",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Antenna",
+   "l22": null,
+   "serial": "6833723",
+   "start": "2007-07-01",
+   "end": "2018-05-15",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "position"
+   ]
+  },
+  {
+   "model": "Mini Tracka II",
+   "l22": "TOOL0145",
+   "serial": "06-5901-001",
+   "start": "2007-07-01",
+   "end": "2009-12-12",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "12434",
+   "start": "2007-07-01",
+   "end": "2008-03-14",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Omega O-905-44031",
+   "l22": null,
+   "serial": "312",
+   "start": "2007-07-01",
+   "end": "2012-10-06",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "air temperature"
+   ]
+  },
+  {
+   "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+   "l22": "TOOL0295",
+   "serial": "0174",
+   "start": "2007-07-01",
+   "end": "2009-12-12",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+   "variables": [
+    "heading",
+    "pitch",
+    "roll",
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "33873-4927",
+   "start": "2007-07-01",
+   "end": "2015-03-17",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530029",
+   "start": "2007-07-01",
+   "end": "2007-11-10",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Vaisala PTB220A",
+   "l22": "TOOL0672",
+   "serial": "B4820008",
+   "start": "2007-07-01",
+   "end": "2019-04-08",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "air pressure"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530036",
+   "start": "2007-11-10",
+   "end": "2008-12-07",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "4623",
+   "start": "2008-03-14",
+   "end": "2008-08-16",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "134",
+   "start": "2008-05-08",
+   "end": "2010-03-03",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "13229",
+   "start": "2008-08-16",
+   "end": "2008-12-07",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "7089",
+   "start": "2008-12-07",
+   "end": "2009-02-02",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530029",
+   "start": "2008-12-07",
+   "end": "2009-04-02",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "13220",
+   "start": "2009-02-19",
+   "end": "2009-06-04",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "D3240009",
+   "start": "2009-04-02",
+   "end": "2011-05-29",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "13231",
+   "start": "2009-06-04",
+   "end": "2009-12-12",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Mini Tracka II",
+   "l22": "TOOL0145",
+   "serial": "0175 103",
+   "start": "2009-12-13",
+   "end": "2010-03-03",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "12919",
+   "start": "2009-12-13",
+   "end": "2010-03-03",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "RDI - ADCP Workhorse Sentinel - 307.2 kHz",
+   "l22": "TOOL0295",
+   "serial": "12847",
+   "start": "2009-12-14",
+   "end": "2019-10-25",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+   "variables": [
+    "heading",
+    "pitch",
+    "roll",
+    "temperature"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "893",
+   "start": "2010-04-05",
+   "end": "2010-12-04",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "12922",
+   "start": "2010-04-05",
+   "end": "2010-05-27",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Unilux",
+   "l22": "TOOL0145",
+   "serial": "19",
+   "start": "2010-04-05",
+   "end": "2011-11-09",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "15975",
+   "start": "2010-05-27",
+   "end": "2010-08-27",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "16410",
+   "start": "2010-08-28",
+   "end": "2010-12-04",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "134",
+   "start": "2010-12-05",
+   "end": "2012-03-03",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "9539",
+   "start": "2010-12-05",
+   "end": "2011-03-02",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "13229",
+   "start": "2011-03-26",
+   "end": "2012-10-06",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530029",
+   "start": "2011-05-29",
+   "end": "2013-11-22",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "893",
+   "start": "2012-03-03",
+   "end": "2014-11-13",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Mini Tracka II",
+   "l22": "TOOL0145",
+   "serial": "0175 103",
+   "start": "2012-03-03",
+   "end": "2014-03-07",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "13226",
+   "start": "2012-10-07",
+   "end": "2014-07-29",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Omega/Fugro Oceanor 300006",
+   "l22": "TOOL0265",
+   "serial": "579",
+   "start": "2012-10-07",
+   "end": "2020-12-11",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "air temperature"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "D3240009",
+   "start": "2013-11-22",
+   "end": "2015-05-25",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Unilux",
+   "l22": "TOOL0145",
+   "serial": "19",
+   "start": "2014-03-07",
+   "end": "2015-11-06",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "11609",
+   "start": "2014-07-29",
+   "end": "2015-07-21",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "134",
+   "start": "2014-11-24",
+   "end": "2017-05-22",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "60365-8035",
+   "start": "2015-04-12",
+   "end": "2015-07-21",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530029",
+   "start": "2015-05-25",
+   "end": "2015-07-21",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "33873-4339",
+   "start": "2015-08-11",
+   "end": "2015-11-06",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "16408",
+   "start": "2015-08-12",
+   "end": "2017-05-23",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "D3240009",
+   "start": "2015-08-12",
+   "end": "2015-11-06",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "33873-4927",
+   "start": "2015-11-07",
+   "end": "2018-05-15",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "C0530029",
+   "start": "2015-11-07",
+   "end": "2018-05-14",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "WET Labs FLS",
+   "l22": "TOOL1438",
+   "serial": "3971",
+   "start": "2015-11-07",
+   "end": "2020-12-11",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "134",
+   "start": "2017-05-23",
+   "end": "2019-10-25",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "12433",
+   "start": "2017-05-23",
+   "end": "2018-05-15",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "GPS Antenna PCTEL 3877D",
+   "l22": null,
+   "serial": "1",
+   "start": "2018-05-17",
+   "end": "2020-12-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "position"
+   ]
+  },
+  {
+   "model": "GPS Antenna PCTEL 3877D",
+   "l22": null,
+   "serial": "1",
+   "start": "2018-05-17",
+   "end": "2019-10-25",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20191025_D_LTS-AGLBuoy_ADCP.nc",
+   "variables": [
+    "position"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "18133",
+   "start": "2018-05-17",
+   "end": "2020-12-11",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "54124-6458",
+   "start": "2018-05-17",
+   "end": "2018-11-14",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Vaisala HMP155",
+   "l22": "TOOL1673",
+   "serial": "N2110534",
+   "start": "2018-05-17",
+   "end": "2020-12-11",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "relative humidity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE37 SIP MicroCAT",
+   "l22": "TOOL0020",
+   "serial": "33873-4927",
+   "start": "2018-11-16",
+   "end": "2020-12-11",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Vaisala PTB220A",
+   "l22": "TOOL0672",
+   "serial": "X3710008",
+   "start": "2019-04-10",
+   "end": "2020-12-11",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "air pressure"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "1728",
+   "start": "2019-10-27",
+   "end": "2020-12-11",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Aanderaa Optode 3835",
+   "l22": "TOOL0103",
+   "serial": "857",
+   "start": "2021-01-17",
+   "end": "2021-09-12",
+   "depth_m": 3.0,
+   "height_m": null,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Monitor Young 04106-19",
+   "l22": "TOOL1428",
+   "serial": "12433",
+   "start": "2021-01-17",
+   "end": "2021-09-12",
+   "depth_m": null,
+   "height_m": 2.0,
+   "ship_based": false,
+   "file": "OS_SATS_20070701-20210912_D_LTS-AGLBuoy-1H.nc",
+   "variables": [
+    "wind"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": null,
+   "start": null,
+   "end": null,
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": null,
+   "start": null,
+   "end": null,
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature",
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "4168",
+   "start": "2007-07-05",
+   "end": "2009-02-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2639",
+   "start": "2007-07-05",
+   "end": "2009-02-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2007-07-05",
+   "end": "2007-10-01",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Seapoint chlorophyll fluorometer",
+   "l22": "TOOL0119",
+   "serial": "2397",
+   "start": "2007-07-05",
+   "end": "2010-08-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "290466",
+   "start": "2007-07-05",
+   "end": "2009-02-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1052",
+   "start": "2007-11-08",
+   "end": "2007-12-05",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2008-01-21",
+   "end": "2008-12-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "419",
+   "start": "2009-02-16",
+   "end": "2009-02-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2557",
+   "start": "2009-03-03",
+   "end": "2009-06-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2342",
+   "start": "2009-03-03",
+   "end": "2009-06-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2009-03-03",
+   "end": "2010-08-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "290387",
+   "start": "2009-03-03",
+   "end": "2009-03-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "290466",
+   "start": "2009-04-06",
+   "end": "2010-08-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "4168",
+   "start": "2009-07-08",
+   "end": "2010-08-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2639",
+   "start": "2009-07-08",
+   "end": "2010-08-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "98833",
+   "start": "2010-09-03",
+   "end": "2010-09-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4556",
+   "start": "2010-09-03",
+   "end": "2010-09-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3155",
+   "start": "2010-09-03",
+   "end": "2010-09-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1052",
+   "start": "2010-09-03",
+   "end": "2010-09-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2010-09-03",
+   "end": "2010-09-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "4168",
+   "start": "2010-10-13",
+   "end": "2011-05-20",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2639",
+   "start": "2010-10-13",
+   "end": "2011-05-20",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2010-10-13",
+   "end": "2011-04-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Seapoint chlorophyll fluorometer",
+   "l22": "TOOL0119",
+   "serial": "2397",
+   "start": "2010-10-13",
+   "end": "2011-05-20",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "290466",
+   "start": "2010-10-13",
+   "end": "2011-05-20",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "963",
+   "start": "2011-05-20",
+   "end": "2011-05-20",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2557",
+   "start": "2011-06-15",
+   "end": "2012-10-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "2342",
+   "start": "2011-06-15",
+   "end": "2012-10-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "419",
+   "start": "2011-06-15",
+   "end": "2012-10-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "SeaTech unspecified fluorometer",
+   "l22": "TOOL1691",
+   "serial": "134S",
+   "start": "2011-06-15",
+   "end": "2011-09-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "290387",
+   "start": "2011-06-15",
+   "end": "2012-10-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "WET Labs - WETStar fluorometer",
+   "l22": "TOOL0075",
+   "serial": "ws3s-944p",
+   "start": "2011-10-03",
+   "end": "2012-10-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "1234",
+   "start": "2012-11-09",
+   "end": "2012-11-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "941",
+   "start": "2012-11-09",
+   "end": "2012-11-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2012-11-09",
+   "end": "2012-11-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "141",
+   "start": "2012-11-09",
+   "end": "2012-11-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Turner Designs SCUFA II Submersible fluorometer",
+   "l22": "TOOL0189",
+   "serial": "688",
+   "start": "2012-11-09",
+   "end": "2012-11-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 plus Sealogger CTD",
+   "l22": "TOOL1162",
+   "serial": "5413",
+   "start": "2013-02-20",
+   "end": "2013-03-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 plus Sealogger CTD",
+   "l22": "TOOL1162",
+   "serial": "3976",
+   "start": "2013-02-20",
+   "end": "2013-03-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2130",
+   "start": "2013-02-20",
+   "end": "2013-03-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "3498",
+   "start": "2013-02-20",
+   "end": "2013-03-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2485",
+   "start": "2013-02-20",
+   "end": "2013-03-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "1234",
+   "start": "2013-04-14",
+   "end": "2013-04-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 Sealogger CTD",
+   "l22": "TOOL0040",
+   "serial": "941",
+   "start": "2013-04-14",
+   "end": "2013-04-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2013-04-14",
+   "end": "2013-05-05",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "141",
+   "start": "2013-04-14",
+   "end": "2013-04-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Turner Designs SCUFA II Submersible fluorometer",
+   "l22": "TOOL0189",
+   "serial": "688",
+   "start": "2013-04-14",
+   "end": "2013-04-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "98833",
+   "start": "2013-05-05",
+   "end": "2013-08-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2013-05-05",
+   "end": "2013-08-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2013-05-05",
+   "end": "2013-08-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2013-05-05",
+   "end": "2013-11-06",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "419",
+   "start": "2013-06-10",
+   "end": "2014-01-31",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2013-09-23",
+   "end": "2013-09-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2013-09-23",
+   "end": "2013-09-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2013-09-23",
+   "end": "2013-09-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "98833",
+   "start": "2013-10-04",
+   "end": "2013-12-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2013-10-04",
+   "end": "2013-12-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2013-10-04",
+   "end": "2013-12-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2485",
+   "start": "2013-12-03",
+   "end": "2014-10-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2014-01-31",
+   "end": "2014-01-31",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2014-01-31",
+   "end": "2014-01-31",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2014-01-31",
+   "end": "2014-01-31",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 plus Sealogger CTD",
+   "l22": "TOOL1162",
+   "serial": "354",
+   "start": "2014-02-17",
+   "end": "2014-02-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 25 plus Sealogger CTD",
+   "l22": "TOOL1162",
+   "serial": "439",
+   "start": "2014-02-17",
+   "end": "2014-02-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2130",
+   "start": "2014-02-17",
+   "end": "2014-10-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Strain Gauge",
+   "l22": null,
+   "serial": "1001",
+   "start": "2014-02-17",
+   "end": "2014-02-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "816",
+   "start": "2014-03-24",
+   "end": "2014-10-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2014-03-24",
+   "end": "2014-10-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2014-03-24",
+   "end": "2014-10-03",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2014-11-27",
+   "end": "2014-11-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2014-11-27",
+   "end": "2014-11-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2014-11-27",
+   "end": "2014-11-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2014-11-27",
+   "end": "2014-11-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2014-11-27",
+   "end": "2014-11-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "816",
+   "start": "2014-12-16",
+   "end": "2015-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2014-12-16",
+   "end": "2015-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2014-12-16",
+   "end": "2015-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2130",
+   "start": "2014-12-16",
+   "end": "2015-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2485",
+   "start": "2014-12-16",
+   "end": "2015-12-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2015-11-10",
+   "end": "2015-11-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2015-11-10",
+   "end": "2015-11-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2015-11-10",
+   "end": "2015-11-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "419",
+   "start": "2015-11-10",
+   "end": "2015-11-10",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "816",
+   "start": "2015-12-02",
+   "end": "2015-12-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2015-12-02",
+   "end": "2015-12-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2015-12-02",
+   "end": "2015-12-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2130",
+   "start": "2015-12-02",
+   "end": "2015-12-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2016-01-23",
+   "end": "2016-01-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2016-01-23",
+   "end": "2016-01-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2016-01-23",
+   "end": "2016-01-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2016-01-23",
+   "end": "2016-01-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2016-01-23",
+   "end": "2016-01-23",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "816",
+   "start": "2016-03-17",
+   "end": "2017-01-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4641",
+   "start": "2016-03-17",
+   "end": "2017-01-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3148",
+   "start": "2016-03-17",
+   "end": "2017-01-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2130",
+   "start": "2016-03-17",
+   "end": "2017-01-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2485",
+   "start": "2016-03-17",
+   "end": "2017-01-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2017-02-24",
+   "end": "2017-02-24",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2017-02-24",
+   "end": "2017-02-24",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2017-02-24",
+   "end": "2017-02-24",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2017-02-24",
+   "end": "2017-02-24",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECOFL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2017-02-24",
+   "end": "2017-02-24",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2017-03-26",
+   "end": "2017-03-26",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2017-03-26",
+   "end": "2017-03-26",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2017-03-26",
+   "end": "2017-03-26",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2017-03-26",
+   "end": "2017-03-26",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2017-03-26",
+   "end": "2017-03-26",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2017-04-28",
+   "end": "2017-07-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2017-04-28",
+   "end": "2017-07-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2017-04-28",
+   "end": "2017-07-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2017-04-28",
+   "end": "2017-07-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2017-04-28",
+   "end": "2017-07-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2017-08-09",
+   "end": "2017-08-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2017-08-09",
+   "end": "2017-08-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2017-08-09",
+   "end": "2017-08-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2017-08-09",
+   "end": "2017-08-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2017-08-09",
+   "end": "2017-08-09",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2017-09-02",
+   "end": "2017-12-19",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2017-09-02",
+   "end": "2017-12-19",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2017-09-02",
+   "end": "2017-12-19",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2017-09-02",
+   "end": "2017-12-19",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2017-09-02",
+   "end": "2017-12-19",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2018-01-29",
+   "end": "2018-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2018-01-29",
+   "end": "2018-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2018-01-29",
+   "end": "2018-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2018-01-29",
+   "end": "2018-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2018-01-29",
+   "end": "2018-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2018-03-22",
+   "end": "2018-12-13",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2018-03-22",
+   "end": "2018-12-13",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2018-03-22",
+   "end": "2018-12-13",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2018-03-22",
+   "end": "2018-12-13",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2018-03-22",
+   "end": "2018-12-13",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2019-01-17",
+   "end": "2019-01-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2019-01-17",
+   "end": "2019-01-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2019-01-17",
+   "end": "2019-01-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2019-01-17",
+   "end": "2019-01-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2019-01-17",
+   "end": "2019-01-17",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2019-02-24",
+   "end": "2019-07-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2019-02-24",
+   "end": "2019-07-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2019-02-24",
+   "end": "2019-07-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2019-02-24",
+   "end": "2019-07-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2019-02-24",
+   "end": "2020-01-08",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "726",
+   "start": "2019-08-15",
+   "end": "2019-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4300",
+   "start": "2019-08-15",
+   "end": "2019-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2853",
+   "start": "2019-08-15",
+   "end": "2019-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1052",
+   "start": "2019-08-15",
+   "end": "2019-10-02",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2020-01-08",
+   "end": "2020-01-08",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2020-01-08",
+   "end": "2020-01-08",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2020-01-08",
+   "end": "2020-01-08",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2020-01-08",
+   "end": "2020-01-08",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "553",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Seapoint chlorophyll fluorometer",
+   "l22": "TOOL0119",
+   "serial": "3245",
+   "start": "2020-02-21",
+   "end": "2020-02-21",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2020-03-11",
+   "end": "2020-09-04",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2020-03-11",
+   "end": "2020-09-04",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2020-03-11",
+   "end": "2020-09-04",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2020-03-11",
+   "end": "2020-09-04",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2020-03-11",
+   "end": "2020-09-04",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "1090",
+   "start": "2020-10-13",
+   "end": "2021-01-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5604",
+   "start": "2020-10-13",
+   "end": "2021-01-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4124",
+   "start": "2020-10-13",
+   "end": "2021-01-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "2285",
+   "start": "2020-10-13",
+   "end": "2021-01-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-2526",
+   "start": "2020-10-13",
+   "end": "2021-01-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2021-03-29",
+   "end": "2021-03-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2021-03-29",
+   "end": "2021-03-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2021-03-29",
+   "end": "2021-03-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2021-03-29",
+   "end": "2021-03-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2021-03-29",
+   "end": "2021-03-29",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "726",
+   "start": "2021-08-14",
+   "end": "2021-08-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5733",
+   "start": "2021-08-14",
+   "end": "2021-08-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4200",
+   "start": "2021-08-14",
+   "end": "2021-08-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1052",
+   "start": "2021-08-14",
+   "end": "2021-08-14",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "99754",
+   "start": "2021-09-11",
+   "end": "2021-09-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4746",
+   "start": "2021-09-11",
+   "end": "2021-09-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "3345",
+   "start": "2021-09-11",
+   "end": "2021-09-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1072",
+   "start": "2021-09-11",
+   "end": "2021-09-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-6268",
+   "start": "2021-09-11",
+   "end": "2021-09-11",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2021-12-14",
+   "end": "2022-05-07",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2021-12-14",
+   "end": "2022-05-07",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2021-12-14",
+   "end": "2022-05-07",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2021-12-14",
+   "end": "2022-05-07",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-3508",
+   "start": "2022-04-04",
+   "end": "2022-05-07",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "726",
+   "start": "2022-06-12",
+   "end": "2022-06-12",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "5842",
+   "start": "2022-06-12",
+   "end": "2022-06-12",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4178",
+   "start": "2022-06-12",
+   "end": "2022-06-12",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "1052",
+   "start": "2022-06-12",
+   "end": "2022-06-12",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECO FLNTU(RT)D combined fluorometer and turbidity sensor",
+   "l22": "TOOL1531",
+   "serial": "FLNTURTD-3245",
+   "start": "2022-06-12",
+   "end": "2022-06-27",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  },
+  {
+   "model": "Paroscientific Digiquartz pressure transducer",
+   "l22": null,
+   "serial": "670",
+   "start": "2022-06-27",
+   "end": "2022-12-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "pressure"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "4169",
+   "start": "2022-06-27",
+   "end": "2022-12-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "temperature"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE 911 CTD",
+   "l22": "TOOL0035",
+   "serial": "2688",
+   "start": "2022-06-27",
+   "end": "2022-12-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "salinity"
+   ]
+  },
+  {
+   "model": "Sea-Bird SBE043 Dissolved Oxygen Sensor",
+   "l22": "TOOL0036",
+   "serial": "270",
+   "start": "2022-06-27",
+   "end": "2022-12-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "oxygen"
+   ]
+  },
+  {
+   "model": "WET Labs ECOFL(RT)D fluorometer",
+   "l22": "TOOL1439",
+   "serial": "FLRTD-034",
+   "start": "2022-10-21",
+   "end": "2022-12-16",
+   "depth_m": null,
+   "height_m": null,
+   "ship_based": true,
+   "file": "OS_SATS_200707-202212_D-CTD-S7.nc",
+   "variables": [
+    "chlorophyll fluorescence"
+   ]
+  }
+ ],
+ "deployments": []
+}

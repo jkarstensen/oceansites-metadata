@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:30:13.159382Z",
+ "retrieved": "2026-12-11T15:35:04.897382Z",
  "deployments": [
   {
    "site": "NTAS",
@@ -1200,39 +1200,21 @@
      ]
     },
     {
+     "model": "NORTEK_ADCM",
+     "serial": "5973",
+     "depth_m": null,
+     "height_m": 13.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39",
      "serial": "8744",
      "depth_m": 30.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "8543",
-     "depth_m": 5.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "8752",
-     "depth_m": 90.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "ADCP_300K",
-     "serial": "23281",
-     "depth_m": 85.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -1254,12 +1236,30 @@
      ]
     },
     {
-     "model": "NORTEK_ADCM",
-     "serial": "5973",
-     "depth_m": null,
-     "height_m": 13.0,
+     "model": "ADCP_300K",
+     "serial": "23281",
+     "depth_m": 85.0,
+     "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8543",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "8752",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
      ]
     },
     {

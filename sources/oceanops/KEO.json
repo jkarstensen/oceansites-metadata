@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:30:13.159382Z",
+ "retrieved": "2026-12-11T15:35:04.897382Z",
  "deployments": [
   {
    "site": "KEO",
@@ -1708,6 +1708,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37",
+     "serial": "3802",
+     "depth_m": 5669.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "DRUCK_RPT350",
      "serial": "10879093",
      "depth_m": null,
@@ -1726,12 +1736,40 @@
      ]
     },
     {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37",
-     "serial": "3802",
-     "depth_m": 5669.0,
+     "serial": "7094",
+     "depth_m": 425.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "2673101",
+     "depth_m": 275.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "4358",
+     "depth_m": 475.0,
+     "height_m": null,
+     "variables": [
       "Ocean temperature"
      ]
     },
@@ -1756,6 +1794,16 @@
     },
     {
      "model": "SEABIRD_SBE37",
+     "serial": "6079",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
      "serial": "2940585",
      "depth_m": 100.0,
      "height_m": null,
@@ -1774,60 +1822,12 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37",
-     "serial": "6079",
-     "depth_m": 25.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "ROTRONIC_THERMOMETER",
      "serial": "104889",
      "depth_m": null,
      "height_m": 3.0,
      "variables": [
       "Air temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "2673101",
-     "depth_m": 275.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "4358",
-     "depth_m": 475.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
-     "serial": "7094",
-     "depth_m": 425.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "CYCLOPS_7_FLUOROMETER",
-     "serial": "",
-     "depth_m": 48.0,
-     "height_m": null,
-     "variables": [
-      "Backscatter",
-      "Chlorophyll concentration"
      ]
     }
    ]

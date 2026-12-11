@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:30:13.159382Z",
+ "retrieved": "2026-12-11T15:35:04.897382Z",
  "deployments": [
   {
    "site": "R2S81E",
@@ -555,13 +555,12 @@
      ]
     },
     {
-     "model": "RM YOUNG_05103",
-     "serial": "88428",
-     "depth_m": null,
-     "height_m": 4.0,
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "786",
+     "depth_m": 10.0,
+     "height_m": null,
      "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -575,12 +574,13 @@
      ]
     },
     {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "786",
-     "depth_m": 10.0,
-     "height_m": null,
+     "model": "RM YOUNG_05103",
+     "serial": "88428",
+     "depth_m": null,
+     "height_m": 4.0,
      "variables": [
-      "Ocean Current - Speed"
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
      ]
     }
    ]

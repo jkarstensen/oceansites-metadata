@@ -174,15 +174,6 @@
      ]
     },
     {
-     "model": "JAMMET_SWR",
-     "serial": "6002",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "JAMMET_HRH",
      "serial": "6002",
      "depth_m": null,
@@ -190,6 +181,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "6002",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     }
    ],
@@ -1776,6 +1776,16 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4946",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
      "serial": "4947",
      "depth_m": 120.0,
      "height_m": null,
@@ -1791,16 +1801,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "4946",
-     "depth_m": 80.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
      ]
     }
    ],
