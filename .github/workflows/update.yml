@@ -1,0 +1,57 @@
+name: Update OceanSITES metadata
+
+on:
+  schedule:
+    - cron: "41 3 * * *"   # every day at 03:41 UTC
+  workflow_dispatch:        # manual run from the Actions tab
+  push:
+    paths: ["curated/**", "vocab/**", "archives.json", "sources/oceanops_export/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-metadata
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - name: Read OceanOPS
+        run: |
+          python scripts/fetch_oceanops.py raw.json
+          python scripts/from_oceanops.py raw.json
+
+      - name: Read OceanSITES file headers (Mondays, manual runs and new archives)
+        continue-on-error: true
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(date -u +%u)" = "1" ]; then
+            python -c "import json; [print(a['site'], a['url']) for a in json.load(open('archives.json'))['archives']]" |
+              while read site url; do python scripts/from_cdl.py "$site" "$url" || echo "could not read $url"; done
+          fi
+
+      - name: Merge, check and publish api/
+        run: python scripts/build.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "oceansites-metadata-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add sources vocab api
+          if git diff --cached --quiet -- . ':!api/index.json' ':!api/sites.json'; then
+            echo "No change."
+          else
+            git commit -m "Update metadata ($(date -u +%Y-%m-%d))"
+            git pull --rebase
+            git push
+          fi

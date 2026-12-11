@@ -1,0 +1,394 @@
+{
+ "source": "OceanOPS platform export (CSV)",
+ "deployments": [
+  {
+   "site": "CVOO",
+   "name": "CVOO10",
+   "oceanops": {
+    "id": "KPO_1216",
+    "ref": "1800475_009"
+   },
+   "wmo": null,
+   "programme": "OS-GEOMAR",
+   "pi": "Johannes Karstensen",
+   "deployed": {
+    "date": "2019-11-19",
+    "lat": 17.6091,
+    "lon": -24.2475,
+    "cruise": "06M320191029",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2021-07-07",
+    "cruise": "06SN20210627",
+    "ship_ices": "06SN"
+   },
+   "water_depth_m": 3596.0,
+   "ending_cause": "Recovered",
+   "categories": [
+    "OceanSITES Surface",
+    "OceanSITES Multidisciplinary"
+   ],
+   "instruments": [
+    {
+     "model": "",
+     "l22": null,
+     "serial": "1",
+     "depth_m": null,
+     "height_m": 0.0,
+     "variables": [],
+     "note": "instrument 01: in the instrument list, missing from the sensor list"
+    },
+    {
+     "model": "",
+     "l22": "TOOL0017",
+     "serial": "00381",
+     "depth_m": 11.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0017",
+     "serial": "01268",
+     "depth_m": 26.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "03754",
+     "depth_m": 46.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "AADI Optode 4330",
+     "l22": "TOOL1449",
+     "serial": "00385",
+     "depth_m": 46.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1160",
+     "serial": "124996",
+     "depth_m": 46.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1448",
+     "serial": "60",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": null,
+     "serial": "PO-11",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [],
+     "note": "instrument 07: in the instrument list, missing from the sensor list"
+    },
+    {
+     "model": "",
+     "l22": null,
+     "serial": "11460",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [],
+     "note": "instrument 09: in the instrument list, missing from the sensor list"
+    },
+    {
+     "model": "",
+     "l22": "TOOL1320",
+     "serial": "034858R",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10653",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0022",
+     "serial": "01722",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10659",
+     "depth_m": 121.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "AADI Optode 3830",
+     "l22": "TOOL1449",
+     "serial": "00219",
+     "depth_m": 121.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0139",
+     "serial": "C0067",
+     "depth_m": 122.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plastic Vane AADI",
+     "l22": null,
+     "serial": null,
+     "depth_m": 123.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 133.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 133.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0022",
+     "serial": "02801",
+     "depth_m": 162.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10651",
+     "depth_m": 202.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0732",
+     "serial": "21861",
+     "depth_m": 303.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": null,
+     "serial": "J06721-002",
+     "depth_m": 304.0,
+     "height_m": null,
+     "variables": [],
+     "note": "instrument 22: in the instrument list, missing from the sensor list"
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 401.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 401.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10638",
+     "depth_m": 411.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0476",
+     "serial": "P26209-34",
+     "depth_m": 620.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 746.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 746.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "02269",
+     "depth_m": 756.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10681",
+     "depth_m": 1106.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plastic Vane AADI",
+     "l22": null,
+     "serial": null,
+     "depth_m": 1206.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1455",
+     "serial": "930017",
+     "depth_m": 1308.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0476",
+     "serial": "P26209-24",
+     "depth_m": 1360.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 1499.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 1499.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "03755",
+     "depth_m": 1509.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL0476",
+     "serial": "P27523",
+     "depth_m": 3009.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plastic Vane AADI",
+     "l22": null,
+     "serial": null,
+     "depth_m": 3414.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 3579.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": "TOOL1450",
+     "serial": "10658",
+     "depth_m": 3579.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "Plankton Sampler GEOMAR hosted",
+     "l22": null,
+     "serial": null,
+     "depth_m": 3579.0,
+     "height_m": null,
+     "variables": []
+    },
+    {
+     "model": "",
+     "l22": null,
+     "serial": "0110",
+     "depth_m": 3590.0,
+     "height_m": null,
+     "variables": [],
+     "note": "instrument 42: in the instrument list, missing from the sensor list"
+    },
+    {
+     "model": "",
+     "l22": null,
+     "serial": "1771",
+     "depth_m": 3590.0,
+     "height_m": null,
+     "variables": [],
+     "note": "instrument 43: in the instrument list, missing from the sensor list"
+    }
+   ],
+   "notes": [
+    "instrument 01 (1, 0 m) is missing from the sensor list",
+    "instrument 07 (PO-11, 48 m) is missing from the sensor list",
+    "instrument 09 (11460, 48 m) is missing from the sensor list",
+    "instrument 22 (J06721-002, 304 m) is missing from the sensor list",
+    "instrument 42 (0110, 3590 m) is missing from the sensor list",
+    "instrument 43 (1771, 3590 m) is missing from the sensor list"
+   ]
+  }
+ ]
+}

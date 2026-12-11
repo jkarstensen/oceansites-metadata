@@ -1,0 +1,36 @@
+# Corrections and additions for NTAS (Northwest Tropical Atlantic Station, WHOI).
+# Anything written here wins over the data files and OceanOPS.
+# Compiled by the OceanSITES Project Office from the WHOI-UOP archive, December 2026.
+site: NTAS
+deployments:
+  NTAS1:
+    recovered: {cruise: RB-02-02}
+    note: recovery cruise taken to be the cruise that deployed NTAS2
+  NTAS2:
+    recovered: {cruise: OC-385-05}
+    note: recovery cruise taken to be the cruise that deployed NTAS3
+  NTAS3:
+    recovered: {cruise: RB-04-01}
+    note: recovery cruise taken to be the cruise that deployed NTAS4
+  NTAS4:
+    recovered: {cruise: RB-05-02}
+    note: recovery cruise taken to be the cruise that deployed NTAS5
+  NTAS5:
+    recovered: {cruise: RB-06-01}
+    note: recovery cruise taken to be the cruise that deployed NTAS6
+  NTAS6:
+    recovered: {cruise: RB-07-02}
+    note: recovery cruise taken to be the cruise that deployed NTAS7
+  NTAS7:
+    recovered: {cruise: Oceanus449-1}
+    note: recovery cruise taken to be the cruise that deployed NTAS8
+  NTAS11:
+    note: buoy went adrift in May 2012; meteorological data end on 2 May 2012
+  NTAS13:
+    deployed: {ship: Ronald H. Brown, ship_ices: 33RO}
+    note: buoy went adrift in September 2014; deployed on RB-13-05 (Ronald H. Brown), not Endeavor as in OceanOPS
+  NTAS18:
+    note: buoy went adrift in April 2020; recovery cruise to be confirmed by WHOI
+  NTAS19:
+    recovered: {cruise: PC-21-07}
+    note: recovery cruise taken to be the cruise that deployed NTAS20
