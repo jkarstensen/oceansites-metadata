@@ -162,8 +162,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "1077",
-     "depth_m": 1.5,
+     "serial": "1034",
+     "depth_m": 75.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -172,8 +172,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "1034",
-     "depth_m": 75.0,
+     "serial": "1077",
+     "depth_m": 1.5,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -693,8 +693,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "996",
-     "depth_m": 125.0,
+     "serial": "1000",
+     "depth_m": 250.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -703,8 +703,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "1000",
-     "depth_m": 250.0,
+     "serial": "996",
+     "depth_m": 125.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -928,6 +928,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "189",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "1098",
      "depth_m": 300.0,
@@ -936,16 +946,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "189",
-     "depth_m": 500.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -1900,6 +1900,16 @@
      ]
     },
     {
+     "model": "RM YOUNG_05103",
+     "serial": "81902",
+     "depth_m": null,
+     "height_m": 3.5,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
      "model": "PAROSCIENTIFIC_MET1",
      "serial": "93022",
      "depth_m": null,
@@ -1915,16 +1925,6 @@
      "height_m": 3.0,
      "variables": [
       "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
-     "model": "RM YOUNG_05103",
-     "serial": "81902",
-     "depth_m": null,
-     "height_m": 3.5,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -2659,6 +2659,15 @@
      ]
     },
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D42",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "545",
      "depth_m": 50.0,
@@ -2676,15 +2685,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D42",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ],
@@ -2916,15 +2916,6 @@
      ]
     },
     {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D43",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "580",
      "depth_m": 500.0,
@@ -2932,6 +2923,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D43",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ],
@@ -3163,8 +3163,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "519",
-     "depth_m": 1.5,
+     "serial": "1062",
+     "depth_m": 125.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3173,8 +3173,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "1062",
-     "depth_m": 125.0,
+     "serial": "519",
+     "depth_m": 1.5,
      "height_m": null,
      "variables": [
       "Ocean salinity",

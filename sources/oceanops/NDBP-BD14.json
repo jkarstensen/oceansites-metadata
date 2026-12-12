@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:35:04.897382Z",
+ "retrieved": "2026-12-12T18:56:00.854685Z",
  "deployments": [
   {
    "site": "NDBP-BD14",
@@ -821,15 +821,6 @@
      ]
     },
     {
-     "model": "RMYoung 50203-34",
-     "serial": "01975",
-     "depth_m": null,
-     "height_m": 2.0,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9446",
      "depth_m": 20.0,
@@ -837,6 +828,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "01975",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Rain"
      ]
     }
    ]
@@ -1241,15 +1241,6 @@
      ]
     },
     {
-     "model": "Teledyne/RDI DVS",
-     "serial": "17834",
-     "depth_m": 0.8,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9687",
      "depth_m": 15.0,
@@ -1285,6 +1276,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "17834",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ]
@@ -1466,16 +1466,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9986",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "Teledyne/RDI DVS",
      "serial": "17834",
      "depth_m": 0.8,
@@ -1494,9 +1484,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9686",
-     "depth_m": 10.0,
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9986",
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1519,6 +1509,16 @@
      "height_m": 2.0,
      "variables": [
       "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9686",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ]
@@ -1691,8 +1691,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "7978",
-     "depth_m": 1.0,
+     "serial": "9704",
+     "depth_m": 20.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1700,18 +1700,9 @@
      ]
     },
     {
-     "model": "SEATEX_MRU",
-     "serial": "9124",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "9704",
-     "depth_m": 20.0,
+     "serial": "7978",
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1735,6 +1726,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "9124",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
      ]
     },
     {
@@ -2392,25 +2392,6 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP101A",
-     "serial": "61456834",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "TELEDYNE_ADCP",
-     "serial": "18043",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9627",
      "depth_m": 100.0,
@@ -2437,6 +2418,25 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61456834",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "18043",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -2645,15 +2645,6 @@
      ]
     },
     {
-     "model": "SEATEX_MRU",
-     "serial": "5949",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP101A",
      "serial": "61595099",
      "depth_m": null,
@@ -2671,6 +2662,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "5949",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
      ]
     },
     {
@@ -2878,6 +2878,24 @@
      ]
     },
     {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "38423F3",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "24549",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "8153",
      "depth_m": 20.0,
@@ -2905,24 +2923,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "EPPLEY_LABORATORY_PIR",
-     "serial": "38423F3",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Long-wave radiation (downwelling)"
-     ]
-    },
-    {
-     "model": "TELEDYNE_ADCP",
-     "serial": "24549",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]
@@ -3113,25 +3113,6 @@
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_075",
-     "serial": "8940",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9688",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP101A",
      "serial": "61799671",
      "depth_m": null,
@@ -3139,6 +3120,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "8940",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -3157,6 +3147,16 @@
      "height_m": 3.0,
      "variables": [
       "Rain"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9688",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ]
@@ -3356,33 +3356,6 @@
      ]
     },
     {
-     "model": "SEATEX_MRU",
-     "serial": "9125",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
-     ]
-    },
-    {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "37348F3",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
-     "model": "RMYoung 50203-34",
-     "serial": "02642",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9594",
      "depth_m": 20.0,
@@ -3390,6 +3363,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "9125",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
      ]
     },
     {
@@ -3409,6 +3391,24 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37348F3",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "02642",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
      ]
     }
    ]

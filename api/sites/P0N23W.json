@@ -3442,16 +3442,6 @@
      ]
     },
     {
-     "model": "MICROCAT",
-     "serial": "15020",
-     "depth_m": 60.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "35780",
      "depth_m": null,
@@ -3461,20 +3451,12 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP",
-     "serial": "11409",
-     "depth_m": 12.0,
+     "model": "MICROCAT",
+     "serial": "15020",
+     "depth_m": 60.0,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM",
-     "serial": "5559",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
+      "Ocean salinity",
       "Ocean temperature"
      ]
     },
@@ -3511,6 +3493,24 @@
      "model": "SEABIRD_SBE39_IM",
      "serial": "2863091",
      "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11409",
+     "depth_m": 12.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5559",
+     "depth_m": 100.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"

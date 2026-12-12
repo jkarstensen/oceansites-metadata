@@ -1869,34 +1869,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39",
-     "serial": "0721",
-     "depth_m": 35.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "0053",
-     "depth_m": 20.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "EG_G_VMCM",
-     "serial": "61",
-     "depth_m": 235.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37",
      "serial": "3821",
      "depth_m": 3.7,
@@ -1907,12 +1879,12 @@
      ]
     },
     {
-     "model": "BATTELLE_MAPCO2",
-     "serial": "0153",
-     "depth_m": null,
-     "height_m": 0.7,
+     "model": "SEABIRD_SBE39",
+     "serial": "0053",
+     "depth_m": 20.0,
+     "height_m": null,
      "variables": [
-      "pCO2"
+      "Ocean temperature"
      ]
     },
     {
@@ -1936,11 +1908,30 @@
     },
     {
      "model": "SEABIRD_SBE39",
-     "serial": "1498",
-     "depth_m": 115.0,
+     "serial": "0721",
+     "depth_m": 35.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "61",
+     "depth_m": 235.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "BATTELLE_MAPCO2",
+     "serial": "0153",
+     "depth_m": null,
+     "height_m": 0.7,
+     "variables": [
+      "pCO2"
      ]
     },
     {
@@ -1950,6 +1941,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "1498",
+     "depth_m": 115.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
      ]
     }
    ],

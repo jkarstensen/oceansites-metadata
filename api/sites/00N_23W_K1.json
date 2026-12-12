@@ -727,15 +727,6 @@
      ]
     },
     {
-     "model": "AANDERAA_RCM8",
-     "serial": "11618",
-     "depth_m": 980.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "TELEDYNE_WORKHORSE_1200",
      "serial": "07279",
      "depth_m": 15.0,
@@ -757,6 +748,15 @@
      "model": "TELEDYNE_WORKHORSE_150",
      "serial": "8237",
      "depth_m": 213.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "11618",
+     "depth_m": 980.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1600,15 +1600,6 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP_6000",
-     "serial": "P25460-02",
-     "depth_m": 829.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "TELEDYNE_WORKHORSE_075",
      "serial": "01181",
      "depth_m": 222.0,
@@ -1621,6 +1612,15 @@
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P27523",
      "depth_m": 3698.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P25460-02",
+     "depth_m": 829.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1941,25 +1941,6 @@
      ]
     },
     {
-     "model": "UVP6LP",
-     "serial": "kpo1210_instr11_829m_unknown_serialnumber",
-     "depth_m": 829.0,
-     "height_m": null,
-     "variables": [
-      "Particle size"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SM",
-     "serial": "02614",
-     "depth_m": 829.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02618",
      "depth_m": 3905.0,
@@ -1976,6 +1957,16 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02614",
+     "depth_m": 829.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -2003,6 +1994,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "UVP6LP",
+     "serial": "kpo1210_instr11_829m_unknown_serialnumber",
+     "depth_m": 829.0,
+     "height_m": null,
+     "variables": [
+      "Particle size"
      ]
     }
    ],

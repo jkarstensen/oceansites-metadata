@@ -332,8 +332,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "602",
-     "depth_m": 200.0,
+     "serial": "533",
+     "depth_m": 75.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -342,8 +342,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "533",
-     "depth_m": 75.0,
+     "serial": "602",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -522,8 +522,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "573",
-     "depth_m": 150.0,
+     "serial": "568",
+     "depth_m": 1.5,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -532,8 +532,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "568",
-     "depth_m": 1.5,
+     "serial": "573",
+     "depth_m": 150.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1354,6 +1354,15 @@
      ]
     },
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D37",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "998",
      "depth_m": 1.5,
@@ -1361,15 +1370,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D37",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -1828,16 +1828,6 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "1061",
-     "depth_m": 75.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
      "serial": "655",
      "depth_m": 200.0,
      "height_m": null,
@@ -1862,6 +1852,16 @@
      "height_m": 3.0,
      "variables": [
       "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1061",
+     "depth_m": 75.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ],

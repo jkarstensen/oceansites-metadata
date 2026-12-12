@@ -547,16 +547,6 @@
      ]
     },
     {
-     "model": "GEOMAR_TP_LOGGER",
-     "serial": "10",
-     "depth_m": 115.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
      "model": "FSI_ACM_PLUS",
      "serial": "1377",
      "depth_m": 2410.0,
@@ -572,6 +562,16 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "10",
+     "depth_m": 115.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
      ]
     },
     {
@@ -1521,8 +1521,8 @@
     },
     {
      "model": "NORTEK_AQUADOPP_6000",
-     "serial": "P26209-16",
-     "depth_m": 900.0,
+     "serial": "P26209-21",
+     "depth_m": 1382.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1530,8 +1530,8 @@
     },
     {
      "model": "NORTEK_AQUADOPP_6000",
-     "serial": "P26209-21",
-     "depth_m": 1382.0,
+     "serial": "P26209-16",
+     "depth_m": 900.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"

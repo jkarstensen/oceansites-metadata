@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-11T15:35:04.897382Z",
+ "retrieved": "2026-12-12T18:56:00.854685Z",
  "deployments": [
   {
    "site": "R2S81E",
@@ -536,16 +536,6 @@
     },
     {
      "model": "PMEL ATLAS Module",
-     "serial": "15680",
-     "depth_m": 13.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
      "serial": "12876",
      "depth_m": 1.0,
      "height_m": null,
@@ -555,12 +545,13 @@
      ]
     },
     {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "786",
-     "depth_m": 10.0,
+     "model": "PMEL ATLAS Module",
+     "serial": "15680",
+     "depth_m": 13.0,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -581,6 +572,15 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "786",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ]
