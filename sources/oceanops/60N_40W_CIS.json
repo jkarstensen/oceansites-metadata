@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "60N_40W_CIS",
@@ -1690,8 +1690,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "00961",
-     "depth_m": 73.0,
+     "serial": "02492",
+     "depth_m": 372.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1700,8 +1700,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "02492",
-     "depth_m": 372.0,
+     "serial": "00961",
+     "depth_m": 73.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2147,6 +2147,15 @@
      ]
     },
     {
+     "model": "SAMI_CO2",
+     "serial": "25",
+     "depth_m": 42.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
      "model": "NAS 2E",
      "serial": "kpo1040_instr07_42m_unknown_serialnumber",
      "depth_m": 42.0,
@@ -2162,15 +2171,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SAMI_CO2",
-     "serial": "25",
-     "depth_m": 42.0,
-     "height_m": null,
-     "variables": [
-      "pCO2"
      ]
     }
    ]
@@ -3063,6 +3063,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "01720",
+     "depth_m": 870.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02716",
      "depth_m": 740.0,
@@ -3071,16 +3081,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "01720",
-     "depth_m": 870.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     }
    ]

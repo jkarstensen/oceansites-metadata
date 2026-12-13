@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "05N_23W_OMZ3",
@@ -1425,6 +1425,15 @@
      ]
     },
     {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02627",
+     "depth_m": 799.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00944",
      "depth_m": 99.0,
@@ -1452,15 +1461,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_075",
-     "serial": "02627",
-     "depth_m": 799.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]

@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "01S_23W_K3",
@@ -89,6 +89,16 @@
      ]
     },
     {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "27",
+     "depth_m": 307.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SONTEK_ARGONAUT_MD",
      "serial": "145",
      "depth_m": 857.0,
@@ -105,16 +115,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "GEOMAR_TP_LOGGER",
-     "serial": "27",
-     "depth_m": 307.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
      ]
     },
     {

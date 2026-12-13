@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "RAPID-EBH3",
@@ -582,15 +582,6 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP",
-     "serial": "8465",
-     "depth_m": 804.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37",
      "serial": "4723",
      "depth_m": 102.0,
@@ -598,6 +589,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8465",
+     "depth_m": 804.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ]

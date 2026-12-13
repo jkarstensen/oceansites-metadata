@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "11S_35W_K3",
@@ -693,18 +693,18 @@
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_075",
-     "serial": "12530",
-     "depth_m": 497.0,
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-27",
+     "depth_m": 1899.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP_6000",
-     "serial": "P26209-27",
-     "depth_m": 1899.0,
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "12530",
+     "depth_m": 497.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1108,6 +1108,17 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03413",
+     "depth_m": 506.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "TELEDYNE_WORKHORSE_075",
      "serial": "01181",
      "depth_m": 500.0,
@@ -1123,17 +1134,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM_PRES",
-     "serial": "03413",
-     "depth_m": 506.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
      ]
     },
     {

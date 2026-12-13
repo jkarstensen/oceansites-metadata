@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-12T18:56:00.854685Z",
+ "retrieved": "2026-12-13T18:28:47.929422Z",
  "deployments": [
   {
    "site": "PAP",
@@ -2569,6 +2569,15 @@
      ]
     },
     {
+     "model": "NAS 3X",
+     "serial": "2673",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IMP",
      "serial": "6916",
      "depth_m": 1.0,
@@ -2594,15 +2603,6 @@
      "height_m": null,
      "variables": [
       "NO3- (nitrate)"
-     ]
-    },
-    {
-     "model": "NAS 3X",
-     "serial": "2673",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Nutrient concentration"
      ]
     }
    ]
@@ -3110,15 +3110,6 @@
      ]
     },
     {
-     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
-     "serial": "12860-01",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Plankton"
-     ]
-    },
-    {
      "model": "SUNA_V2",
      "serial": "391",
      "depth_m": 30.0,
@@ -3135,6 +3126,15 @@
      "height_m": null,
      "variables": [
       "pCO2"
+     ]
+    },
+    {
+     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
+     "serial": "12860-01",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
      ]
     }
    ]
@@ -4084,21 +4084,21 @@
      ]
     },
     {
-     "model": "SP101-SM PH",
-     "serial": "",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "pH"
-     ]
-    },
-    {
      "model": "AANDERAA_OPTODE_4330",
      "serial": "",
      "depth_m": 30.0,
      "height_m": null,
      "variables": [
       "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SP101-SM PH",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "pH"
      ]
     }
    ]
@@ -4573,15 +4573,6 @@
      ]
     },
     {
-     "model": "ProOceanus_CO2-Pro Atmoshpere",
-     "serial": "33-146-45",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "pCO2"
-     ]
-    },
-    {
      "model": "SATLANTIC_OCR504_ICSW",
      "serial": "200",
      "depth_m": 30.0,
@@ -4589,6 +4580,15 @@
      "variables": [
       "Irradiance",
       "Photosynthetically Active Radiation"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
      ]
     },
     {
