@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-13T18:28:47.929422Z",
+ "retrieved": "2026-12-14T20:01:59.650800Z",
  "deployments": [
   {
    "site": "KEO",
@@ -1031,9 +1031,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
+     "model": "SEABIRD_SBE37_IMP",
      "serial": "",
-     "depth_m": 15.0,
+     "depth_m": 275.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1041,9 +1041,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IMP",
+     "model": "SEABIRD_SBE37_IM",
      "serial": "",
-     "depth_m": 275.0,
+     "depth_m": 15.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1687,63 +1687,6 @@
     },
     {
      "model": "SEABIRD_SBE37",
-     "serial": "7093",
-     "depth_m": 525.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "NORTEK_AQUADOPP_PROFILER",
-     "serial": "8473",
-     "depth_m": 8.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
-     "serial": "2940585",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "2673098",
-     "depth_m": 475.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
-     "serial": "6079",
-     "depth_m": 25.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "ROTRONIC_THERMOMETER",
-     "serial": "104889",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
      "serial": "2892517",
      "depth_m": 40.0,
      "height_m": null,
@@ -1794,8 +1737,8 @@
     },
     {
      "model": "SEABIRD_SBE37",
-     "serial": "7094",
-     "depth_m": 425.0,
+     "serial": "7093",
+     "depth_m": 525.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1803,13 +1746,12 @@
      ]
     },
     {
-     "model": "CYCLOPS_7_FLUOROMETER",
-     "serial": "",
-     "depth_m": 48.0,
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "8473",
+     "depth_m": 8.0,
      "height_m": null,
      "variables": [
-      "Backscatter",
-      "Chlorophyll concentration"
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -1827,6 +1769,64 @@
      "depth_m": 475.0,
      "height_m": null,
      "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2940585",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "2673098",
+     "depth_m": 475.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "6079",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_THERMOMETER",
+     "serial": "104889",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "7094",
+     "depth_m": 425.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
       "Ocean temperature"
      ]
     }

@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-13T18:28:47.929422Z",
+ "retrieved": "2026-12-14T20:01:59.650800Z",
  "deployments": [
   {
    "site": "PAP",
@@ -3216,8 +3216,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "520",
-     "depth_m": 3026.0,
+     "serial": "12432-02",
+     "depth_m": 2960.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -3225,8 +3225,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "12432-02",
-     "depth_m": 2960.0,
+     "serial": "520",
+     "depth_m": 3026.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -3637,8 +3637,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "12168-01",
-     "depth_m": 4732.0,
+     "serial": " 12168-02",
+     "depth_m": 3130.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -3646,8 +3646,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": " 12168-02",
-     "depth_m": 3130.0,
+     "serial": "12168-01",
+     "depth_m": 4732.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -4084,21 +4084,21 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4330",
-     "serial": "",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "SP101-SM PH",
      "serial": "",
      "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "pH"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     }
    ]
@@ -4573,6 +4573,15 @@
      ]
     },
     {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-146-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
      "model": "SATLANTIC_OCR504_ICSW",
      "serial": "200",
      "depth_m": 30.0,
@@ -4583,12 +4592,13 @@
      ]
     },
     {
-     "model": "ProOceanus_CO2-Pro Atmoshpere",
-     "serial": "33-146-45",
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "458",
      "depth_m": 30.0,
      "height_m": null,
      "variables": [
-      "pCO2"
+      "Backscatter",
+      "Chlorophyll concentration"
      ]
     },
     {
@@ -4598,16 +4608,6 @@
      "height_m": null,
      "variables": [
       "NO3- (nitrate)"
-     ]
-    },
-    {
-     "model": "CYCLOPS_7_FLUOROMETER",
-     "serial": "458",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Backscatter",
-      "Chlorophyll concentration"
      ]
     },
     {

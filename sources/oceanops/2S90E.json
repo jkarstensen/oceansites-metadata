@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-13T18:28:47.929422Z",
+ "retrieved": "2026-12-14T20:01:59.650800Z",
  "deployments": [
   {
    "site": "2S90E",
@@ -176,15 +176,6 @@
      ]
     },
     {
-     "model": "JAMMET_SWR",
-     "serial": "6002",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "JAMMET_HRH",
      "serial": "6002",
      "depth_m": null,
@@ -192,6 +183,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "6002",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
@@ -581,15 +581,6 @@
      ]
     },
     {
-     "model": "JAMMET_SWR",
-     "serial": "7002",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "JAMMET_HRH",
      "serial": "7002",
      "depth_m": null,
@@ -597,6 +588,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "7002",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
@@ -985,22 +985,22 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3276",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "1091",
      "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3276",
-     "depth_m": 200.0,
-     "height_m": null,
-     "variables": [
       "Ocean temperature",
       "Pressure"
      ]
@@ -1393,15 +1393,6 @@
      ]
     },
     {
-     "model": "YOUNG_50202",
-     "serial": "1252",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "JAMMET_HRH",
      "serial": "10023",
      "depth_m": null,
@@ -1409,6 +1400,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1252",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Rain"
      ]
     },
     {

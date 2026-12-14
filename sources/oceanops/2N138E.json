@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-13T18:28:47.929422Z",
+ "retrieved": "2026-12-14T20:01:59.650800Z",
  "deployments": [
   {
    "site": "2N138E",
@@ -162,6 +162,16 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
+     "serial": "643",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
      "serial": "646",
      "depth_m": 250.0,
      "height_m": null,
@@ -187,16 +197,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "643",
-     "depth_m": 150.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -372,6 +372,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "194",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "ROTRONIC_MP101A",
      "serial": "331",
      "depth_m": null,
@@ -392,37 +402,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "194",
-     "depth_m": 250.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "77935",
-     "depth_m": null,
-     "height_m": 2.0,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
      "serial": "512",
      "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "534",
-     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -436,6 +417,25 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "77935",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "534",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ]
@@ -601,15 +601,6 @@
      ]
     },
     {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D51",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "RM YOUNG_05103",
      "serial": "54153",
      "depth_m": null,
@@ -620,6 +611,24 @@
      ]
     },
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "69920",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D51",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "528",
      "depth_m": 25.0,
@@ -627,15 +636,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "69920",
-     "depth_m": null,
-     "height_m": 2.0,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -799,16 +799,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "180",
-     "depth_m": 150.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "495",
      "depth_m": 300.0,
@@ -820,13 +810,22 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP101A",
-     "serial": "318",
-     "depth_m": null,
-     "height_m": 2.2,
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "180",
+     "depth_m": 150.0,
+     "height_m": null,
      "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D39",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -840,21 +839,22 @@
      ]
     },
     {
+     "model": "ROTRONIC_MP101A",
+     "serial": "318",
+     "depth_m": null,
+     "height_m": 2.2,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
      "model": "ORG-115",
      "serial": "10033",
      "depth_m": null,
      "height_m": 3.0,
      "variables": [
       "Rain"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D39",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -1504,16 +1504,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "1060",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "1096",
      "depth_m": 750.0,
@@ -1522,6 +1512,16 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1060",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -1734,8 +1734,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "556",
-     "depth_m": 1.5,
+     "serial": "562",
+     "depth_m": 25.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1744,8 +1744,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "562",
-     "depth_m": 25.0,
+     "serial": "556",
+     "depth_m": 1.5,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1953,6 +1953,15 @@
      ]
     },
     {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "316",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "547",
      "depth_m": 75.0,
@@ -1960,15 +1969,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "316",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
@@ -2572,16 +2572,6 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP101A",
-     "serial": "320",
-     "depth_m": null,
-     "height_m": 2.2,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
      "model": "RM YOUNG_05103",
      "serial": "355",
      "depth_m": null,
@@ -2589,6 +2579,16 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "320",
+     "depth_m": null,
+     "height_m": 2.2,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
      ]
     },
     {
@@ -2602,9 +2602,9 @@
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "90200",
-     "depth_m": null,
-     "height_m": 2.0,
+     "serial": "D49",
+     "depth_m": 10.0,
+     "height_m": null,
      "variables": [
       "Ocean Current - Speed"
      ]
@@ -2621,9 +2621,9 @@
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D49",
-     "depth_m": 10.0,
-     "height_m": null,
+     "serial": "90200",
+     "depth_m": null,
+     "height_m": 2.0,
      "variables": [
       "Ocean Current - Speed"
      ]
@@ -2831,18 +2831,18 @@
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "93022",
-     "depth_m": null,
-     "height_m": 2.0,
+     "serial": "D41",
+     "depth_m": 10.0,
+     "height_m": null,
      "variables": [
       "Ocean Current - Speed"
      ]
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D41",
-     "depth_m": 10.0,
-     "height_m": null,
+     "serial": "93022",
+     "depth_m": null,
+     "height_m": 2.0,
      "variables": [
       "Ocean Current - Speed"
      ]
@@ -3040,18 +3040,18 @@
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "22834",
-     "depth_m": null,
-     "height_m": 2.0,
+     "serial": "D39",
+     "depth_m": 10.0,
+     "height_m": null,
      "variables": [
       "Ocean Current - Speed"
      ]
     },
     {
      "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D39",
-     "depth_m": 10.0,
-     "height_m": null,
+     "serial": "22834",
+     "depth_m": null,
+     "height_m": 2.0,
      "variables": [
       "Ocean Current - Speed"
      ]

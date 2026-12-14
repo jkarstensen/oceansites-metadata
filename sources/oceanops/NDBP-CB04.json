@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-13T18:28:47.929422Z",
+ "retrieved": "2026-12-14T20:01:59.650800Z",
  "deployments": [
   {
    "site": "NDBP-CB04",
@@ -683,6 +683,15 @@
      ]
     },
     {
+     "model": "VAISALA_PTB330",
+     "serial": "F4130003",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
      "model": "Sontek Argonaut",
      "serial": "D573",
      "depth_m": 3.0,
@@ -690,15 +699,6 @@
      "variables": [
       "Ocean Current - Speed",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "VAISALA_PTB330",
-     "serial": "F4130003",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Atmospheric pressure"
      ]
     }
    ]
