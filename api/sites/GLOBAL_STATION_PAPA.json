@@ -234,8 +234,8 @@
     },
     {
      "model": "ATLAS TC Module",
-     "serial": "14334",
-     "depth_m": 200.0,
+     "serial": "14306",
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -243,9 +243,19 @@
      ]
     },
     {
+     "model": "ATLAS SSTC Module",
+     "serial": "14128",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface salinity",
+      "Sea surface temperature"
+     ]
+    },
+    {
      "model": "ATLAS TC Module",
-     "serial": "14306",
-     "depth_m": 120.0,
+     "serial": "14334",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -269,16 +279,6 @@
      "variables": [
       "Ocean Current - Speed",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "ATLAS SSTC Module",
-     "serial": "14128",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Sea surface salinity",
-      "Sea surface temperature"
      ]
     },
     {
@@ -1128,9 +1128,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
+     "model": "SEABIRD_SBE37_SMP",
      "serial": "",
-     "depth_m": 150.0,
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1138,9 +1138,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
+     "model": "SEABIRD_SBE37_IM",
      "serial": "",
-     "depth_m": 1.0,
+     "depth_m": 150.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",

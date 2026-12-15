@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-14T20:01:59.650800Z",
+ "retrieved": "2026-12-15T23:50:29.711868Z",
  "deployments": [
   {
    "site": "WHOTS",
@@ -2354,22 +2354,22 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37",
-     "serial": "3621",
-     "depth_m": 65.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "Teledyne Marine Pathfinder 600K DVL ADCP",
      "serial": "13917",
      "depth_m": 48.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "3621",
+     "depth_m": 65.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
       "Ocean temperature"
      ]
     }
@@ -3659,16 +3659,6 @@
      ]
     },
     {
-     "model": "EG_G_VMCM",
-     "serial": "2075",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE56",
      "serial": "6150",
      "depth_m": 1.0,
@@ -3693,6 +3683,16 @@
      "height_m": null,
      "variables": [
       "Ocean salinity"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "2075",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
      ]
     }
    ]
@@ -4226,21 +4226,21 @@
      ]
     },
     {
-     "model": "RDI Sentinel",
-     "serial": "2965",
-     "depth_m": 135.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "MICROCAT",
      "serial": "3620",
      "depth_m": 55.0,
      "height_m": null,
      "variables": [
       "Ocean salinity"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "2965",
+     "depth_m": 135.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -4348,6 +4348,33 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE16",
+     "serial": "15818",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "6239",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "RDI Sentinel",
+     "serial": "13917",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "MICROCAT_P",
      "serial": "7637",
      "depth_m": 125.0,
@@ -4365,6 +4392,33 @@
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
       "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "4699",
+     "depth_m": 85.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SAMI",
+     "serial": "4701",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "pH"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "4663",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
      ]
     },
     {
@@ -4396,60 +4450,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE16",
-     "serial": "15818",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "6239",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "RDI Sentinel",
-     "serial": "13917",
-     "depth_m": 48.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE63_OPTODE",
-     "serial": "4701",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "4699",
-     "depth_m": 85.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SAMI",
-     "serial": "4701",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "pH"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE56",
      "serial": "5994",
      "depth_m": 2.0,
@@ -4459,12 +4459,12 @@
      ]
     },
     {
-     "model": "MICROCAT",
-     "serial": "4663",
-     "depth_m": 25.0,
+     "model": "SEABIRD_SBE63_OPTODE",
+     "serial": "4701",
+     "depth_m": null,
      "height_m": null,
      "variables": [
-      "Ocean temperature"
+      "Oxygen, dissolved"
      ]
     }
    ]

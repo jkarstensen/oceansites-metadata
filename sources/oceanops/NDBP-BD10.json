@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-14T20:01:59.650800Z",
+ "retrieved": "2026-12-15T23:50:29.711868Z",
  "deployments": [
   {
    "site": "NDBP-BD10",
@@ -141,26 +141,6 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8149",
-     "depth_m": 200.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "8169",
-     "depth_m": 500.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
      "serial": "8145",
      "depth_m": 30.0,
      "height_m": null,
@@ -188,12 +168,23 @@
      ]
     },
     {
-     "model": "VAISALA_PTB330",
-     "serial": "F4550025",
-     "depth_m": null,
-     "height_m": 3.0,
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8149",
+     "depth_m": 200.0,
+     "height_m": null,
      "variables": [
-      "Atmospheric pressure"
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8169",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -203,6 +194,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "F4550025",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
      ]
     }
    ]
@@ -345,8 +345,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8144",
-     "depth_m": 20.0,
+     "serial": "8149",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -365,8 +365,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8149",
-     "depth_m": 200.0,
+     "serial": "8147",
+     "depth_m": 75.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -375,8 +375,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "8147",
-     "depth_m": 75.0,
+     "serial": "8144",
+     "depth_m": 20.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -561,6 +561,15 @@
      ]
     },
     {
+     "model": "TELEDYNE_ADCP",
+     "serial": "15180",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "8154",
      "depth_m": 50.0,
@@ -586,15 +595,6 @@
      "height_m": 2.0,
      "variables": [
       "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
-     "model": "TELEDYNE_ADCP",
-     "serial": "15180",
-     "depth_m": 0.8,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]
@@ -784,6 +784,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "8137",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "TELEDYNE_ADCP",
      "serial": "9992",
      "depth_m": 1.0,
@@ -793,9 +803,9 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "8137",
-     "depth_m": 30.0,
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "8567",
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -819,16 +829,6 @@
      "height_m": 3.0,
      "variables": [
       "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "8567",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     }
    ]
@@ -1028,6 +1028,25 @@
      ]
     },
     {
+     "model": "AANDERAA_OPTODE",
+     "serial": "H2030005",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9641",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "Teledyne/RDI DVS",
      "serial": "18321",
      "depth_m": 0.8,
@@ -1044,25 +1063,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9641",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE",
-     "serial": "H2030005",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
      ]
     }
    ]
@@ -1263,16 +1263,6 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "9607",
-     "depth_m": 15.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
      "serial": "9641",
      "depth_m": 100.0,
      "height_m": null,
@@ -1282,12 +1272,13 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE",
-     "serial": "H2030005",
-     "depth_m": null,
-     "height_m": 3.0,
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9607",
+     "depth_m": 15.0,
+     "height_m": null,
      "variables": [
-      "Oxygen, dissolved"
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -1297,6 +1288,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "H2030005",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     }
    ]
@@ -1468,12 +1468,13 @@
      ]
     },
     {
-     "model": "Teledyne/RDI DVS",
-     "serial": "18322",
-     "depth_m": 0.8,
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": null,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -1488,8 +1489,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "",
-     "depth_m": null,
+     "serial": "9685",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1524,13 +1525,12 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9685",
-     "depth_m": 200.0,
+     "model": "Teledyne/RDI DVS",
+     "serial": "18322",
+     "depth_m": 0.8,
      "height_m": null,
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "Ocean Current - Speed"
      ]
     }
    ]
@@ -1720,22 +1720,31 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9644",
-     "depth_m": 15.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "Teledyne/RDI DVS",
      "serial": "17683",
      "depth_m": 0.8,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "F4130011",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9566",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -1750,21 +1759,12 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "9566",
-     "depth_m": 500.0,
+     "serial": "9644",
+     "depth_m": 15.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE",
-     "serial": "F4130011",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
      ]
     }
    ]
@@ -1954,16 +1954,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9621",
-     "depth_m": 15.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "Teledyne/RDI DVS",
      "serial": "16112",
      "depth_m": 0.8,
@@ -1973,18 +1963,9 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE",
-     "serial": "F4130018",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "13091",
-     "depth_m": 500.0,
+     "serial": "9621",
+     "depth_m": 15.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1999,6 +1980,25 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "13091",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE",
+     "serial": "F4130018",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     }
    ]
@@ -2198,15 +2198,6 @@
      ]
     },
     {
-     "model": "Teledyne/RDI DVS",
-     "serial": "18321",
-     "depth_m": 0.8,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9542",
      "depth_m": 50.0,
@@ -2214,6 +2205,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "18321",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -2403,6 +2403,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "16530",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "VAISALA_PTB330",
      "serial": "N0820485",
      "depth_m": null,
@@ -2419,16 +2429,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "16530",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -2620,22 +2620,6 @@
      ]
     },
     {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Atmospheric pressure",
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface",
-      "Ocean Current - Speed",
-      "Ocean salinity",
-      "Ocean temperature",
-      "Sea surface temperature"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP101A",
      "serial": "61765414",
      "depth_m": null,
@@ -2656,9 +2640,25 @@
      ]
     },
     {
-     "model": "Teledyne/RDI DVS",
-     "serial": "10002",
-     "depth_m": 10.0,
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "8884",
+     "depth_m": 0.8,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2675,9 +2675,9 @@
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_075",
-     "serial": "8884",
-     "depth_m": 0.8,
+     "model": "Teledyne/RDI DVS",
+     "serial": "10002",
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"

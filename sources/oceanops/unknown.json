@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-14T20:01:59.650800Z",
+ "retrieved": "2026-12-15T23:50:29.711868Z",
  "deployments": [
   {
    "site": "unknown",
@@ -284,20 +284,12 @@
      ]
     },
     {
-     "model": "Teledyne/RDI DVS",
-     "serial": "17",
-     "depth_m": 10.0,
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "5282",
+     "depth_m": 100.0,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3324",
-     "depth_m": 60.0,
-     "height_m": null,
-     "variables": [
+      "Ocean salinity",
       "Ocean temperature",
       "Pressure"
      ]
@@ -313,14 +305,22 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM_PRES",
-     "serial": "5282",
-     "depth_m": 100.0,
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3324",
+     "depth_m": 60.0,
      "height_m": null,
      "variables": [
-      "Ocean salinity",
       "Ocean temperature",
       "Pressure"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "17",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ]
@@ -741,6 +741,15 @@
      ]
     },
     {
+     "model": "JAMMET_SWR",
+     "serial": "11022",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39_IM_P",
      "serial": "4951",
      "depth_m": 140.0,
@@ -757,15 +766,6 @@
      "height_m": 2.8,
      "variables": [
       "Rain"
-     ]
-    },
-    {
-     "model": "JAMMET_SWR",
-     "serial": "11022",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
@@ -983,8 +983,8 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
-     "serial": "4573",
-     "depth_m": 200.0,
+     "serial": "6345",
+     "depth_m": 500.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -993,8 +993,8 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
-     "serial": "6345",
-     "depth_m": 500.0,
+     "serial": "4573",
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",

@@ -1242,35 +1242,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39",
-     "serial": "",
-     "depth_m": 50.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_SEAGUARD_ADCM_O2",
-     "serial": "",
-     "depth_m": 107.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "WETLABS_FLNTUSB",
-     "serial": "",
-     "depth_m": 100.5,
-     "height_m": null,
-     "variables": [
-      "Diffuse attenuation coefficient (DAC), turbidity",
-      "Fluorescence (DOM)"
-     ]
-    },
-    {
      "model": "MICROCAT",
      "serial": "",
      "depth_m": 1354.0,
@@ -1300,41 +1271,13 @@
      ]
     },
     {
-     "model": "EG_G_VMCM",
+     "model": "WETLABS_FLNTUSB",
      "serial": "",
-     "depth_m": 1506.0,
+     "depth_m": 100.5,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "NORTEK_AQUADOPP_PROFILER",
-     "serial": "",
-     "depth_m": 13.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE56",
-     "serial": "",
-     "depth_m": 0.1,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_SEAGUARD_ADCM_O2",
-     "serial": "",
-     "depth_m": 350.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Oxygen, dissolved"
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
      ]
     },
     {
@@ -1343,6 +1286,16 @@
      "depth_m": 55.0,
      "height_m": null,
      "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EG_G_VMCM",
+     "serial": "",
+     "depth_m": 1506.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
       "Ocean temperature"
      ]
     },
@@ -1365,6 +1318,16 @@
      ]
     },
     {
+     "model": "AANDERAA_SEAGUARD_ADCM_O2",
+     "serial": "",
+     "depth_m": 350.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
      "model": "RDI Sentinel",
      "serial": "",
      "depth_m": 80.0,
@@ -1376,26 +1339,16 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "",
-     "depth_m": 175.0,
+     "depth_m": 50.0,
      "height_m": null,
      "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
       "Ocean temperature"
      ]
     },
     {
      "model": "AANDERAA_SEAGUARD_ADCM_O2",
      "serial": "",
-     "depth_m": 600.0,
+     "depth_m": 107.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed",
@@ -1415,6 +1368,53 @@
      "model": "SEABIRD_SBE39",
      "serial": "",
      "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_ADCM_O2",
+     "serial": "",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "",
+     "depth_m": 13.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 175.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "",
+     "depth_m": 0.1,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -1869,15 +1869,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39",
-     "serial": "0721",
-     "depth_m": 35.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37",
      "serial": "3821",
      "depth_m": 3.7,
@@ -1898,12 +1889,39 @@
      ]
     },
     {
+     "model": "BATTELLE_MAPCO2",
+     "serial": "0153",
+     "depth_m": null,
+     "height_m": 0.7,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39",
+     "serial": "0721",
+     "depth_m": 35.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39",
      "serial": "0053",
      "depth_m": 20.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_ADCM",
+     "serial": "235",
+     "depth_m": 32.5,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -1923,24 +1941,6 @@
      "height_m": null,
      "variables": [
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "BATTELLE_MAPCO2",
-     "serial": "0153",
-     "depth_m": null,
-     "height_m": 0.7,
-     "variables": [
-      "pCO2"
-     ]
-    },
-    {
-     "model": "AANDERAA_ADCM",
-     "serial": "235",
-     "depth_m": 32.5,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
