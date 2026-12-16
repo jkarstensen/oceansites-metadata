@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "GLOBAL STATION PAPA",
@@ -239,16 +239,6 @@
      ]
     },
     {
-     "model": "ATLAS TC Module",
-     "serial": "14306",
-     "depth_m": 120.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "ATLAS SSTC Module",
      "serial": "14128",
      "depth_m": 1.0,
@@ -256,6 +246,16 @@
      "variables": [
       "Sea surface salinity",
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ATLAS TC Module",
+     "serial": "14306",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -928,15 +928,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE43_IDO",
-     "serial": "",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "",
      "depth_m": 1.0,
@@ -944,6 +935,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE43_IDO",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     },
     {

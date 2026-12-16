@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "T9N140W",
@@ -349,15 +349,6 @@
      ]
     },
     {
-     "model": "SEA_DATA_TR2",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
@@ -368,6 +359,15 @@
     },
     {
      "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -474,15 +474,6 @@
      ]
     },
     {
-     "model": "SEA_DATA_TR2",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
@@ -493,6 +484,15 @@
     },
     {
      "model": "SEA_DATA_TDR2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEA_DATA_TR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -608,7 +608,7 @@
      ]
     },
     {
-     "model": "SEA_DATA_TDR2",
+     "model": "SEA_DATA_TR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -617,7 +617,7 @@
      ]
     },
     {
-     "model": "SEA_DATA_TR2",
+     "model": "SEA_DATA_TDR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -1358,7 +1358,7 @@
      ]
     },
     {
-     "model": "SEA_DATA_TR2",
+     "model": "SEA_DATA_TDR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -1367,7 +1367,7 @@
      ]
     },
     {
-     "model": "SEA_DATA_TDR2",
+     "model": "SEA_DATA_TR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -1456,6 +1456,15 @@
      ]
     },
     {
+     "model": "EG_G_VACM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
@@ -1474,15 +1483,6 @@
      ]
     },
     {
-     "model": "SEA_DATA_TDR2",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEA_DATA_TR2",
      "serial": "",
      "depth_m": null,
@@ -1492,7 +1492,7 @@
      ]
     },
     {
-     "model": "EG_G_VACM",
+     "model": "SEA_DATA_TDR2",
      "serial": "",
      "depth_m": null,
      "height_m": null,
@@ -1704,15 +1704,6 @@
      ]
     },
     {
-     "model": "RMYoung 50203-34",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE16",
      "serial": "",
      "depth_m": null,
@@ -1729,6 +1720,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
      ]
     },
     {
@@ -2165,21 +2165,21 @@
      ]
     },
     {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
       "Pressure"
-     ]
-    },
-    {
-     "model": "YSI_THERMISTOR_46006",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Sea surface temperature"
      ]
     },
     {
@@ -2192,12 +2192,12 @@
      ]
     },
     {
-     "model": "PAROSCIENTIFIC_MET1_2",
+     "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
-      "Atmospheric pressure"
+      "Sea surface temperature"
      ]
     }
    ]
@@ -2519,15 +2519,6 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP100",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
@@ -2543,6 +2534,15 @@
      "height_m": null,
      "variables": [
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
      ]
     }
    ]
@@ -2739,15 +2739,6 @@
      ]
     },
     {
-     "model": "RMYoung 50203-34",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE16",
      "serial": "",
      "depth_m": null,
@@ -2764,6 +2755,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
      ]
     },
     {
@@ -3333,21 +3333,21 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP100",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
      "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
      ]
     }
    ]
@@ -3439,15 +3439,6 @@
      ]
     },
     {
-     "model": "PAINE",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Pressure"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP100",
      "serial": "",
      "depth_m": null,
@@ -3463,6 +3454,15 @@
      "height_m": null,
      "variables": [
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
      ]
     }
    ]
@@ -3534,6 +3534,16 @@
      ]
     },
     {
+     "model": "RM YOUNG_05103",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE16",
      "serial": "",
      "depth_m": null,
@@ -3559,16 +3569,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_05103",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -3871,6 +3871,15 @@
      ]
     },
     {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
      "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
@@ -3914,15 +3923,6 @@
      "height_m": null,
      "variables": [
       "Atmospheric pressure"
-     ]
-    },
-    {
-     "model": "ROTRONIC_MP100",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
      ]
     }
    ]
@@ -4138,21 +4138,21 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP100",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
      "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
      ]
     }
    ]
@@ -4358,15 +4358,6 @@
      ]
     },
     {
-     "model": "PAROSCIENTIFIC_MET1",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
      "model": "PAROSCIENTIFIC_MET1_2",
      "serial": "",
      "depth_m": null,
@@ -4392,6 +4383,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
      ]
     }
    ]
@@ -4855,15 +4855,6 @@
      ]
     },
     {
-     "model": "SPARTON_SP3003D",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Platform Orientation"
-     ]
-    },
-    {
      "model": "",
      "serial": "",
      "depth_m": null,
@@ -4877,6 +4868,15 @@
       "Pressure tendency",
       "Relative humidity (with respect to water)",
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SPARTON_SP3003D",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Platform Orientation"
      ]
     },
     {

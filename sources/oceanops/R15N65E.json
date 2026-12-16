@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "R15N65E",
@@ -244,6 +244,16 @@
     },
     {
      "model": "MICROCAT",
+     "serial": "12679",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
      "serial": "7772",
      "depth_m": 1.0,
      "height_m": null,
@@ -253,12 +263,11 @@
      ]
     },
     {
-     "model": "MICROCAT",
-     "serial": "12679",
-     "depth_m": 140.0,
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "10214087",
+     "depth_m": 500.0,
      "height_m": null,
      "variables": [
-      "Ocean salinity",
       "Ocean temperature"
      ]
     },
@@ -281,12 +290,12 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39_IM",
-     "serial": "10214087",
-     "depth_m": 500.0,
-     "height_m": null,
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "38840",
+     "depth_m": null,
+     "height_m": 4.0,
      "variables": [
-      "Ocean temperature"
+      "Downwelling Shortwave Flux In Air"
      ]
     },
     {
@@ -296,15 +305,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "38840",
-     "depth_m": null,
-     "height_m": 4.0,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]

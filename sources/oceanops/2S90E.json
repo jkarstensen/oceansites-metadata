@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "2S90E",
@@ -359,8 +359,8 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3684",
-     "depth_m": 60.0,
+     "serial": "3689",
+     "depth_m": 300.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -369,8 +369,8 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3689",
-     "depth_m": 300.0,
+     "serial": "3684",
+     "depth_m": 60.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -581,15 +581,6 @@
      ]
     },
     {
-     "model": "JAMMET_SWR",
-     "serial": "7002",
-     "depth_m": null,
-     "height_m": 2.8,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "JAMMET_HRH",
      "serial": "7002",
      "depth_m": null,
@@ -597,6 +588,15 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "JAMMET_SWR",
+     "serial": "7002",
+     "depth_m": null,
+     "height_m": 2.8,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
@@ -985,22 +985,22 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3276",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "1091",
      "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3276",
-     "depth_m": 200.0,
-     "height_m": null,
-     "variables": [
       "Ocean temperature",
       "Pressure"
      ]
@@ -1372,22 +1372,22 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "3687",
-     "depth_m": 120.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "6877",
      "depth_m": 100.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "3687",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
       "Ocean temperature",
       "Pressure"
      ]
@@ -1596,16 +1596,6 @@
     },
     {
      "model": "SEABIRD_SBE39_IM_P",
-     "serial": "4946",
-     "depth_m": 80.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
      "serial": "4947",
      "depth_m": 120.0,
      "height_m": null,
@@ -1621,6 +1611,16 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "4946",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
      ]
     }
    ]

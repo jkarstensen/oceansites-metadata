@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "NDBP-AD09",
@@ -197,12 +197,12 @@
      ]
     },
     {
-     "model": "RMYoung 50203-34",
-     "serial": "01969",
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "37447F3",
      "depth_m": null,
      "height_m": 2.0,
      "variables": [
-      "Rain"
+      "Long-wave radiation (downwelling)"
      ]
     },
     {
@@ -216,12 +216,12 @@
      ]
     },
     {
-     "model": "EPPLEY_LABORATORY_PIR",
-     "serial": "37447F3",
+     "model": "RMYoung 50203-34",
+     "serial": "01969",
      "depth_m": null,
      "height_m": 2.0,
      "variables": [
-      "Long-wave radiation (downwelling)"
+      "Rain"
      ]
     }
    ]
@@ -860,6 +860,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "13075",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "Teledyne/RDI DVS",
      "serial": "16858",
      "depth_m": 0.8,
@@ -872,16 +882,6 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "13047",
      "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "13075",
-     "depth_m": 500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1338,6 +1338,24 @@
      ]
     },
     {
+     "model": "SEATEX_MRU",
+     "serial": "7658",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "01979",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9615",
      "depth_m": 10.0,
@@ -1348,30 +1366,12 @@
      ]
     },
     {
-     "model": "SEATEX_MRU",
-     "serial": "7658",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
-     ]
-    },
-    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "37205F3",
      "depth_m": null,
      "height_m": 3.0,
      "variables": [
       "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
-     "model": "RMYoung 50203-34",
-     "serial": "01979",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Rain"
      ]
     }
    ]
@@ -2029,6 +2029,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "11397",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9702",
      "depth_m": 50.0,
@@ -2042,16 +2052,6 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "9547",
      "depth_m": 5.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "11397",
-     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2254,15 +2254,6 @@
      ]
     },
     {
-     "model": "VAISALA_PTB330",
-     "serial": "N0820496",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
      "model": "",
      "serial": "",
      "depth_m": null,
@@ -2277,23 +2268,12 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9958",
-     "depth_m": 1.0,
-     "height_m": null,
+     "model": "VAISALA_PTB330",
+     "serial": "N0820496",
+     "depth_m": null,
+     "height_m": 3.0,
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9686",
-     "depth_m": 5.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
+      "Atmospheric pressure"
      ]
     },
     {
@@ -2322,6 +2302,26 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9958",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9686",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ]

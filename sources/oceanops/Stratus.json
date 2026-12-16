@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "Stratus",
@@ -878,6 +878,35 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39",
+     "serial": "",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_ADCM_O2",
+     "serial": "",
+     "depth_m": 107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "",
+     "depth_m": 100.5,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
      "model": "MICROCAT",
      "serial": "",
      "depth_m": 1354.0,
@@ -907,13 +936,22 @@
      ]
     },
     {
-     "model": "WETLABS_FLNTUSB",
+     "model": "EG_G_VMCM",
      "serial": "",
-     "depth_m": 100.5,
+     "depth_m": 1506.0,
      "height_m": null,
      "variables": [
-      "Diffuse attenuation coefficient (DAC), turbidity",
-      "Fluorescence (DOM)"
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER",
+     "serial": "",
+     "depth_m": 13.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -922,16 +960,6 @@
      "depth_m": 55.0,
      "height_m": null,
      "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "EG_G_VMCM",
-     "serial": "",
-     "depth_m": 1506.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
       "Ocean temperature"
      ]
     },
@@ -975,20 +1003,10 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "",
-     "depth_m": 50.0,
+     "depth_m": 175.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "AANDERAA_SEAGUARD_ADCM_O2",
-     "serial": "",
-     "depth_m": 107.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Oxygen, dissolved"
      ]
     },
     {
@@ -1020,12 +1038,12 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP_PROFILER",
+     "model": "SEABIRD_SBE56",
      "serial": "",
-     "depth_m": 13.0,
+     "depth_m": 0.1,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
+      "Ocean temperature"
      ]
     },
     {
@@ -1035,24 +1053,6 @@
      "height_m": null,
      "variables": [
       "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "",
-     "depth_m": 175.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE56",
-     "serial": "",
-     "depth_m": 0.1,
-     "height_m": null,
-     "variables": [
       "Ocean temperature"
      ]
     }
@@ -1480,6 +1480,15 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39",
+     "serial": "0721",
+     "depth_m": 35.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37",
      "serial": "3821",
      "depth_m": 3.7,
@@ -1506,15 +1515,6 @@
      "height_m": 0.7,
      "variables": [
       "pCO2"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39",
-     "serial": "0721",
-     "depth_m": 35.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
      ]
     },
     {
@@ -1546,18 +1546,18 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE56",
-     "serial": "2069",
-     "depth_m": 0.9,
+     "model": "SEABIRD_SBE39",
+     "serial": "1498",
+     "depth_m": 115.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
      ]
     },
     {
-     "model": "SEABIRD_SBE39",
-     "serial": "1498",
-     "depth_m": 115.0,
+     "model": "SEABIRD_SBE56",
+     "serial": "2069",
+     "depth_m": 0.9,
      "height_m": null,
      "variables": [
       "Ocean temperature"

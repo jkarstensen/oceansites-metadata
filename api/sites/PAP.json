@@ -3088,6 +3088,15 @@
      ]
     },
     {
+     "model": "NAS 3X",
+     "serial": "2673",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IMP",
      "serial": "6916",
      "depth_m": 1.0,
@@ -3113,15 +3122,6 @@
      "height_m": null,
      "variables": [
       "NO3- (nitrate)"
-     ]
-    },
-    {
-     "model": "NAS 3X",
-     "serial": "2673",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Nutrient concentration"
      ]
     }
    ],
@@ -3699,15 +3699,6 @@
      ]
     },
     {
-     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
-     "serial": "12860-01",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Plankton"
-     ]
-    },
-    {
      "model": "SUNA_V2",
      "serial": "391",
      "depth_m": 30.0,
@@ -3724,6 +3715,15 @@
      "height_m": null,
      "variables": [
       "pCO2"
+     ]
+    },
+    {
+     "model": "MCLANE_ZOOPLANKTON_SAMPLER_ZPS",
+     "serial": "12860-01",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Plankton"
      ]
     }
    ],
@@ -4324,8 +4324,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "12168-01",
-     "depth_m": 4732.0,
+     "serial": " 12168-02",
+     "depth_m": 3130.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -4333,8 +4333,8 @@
     },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": " 12168-02",
-     "depth_m": 3130.0,
+     "serial": "12168-01",
+     "depth_m": 4732.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -5416,6 +5416,16 @@
      ]
     },
     {
+     "model": "SATLANTIC_OCR504_ICSW",
+     "serial": "200",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation"
+     ]
+    },
+    {
      "model": "Pro_Oceanus GTD-Pro",
      "serial": "38-506-31",
      "depth_m": 30.0,
@@ -5441,16 +5451,6 @@
      "height_m": null,
      "variables": [
       "Radiance"
-     ]
-    },
-    {
-     "model": "SATLANTIC_OCR504_ICSW",
-     "serial": "200",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Irradiance",
-      "Photosynthetically Active Radiation"
      ]
     }
    ],

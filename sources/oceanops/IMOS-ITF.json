@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "IMOS-ITF",
@@ -214,6 +214,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "6264",
+     "depth_m": 450.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "NORTEK_AQUADOPP_PROFILER_2M",
      "serial": "A6L-3661 (AQD 5908)",
      "depth_m": 700.0,
@@ -229,16 +239,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "6264",
-     "depth_m": 450.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     }
    ]
@@ -456,15 +456,6 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP_PROFILER_2M",
-     "serial": "A6L-3657 (AQD 5950)",
-     "depth_m": 700.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "STARMON_MINI",
      "serial": "T-3837",
      "depth_m": 100.0,
@@ -477,6 +468,15 @@
      "model": "TELEDYNE_WORKHORSE_075",
      "serial": "14168",
      "depth_m": 121.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3657 (AQD 5950)",
+     "depth_m": 700.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -834,24 +834,6 @@
     },
     {
      "model": "STARMON_MINI",
-     "serial": "T-3859",
-     "depth_m": 3100.0,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
-     "model": "TELEDYNE_WORKHORSE_075",
-     "serial": "14292",
-     "depth_m": 120.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "STARMON_MINI",
      "serial": "T-3857",
      "depth_m": 3000.0,
      "height_m": null,
@@ -863,6 +845,24 @@
      "model": "TELEDYNE_WORKHORSE_075",
      "serial": "14345",
      "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3859",
+     "depth_m": 3100.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "14292",
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1635,6 +1635,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9910",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "STARMON_MINI",
      "serial": "T-3855",
      "depth_m": 2200.0,
@@ -1686,16 +1696,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9910",
-     "depth_m": 600.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -2614,21 +2614,21 @@
      ]
     },
     {
-     "model": "TELEDYNE_WORKHORSE_150",
-     "serial": "16413",
-     "depth_m": 140.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "STARMON_MINI",
      "serial": "T-4001",
      "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Air temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "16413",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {

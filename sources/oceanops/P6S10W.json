@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-15T23:50:29.711868Z",
+ "retrieved": "2026-12-16T14:51:57.069658Z",
  "deployments": [
   {
    "site": "P6S10W",
@@ -3607,6 +3607,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "9918",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39_IM",
      "serial": "9960",
      "depth_m": 100.0,
@@ -3622,16 +3632,6 @@
      "height_m": null,
      "variables": [
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM_P",
-     "serial": "9918",
-     "depth_m": 500.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Pressure"
      ]
     }
    ]
