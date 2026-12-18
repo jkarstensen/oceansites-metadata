@@ -1607,6 +1607,15 @@
    },
    "instruments": [
     {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
      "model": "ROTRONIC_MP101A",
      "serial": "",
      "depth_m": null,
@@ -1614,15 +1623,6 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "YSI_THERMISTOR_46006",
-     "serial": "",
-     "depth_m": 500.0,
-     "height_m": null,
-     "variables": [
-      "Sea surface temperature"
      ]
     },
     {
@@ -1638,16 +1638,6 @@
       "Ocean temperature",
       "Relative humidity (with respect to water)",
       "Sea surface temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -1695,6 +1685,16 @@
      "height_m": 4.0,
      "variables": [
       "Rain"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ],

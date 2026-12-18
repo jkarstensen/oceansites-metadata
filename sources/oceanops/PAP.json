@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-16T14:51:57.069658Z",
+ "retrieved": "2026-12-18T10:03:23.897337Z",
  "deployments": [
   {
    "site": "PAP",
@@ -3169,25 +3169,6 @@
    "water_depth_m": -4840.0,
    "instruments": [
     {
-     "model": "SEABIRD_SBE37",
-     "serial": "9476",
-     "depth_m": 4730.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "NORTEK_AQUADOPP",
-     "serial": "9968",
-     "depth_m": 2960.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
      "serial": "12432-05",
      "depth_m": 4730.0,
@@ -3203,6 +3184,16 @@
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9476",
+     "depth_m": 4730.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -3230,6 +3221,15 @@
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "9968",
+     "depth_m": 2960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ]
@@ -3590,6 +3590,15 @@
    "water_depth_m": -4810.0,
    "instruments": [
     {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "12168-02",
+     "depth_m": 2997.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IMP",
      "serial": "3709475",
      "depth_m": 4735.0,
@@ -3606,24 +3615,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "12168-02",
-     "depth_m": 2997.0,
-     "height_m": null,
-     "variables": [
-      "Ocean suspended sediments concentration"
-     ]
-    },
-    {
-     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "543",
-     "depth_m": 3065.0,
-     "height_m": null,
-     "variables": [
-      "Ocean suspended sediments concentration"
      ]
     },
     {
@@ -3648,6 +3639,15 @@
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
      "serial": "12168-01",
      "depth_m": 4732.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "543",
+     "depth_m": 3065.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -3913,6 +3913,60 @@
    "water_depth_m": -4846.0,
    "instruments": [
     {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "13397",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SATLANTIC_OCR507_ICSWR10W",
+     "serial": "95",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Irradiance",
+      "Photosynthetically Active Radiation",
+      "Radiance"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "3050",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "SEAPHOX",
+     "serial": "63",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "ProOceanus_CO2-Pro Atmoshpere",
+     "serial": "33-200-45",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
      "model": "CYCLOPS_7_FLUOROMETER",
      "serial": "",
      "depth_m": 30.0,
@@ -3954,91 +4008,6 @@
      ]
     },
     {
-     "model": "WETLABS_FLNTUSB",
-     "serial": "3050",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Diffuse attenuation coefficient (DAC), turbidity",
-      "Fluorescence (DOM)"
-     ]
-    },
-    {
-     "model": "Pro_Oceanus GTD-Pro",
-     "serial": "33-152-16",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "NO3- (nitrate)"
-     ]
-    },
-    {
-     "model": "SUNA_V2",
-     "serial": "745",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Bisulfide",
-      "NO3- (nitrate)"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IMP_ODO",
-     "serial": "13397",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "SATLANTIC_OCR507_ICSWR10W",
-     "serial": "95",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Irradiance",
-      "Photosynthetically Active Radiation",
-      "Radiance"
-     ]
-    },
-    {
-     "model": "SEAPHOX",
-     "serial": "63",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure",
-      "pH"
-     ]
-    },
-    {
-     "model": "ProOceanus_CO2-Pro Atmoshpere",
-     "serial": "33-200-45",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "pCO2"
-     ]
-    },
-    {
-     "model": "AANDERAA_SEAGUARD_RCM",
-     "serial": "1614",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
      "model": "SEAPHOX",
      "serial": "257",
      "depth_m": 30.0,
@@ -4058,6 +4027,18 @@
      "height_m": null,
      "variables": [
       "pCO2"
+     ]
+    },
+    {
+     "model": "AANDERAA_SEAGUARD_RCM",
+     "serial": "1614",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
      ]
     },
     {
@@ -4084,6 +4065,16 @@
      ]
     },
     {
+     "model": "SUNA_V2",
+     "serial": "745",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Bisulfide",
+      "NO3- (nitrate)"
+     ]
+    },
+    {
      "model": "AANDERAA_OPTODE_4330",
      "serial": "",
      "depth_m": 30.0,
@@ -4099,6 +4090,15 @@
      "height_m": null,
      "variables": [
       "pH"
+     ]
+    },
+    {
+     "model": "Pro_Oceanus GTD-Pro",
+     "serial": "33-152-16",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "NO3- (nitrate)"
      ]
     }
    ]
@@ -4132,15 +4132,6 @@
    },
    "water_depth_m": -4845.0,
    "instruments": [
-    {
-     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
-     "serial": "11804-02",
-     "depth_m": 3090.0,
-     "height_m": null,
-     "variables": [
-      "Ocean suspended sediments concentration"
-     ]
-    },
     {
      "model": "MCLANE_MARK8_SEDIMENT_TRAP",
      "serial": "12432-04",
@@ -4194,6 +4185,15 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK8_SEDIMENT_TRAP",
+     "serial": "11804-02",
+     "depth_m": 3090.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
      ]
     }
    ]
@@ -4434,50 +4434,6 @@
    "water_depth_m": -4807.0,
    "instruments": [
     {
-     "model": "SEABIRD_SBE37_IMP",
-     "serial": "6915",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IMP_ODO",
-     "serial": "16503",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "SEAPHOX",
-     "serial": "105",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure",
-      "pH"
-     ]
-    },
-    {
-     "model": "CYCLOPS_7_FLUOROMETER",
-     "serial": "",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Backscatter",
-      "Chlorophyll concentration"
-     ]
-    },
-    {
      "model": "SEAPHOX",
      "serial": "111",
      "depth_m": 30.0,
@@ -4523,15 +4479,6 @@
      ]
     },
     {
-     "model": "AANDERAA_OPTODE_4330",
-     "serial": "",
-     "depth_m": 30.0,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
      "model": "WETLABS_FLNTUSB",
      "serial": "269",
      "depth_m": 30.0,
@@ -4542,6 +4489,19 @@
      ]
     },
     {
+     "model": "SEAPHOX",
+     "serial": "105",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
      "model": "SUNA_V2",
      "serial": "698",
      "depth_m": 30.0,
@@ -4549,6 +4509,46 @@
      "variables": [
       "Bisulfide",
       "NO3- (nitrate)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6915",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "16503",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "CYCLOPS_7_FLUOROMETER",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Backscatter",
+      "Chlorophyll concentration"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_4330",
+     "serial": "",
+     "depth_m": 30.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     },
     {

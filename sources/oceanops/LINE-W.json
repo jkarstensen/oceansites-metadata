@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-16T14:51:57.069658Z",
+ "retrieved": "2026-12-18T10:03:23.897337Z",
  "deployments": [
   {
    "site": "LINE-W",
@@ -1523,16 +1523,6 @@
     {
      "model": "MICROCAT",
      "serial": "",
-     "depth_m": 509.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "",
      "depth_m": 1907.0,
      "height_m": null,
      "variables": [
@@ -1580,12 +1570,13 @@
      ]
     },
     {
-     "model": "MAVS",
+     "model": "MICROCAT",
      "serial": "",
-     "depth_m": 2606.0,
+     "depth_m": 509.0,
      "height_m": null,
      "variables": [
-      "Ocean Current - Speed"
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -1644,6 +1635,15 @@
      "variables": [
       "Ocean temperature"
      ]
+    },
+    {
+     "model": "MAVS",
+     "serial": "",
+     "depth_m": 2606.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
     }
    ]
   },
@@ -1698,11 +1698,30 @@
     {
      "model": "MICROCAT",
      "serial": "",
+     "depth_m": 2437.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "",
      "depth_m": 1266.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "",
+     "depth_m": 1266.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -1728,25 +1747,6 @@
      "model": "NORTEK_AQUADOPP",
      "serial": "",
      "depth_m": 2437.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "",
-     "depth_m": 2437.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "NORTEK_AQUADOPP",
-     "serial": "",
-     "depth_m": 1266.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1852,15 +1852,6 @@
      ]
     },
     {
-     "model": "TELEDYNE_ADCP",
-     "serial": "",
-     "depth_m": 509.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "MICROCAT",
      "serial": "",
      "depth_m": 2608.0,
@@ -1883,6 +1874,15 @@
      "model": "MAVS",
      "serial": "",
      "depth_m": 3107.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MAVS",
+     "serial": "",
+     "depth_m": 1214.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1917,9 +1917,9 @@
      ]
     },
     {
-     "model": "MAVS",
+     "model": "TELEDYNE_ADCP",
      "serial": "",
-     "depth_m": 1214.0,
+     "depth_m": 509.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"

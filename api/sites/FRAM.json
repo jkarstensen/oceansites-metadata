@@ -8887,15 +8887,6 @@
    "instruments": [
     {
      "model": "AANDERAA_RCM11",
-     "serial": "145",
-     "depth_m": 1421.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "AANDERAA_RCM11",
      "serial": "462",
      "depth_m": 755.0,
      "height_m": null,
@@ -8939,6 +8930,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "145",
+     "depth_m": 1421.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     }
    ],
@@ -9191,6 +9191,30 @@
    "recovered": {},
    "instruments": [
     {
+     "model": "AANDERAA_RCM8_TCP",
+     "serial": "10498",
+     "depth_m": 772.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11_TCP",
+     "serial": "455",
+     "depth_m": 256.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37",
      "serial": "250",
      "depth_m": 62.0,
@@ -9211,35 +9235,11 @@
      ]
     },
     {
-     "model": "AANDERAA_RCM8_TCP",
-     "serial": "10498",
-     "depth_m": 772.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
      "model": "AANDERAA_RCM7",
      "serial": "8400",
      "depth_m": 60.0,
      "height_m": null,
      "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "AANDERAA_RCM11_TCP",
-     "serial": "455",
-     "depth_m": 256.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
@@ -9309,16 +9309,6 @@
    "recovered": {},
    "instruments": [
     {
-     "model": "SEABIRD_SBE16",
-     "serial": "1975",
-     "depth_m": 64.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "AANDERAA_RCM7",
      "serial": "8402",
      "depth_m": 62.0,
@@ -9327,6 +9317,16 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE16",
+     "serial": "1975",
+     "depth_m": 64.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -9429,6 +9429,16 @@
    "recovered": {},
    "instruments": [
     {
+     "model": "SEABIRD_SBE37",
+     "serial": "2236",
+     "depth_m": 64.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "AANDERAA_RCM7",
      "serial": "8401",
      "depth_m": 62.0,
@@ -9437,16 +9447,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37",
-     "serial": "2236",
-     "depth_m": 64.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {

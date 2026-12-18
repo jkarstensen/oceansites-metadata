@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-16T14:51:57.069658Z",
+ "retrieved": "2026-12-18T10:03:23.897337Z",
  "deployments": [
   {
    "site": "P12N38W",
@@ -2191,6 +2191,16 @@
    "water_depth_m": null,
    "instruments": [
     {
+     "model": "PMEL ATLAS Module",
+     "serial": "13941",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "",
      "serial": "",
      "depth_m": null,
@@ -2202,16 +2212,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "13941",
-     "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -2236,28 +2236,8 @@
     },
     {
      "model": "PMEL ATLAS Module",
-     "serial": "12304",
-     "depth_m": 20.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "13613",
-     "depth_m": 60.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "15093",
-     "depth_m": 180.0,
+     "serial": "15779",
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2268,46 +2248,6 @@
      "model": "PMEL ATLAS Module",
      "serial": "14377",
      "depth_m": 300.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "15342",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "15552",
-     "depth_m": 140.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "ROTRONIC_MP101A",
-     "serial": "133374",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "PMEL ATLAS Module",
-     "serial": "15779",
-     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2335,8 +2275,28 @@
     },
     {
      "model": "PMEL ATLAS Module",
+     "serial": "15552",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
      "serial": "15386",
      "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "15342",
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2350,6 +2310,46 @@
      "height_m": 4.0,
      "variables": [
       "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "133374",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "12304",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "15093",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "PMEL ATLAS Module",
+     "serial": "13613",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     }
    ]
