@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "NDBP-CB02",
@@ -32,12 +32,12 @@
    "water_depth_m": null,
    "instruments": [
     {
-     "model": "VAISALA_PTB330",
-     "serial": "F4130019",
-     "depth_m": null,
-     "height_m": 3.0,
+     "model": "SEATEX_MRU",
+     "serial": "5947",
+     "depth_m": -0.0,
+     "height_m": null,
      "variables": [
-      "Atmospheric pressure"
+      "Dominant wave direction"
      ]
     },
     {
@@ -51,6 +51,15 @@
      ]
     },
     {
+     "model": "VAISALA_PTB330",
+     "serial": "F4130019",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
      "model": "Lambrecht143_S2_F1000",
      "serial": "771732.0013",
      "depth_m": null,
@@ -58,15 +67,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "SEATEX_MRU",
-     "serial": "5947",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
      ]
     },
     {
@@ -121,24 +121,6 @@
      ]
     },
     {
-     "model": "AANDERAA_RCM11",
-     "serial": "513",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "SEATEX_MRU",
-     "serial": "6423",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Dominant wave direction"
-     ]
-    },
-    {
      "model": "VAISALA_PTB220",
      "serial": "C0420028",
      "depth_m": null,
@@ -155,6 +137,24 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "513",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEATEX_MRU",
+     "serial": "6423",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Dominant wave direction"
      ]
     }
    ]
@@ -188,35 +188,6 @@
    },
    "water_depth_m": null,
    "instruments": [
-    {
-     "model": "Teledyne/RDI DVS",
-     "serial": "16915",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "Lambrecht143_S2_F1000",
-     "serial": "771732.0016",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9433",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
     {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "9429",
@@ -254,6 +225,35 @@
      "height_m": 2.0,
      "variables": [
       "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "Teledyne/RDI DVS",
+     "serial": "16915",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "771732.0016",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9433",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
@@ -333,16 +333,6 @@
    "water_depth_m": null,
    "instruments": [
     {
-     "model": "Lambrecht143_S2_F1000",
-     "serial": "791608.0009",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
      "model": "VAISALA_PTB220",
      "serial": "C0420042",
      "depth_m": null,
@@ -359,6 +349,16 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "791608.0009",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -540,16 +540,6 @@
    "water_depth_m": null,
    "instruments": [
     {
-     "model": "Lambrecht143_S2_F1000",
-     "serial": "780199.001",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
      "model": "Sontek Argonaut",
      "serial": "D604",
      "depth_m": 1.5,
@@ -557,6 +547,16 @@
      "variables": [
       "Ocean Current - Speed",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Lambrecht143_S2_F1000",
+     "serial": "780199.001",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -619,16 +619,6 @@
    "water_depth_m": null,
    "instruments": [
     {
-     "model": "Sontek Argonaut",
-     "serial": "D612",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "12622",
      "depth_m": 1.5,
@@ -646,6 +636,16 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D612",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
      ]
     },
     {
@@ -728,16 +728,6 @@
      ]
     },
     {
-     "model": "Sontek Argonaut",
-     "serial": "D566",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "9978",
      "depth_m": 1.5,
@@ -755,6 +745,16 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "Sontek Argonaut",
+     "serial": "D566",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
      ]
     }
    ]
@@ -789,6 +789,25 @@
    "water_depth_m": null,
    "instruments": [
     {
+     "model": "Sontek Argonaut",
+     "serial": "D613",
+     "depth_m": 3.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "VAISALA_PTB330",
+     "serial": "N0820489",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
      "model": "Lambrecht143_S2_F1000",
      "serial": "790715.0005",
      "depth_m": null,
@@ -806,25 +825,6 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "Sontek Argonaut",
-     "serial": "D613",
-     "depth_m": 3.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "VAISALA_PTB330",
-     "serial": "N0820489",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Atmospheric pressure"
      ]
     },
     {

@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "CUGN Line 90",
@@ -72,6 +72,29 @@
      ]
     },
     {
+     "model": "SEAPHOX",
+     "serial": "SP029",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Pressure",
+      "pH"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "6998",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_SM",
      "serial": "1562",
      "depth_m": 39.0,
@@ -79,6 +102,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_OPTODE_3835",
+     "serial": "1616",
+     "depth_m": 39.0,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
      ]
     },
     {
@@ -119,19 +151,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEAPHOX",
-     "serial": "SP029",
-     "depth_m": 39.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure",
-      "pH"
      ]
     },
     {
@@ -185,13 +204,34 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IMP",
-     "serial": "6998",
-     "depth_m": 60.0,
+     "model": "VAISALA_WXT520",
+     "serial": "",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "3464",
+     "depth_m": 3967.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "MAPCO2",
+     "serial": "30",
+     "depth_m": -0.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
      ]
     },
     {
@@ -212,18 +252,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "VAISALA_WXT520",
-     "serial": "",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Atmospheric pressure",
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -256,16 +284,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "3464",
-     "depth_m": 3967.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "5958",
      "depth_m": 29.0,
@@ -291,24 +309,6 @@
      "height_m": null,
      "variables": [
       "Irradiance"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_3835",
-     "serial": "1616",
-     "depth_m": 39.0,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "MAPCO2",
-     "serial": "30",
-     "depth_m": -0.0,
-     "height_m": null,
-     "variables": [
-      "pCO2"
      ]
     }
    ]

@@ -24,6 +24,15 @@
    },
    "instruments": [
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "656",
+     "depth_m": null,
+     "height_m": 10.0,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "PMEL ATLAS Module",
      "serial": "14894",
      "depth_m": null,
@@ -31,6 +40,21 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
      ]
     },
     {
@@ -94,18 +118,13 @@
      ]
     },
     {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
+     "model": "RM YOUNG_05103",
+     "serial": "88405",
+     "depth_m": 4.0,
      "height_m": null,
      "variables": [
-      "Air temperature",
       "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface",
-      "Ocean salinity",
-      "Ocean temperature",
-      "Relative humidity (with respect to water)",
-      "Sea surface temperature"
+      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -185,25 +204,6 @@
      "height_m": null,
      "variables": [
       "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "656",
-     "depth_m": null,
-     "height_m": 10.0,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RM YOUNG_05103",
-     "serial": "88405",
-     "depth_m": 4.0,
-     "height_m": null,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
      ]
     }
    ],

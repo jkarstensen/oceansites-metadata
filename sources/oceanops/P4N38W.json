@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "P4N38W",
@@ -2176,6 +2176,16 @@
      ]
     },
     {
+     "model": "MICROCAT",
+     "serial": "13817",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "38411",
      "depth_m": null,
@@ -2233,6 +2243,34 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "2863092",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "14224",
+     "depth_m": 12.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "12693",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SPARTON_SP3003D",
      "serial": "P4784",
      "depth_m": null,
@@ -2251,31 +2289,11 @@
      ]
     },
     {
-     "model": "MICROCAT",
-     "serial": "12693",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE39_IM",
      "serial": "6627",
      "depth_m": 140.0,
      "height_m": null,
      "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "13817",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
       "Ocean temperature"
      ]
     },
@@ -2323,24 +2341,6 @@
      "height_m": null,
      "variables": [
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM",
-     "serial": "2863092",
-     "depth_m": 300.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "NORTEK_AQUADOPP",
-     "serial": "14224",
-     "depth_m": 12.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]

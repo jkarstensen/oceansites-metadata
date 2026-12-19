@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "SOTS",
@@ -702,6 +702,15 @@
    "water_depth_m": null,
    "instruments": [
     {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "10583S",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
      "model": "AANDERAA_RCM8",
      "serial": "10870",
      "depth_m": 800.0,
@@ -714,15 +723,6 @@
      "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
      "serial": "2241",
      "depth_m": 1500.0,
-     "height_m": null,
-     "variables": [
-      "Ocean suspended sediments concentration"
-     ]
-    },
-    {
-     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
-     "serial": "10583S",
-     "depth_m": 800.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"

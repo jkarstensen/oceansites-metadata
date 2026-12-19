@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "IMOS-ITF",
@@ -214,15 +214,6 @@
      ]
     },
     {
-     "model": "NORTEK_AQUADOPP_PROFILER_2M",
-     "serial": "A6L-3661 (AQD 5908)",
-     "depth_m": 700.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "6264",
      "depth_m": 450.0,
@@ -230,6 +221,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_PROFILER_2M",
+     "serial": "A6L-3661 (AQD 5908)",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
      ]
     },
     {
@@ -1635,15 +1635,6 @@
      ]
     },
     {
-     "model": "STARMON_MINI",
-     "serial": "T-3855",
-     "depth_m": 2200.0,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_SMP",
      "serial": "9910",
      "depth_m": 600.0,
@@ -1651,6 +1642,15 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "STARMON_MINI",
+     "serial": "T-3855",
+     "depth_m": 2200.0,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
      ]
     },
     {

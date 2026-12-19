@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-18T10:03:23.897337Z",
+ "retrieved": "2026-12-19T09:38:53.573093Z",
  "deployments": [
   {
    "site": "P0N23W",
@@ -2832,6 +2832,22 @@
    "water_depth_m": null,
    "instruments": [
     {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
      "model": "MICROCAT",
      "serial": "14966",
      "depth_m": 80.0,
@@ -2889,22 +2905,6 @@
      ]
     },
     {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature",
-      "Atmospheric pressure",
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface",
-      "Ocean Current - Speed",
-      "Ocean temperature",
-      "Relative humidity (with respect to water)",
-      "Sea surface temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE39_IM",
      "serial": "2995177",
      "depth_m": 300.0,
@@ -2934,6 +2934,25 @@
      ]
     },
     {
+     "model": "MICROCAT",
+     "serial": "14963",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5266",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE39_IM",
      "serial": "7286",
      "depth_m": 140.0,
@@ -2959,16 +2978,6 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "14963",
-     "depth_m": 40.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
      ]
     },
     {
@@ -3041,15 +3050,6 @@
      "model": "SEABIRD_SBE39_IM",
      "serial": "2863091",
      "depth_m": 500.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE39_IM",
-     "serial": "5266",
-     "depth_m": 300.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
