@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-19T09:38:53.573093Z",
+ "retrieved": "2026-12-20T09:44:57.975361Z",
  "deployments": [
   {
    "site": "NDBP-BD14",
@@ -1690,16 +1690,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "7978",
-     "depth_m": 1.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEATEX_MRU",
      "serial": "9124",
      "depth_m": -0.0,
@@ -1712,6 +1702,16 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "9704",
      "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "7978",
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2392,16 +2392,6 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP101A",
-     "serial": "61456834",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
      "model": "TELEDYNE_ADCP",
      "serial": "18043",
      "depth_m": 10.0,
@@ -2418,6 +2408,16 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61456834",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
      ]
     },
     {
