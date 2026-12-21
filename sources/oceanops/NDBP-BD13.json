@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-20T09:44:57.975361Z",
+ "retrieved": "2026-12-21T11:12:22.583123Z",
  "deployments": [
   {
    "site": "NDBP-BD13",
@@ -940,16 +940,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9400",
-     "depth_m": 5.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "7979",
      "depth_m": 15.0,
@@ -963,6 +953,16 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "8570",
      "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9400",
+     "depth_m": 5.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2262,6 +2262,15 @@
      ]
     },
     {
+     "model": "TELEDYNE_ADCP",
+     "serial": "17860",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "ROTRONIC_MP101A",
      "serial": "61456824",
      "depth_m": null,
@@ -2269,15 +2278,6 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
-     ]
-    },
-    {
-     "model": "TELEDYNE_ADCP",
-     "serial": "17860",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -2918,6 +2918,16 @@
      ]
     },
     {
+     "model": "ROTRONIC_MP101A",
+     "serial": "61799656",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
      "model": "TELEDYNE_ADCP",
      "serial": "16000",
      "depth_m": 10.0,
@@ -2934,16 +2944,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "ROTRONIC_MP101A",
-     "serial": "61799656",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
      ]
     },
     {

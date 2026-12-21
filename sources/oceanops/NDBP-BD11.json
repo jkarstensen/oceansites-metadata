@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-20T09:44:57.975361Z",
+ "retrieved": "2026-12-21T11:12:22.583123Z",
  "deployments": [
   {
    "site": "NDBP-BD11",
@@ -587,21 +587,21 @@
      ]
     },
     {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "37343F3",
-     "depth_m": null,
-     "height_m": 2.0,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "SEATEX_MRU",
      "serial": "7432",
      "depth_m": -0.0,
      "height_m": null,
      "variables": [
       "Dominant wave direction"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37343F3",
+     "depth_m": null,
+     "height_m": 2.0,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     },
     {
@@ -2186,6 +2186,15 @@
      ]
     },
     {
+     "model": "RMYoung 50203-34",
+     "serial": "02060",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "37663F3",
      "depth_m": null,
@@ -2202,15 +2211,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "RMYoung 50203-34",
-     "serial": "02060",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Rain"
      ]
     },
     {
