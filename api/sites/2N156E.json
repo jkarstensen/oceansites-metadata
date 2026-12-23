@@ -850,6 +850,26 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
+     "serial": "524",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "1352",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
      "serial": "1001",
      "depth_m": 1.5,
      "height_m": null,
@@ -882,26 +902,6 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "165",
      "depth_m": 150.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "524",
-     "depth_m": 250.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "1352",
-     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2067,15 +2067,6 @@
      ]
     },
     {
-     "model": "YOUNG_50202",
-     "serial": "1571",
-     "depth_m": null,
-     "height_m": 3.0,
-     "variables": [
-      "Rain"
-     ]
-    },
-    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "326",
      "depth_m": null,
@@ -2092,6 +2083,15 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "YOUNG_50202",
+     "serial": "1571",
+     "depth_m": null,
+     "height_m": 3.0,
+     "variables": [
+      "Rain"
      ]
     },
     {
@@ -2552,16 +2552,6 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP101A",
-     "serial": "331",
-     "depth_m": null,
-     "height_m": 2.2,
-     "variables": [
-      "Air temperature",
-      "Relative humidity (with respect to water)"
-     ]
-    },
-    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "562",
      "depth_m": 200.0,
@@ -2569,16 +2559,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "RM YOUNG_05103",
-     "serial": "60666",
-     "depth_m": null,
-     "height_m": 3.5,
-     "variables": [
-      "Horizontal wind direction at specified distance from reference surface",
-      "Horizontal wind speed at specified distance from reference surface"
      ]
     },
     {
@@ -2604,6 +2584,26 @@
     {
      "model": "RM YOUNG_05103",
      "serial": "336",
+     "depth_m": null,
+     "height_m": 3.5,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "331",
+     "depth_m": null,
+     "height_m": 2.2,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "60666",
      "depth_m": null,
      "height_m": 3.5,
      "variables": [

@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-21T11:12:22.583123Z",
+ "retrieved": "2026-12-23T10:55:29.590373Z",
  "deployments": [
   {
    "site": "NDBP-BD13",
@@ -940,6 +940,16 @@
      ]
     },
     {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "9400",
+     "depth_m": 5.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "7979",
      "depth_m": 15.0,
@@ -953,16 +963,6 @@
      "model": "SEABIRD_SBE37_IM",
      "serial": "8570",
      "depth_m": 100.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SMP",
-     "serial": "9400",
-     "depth_m": 5.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
