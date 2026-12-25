@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-24T10:55:43.781367Z",
+ "retrieved": "2026-12-25T11:06:06.207948Z",
  "deployments": [
   {
    "site": "WHOTS",
@@ -4414,6 +4414,33 @@
     },
     {
      "model": "MICROCAT",
+     "serial": "4663",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "5994",
+     "depth_m": 2.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE63_OPTODE",
+     "serial": "4701",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "MICROCAT",
      "serial": "3382",
      "depth_m": 15.0,
      "height_m": null,
@@ -4438,33 +4465,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "MICROCAT",
-     "serial": "4663",
-     "depth_m": 25.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE56",
-     "serial": "5994",
-     "depth_m": 2.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE63_OPTODE",
-     "serial": "4701",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
      ]
     }
    ]

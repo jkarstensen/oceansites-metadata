@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-24T10:55:43.781367Z",
+ "retrieved": "2026-12-25T11:06:06.207948Z",
  "deployments": [
   {
    "site": "T8N155W",
@@ -233,21 +233,21 @@
      ]
     },
     {
-     "model": "YSI_THERMISTOR_46006",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Sea surface temperature"
-     ]
-    },
-    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
       "Pressure"
+     ]
+    },
+    {
+     "model": "YSI_THERMISTOR_46006",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
      ]
     }
    ]
@@ -1759,15 +1759,6 @@
      ]
     },
     {
-     "model": "PAINE",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Pressure"
-     ]
-    },
-    {
      "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
@@ -1783,6 +1774,15 @@
      "height_m": null,
      "variables": [
       "Air temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
      ]
     }
    ]
@@ -2104,6 +2104,15 @@
      ]
     },
     {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
      "model": "RDI Sentinel",
      "serial": "",
      "depth_m": null,
@@ -2119,15 +2128,6 @@
      "height_m": null,
      "variables": [
       "Rain"
-     ]
-    },
-    {
-     "model": "PAROSCIENTIFIC_MET1_2",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
      ]
     }
    ]
@@ -2449,15 +2449,6 @@
      ]
     },
     {
-     "model": "PAINE",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Pressure"
-     ]
-    },
-    {
      "model": "YSI_THERMISTOR_46006",
      "serial": "",
      "depth_m": null,
@@ -2473,6 +2464,15 @@
      "height_m": null,
      "variables": [
       "Air temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
      ]
     }
    ]
@@ -3387,15 +3387,6 @@
      ]
     },
     {
-     "model": "EPPLEY_LABORATORY_PSP",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Downwelling Shortwave Flux In Air"
-     ]
-    },
-    {
      "model": "SPARTON_SP3003D",
      "serial": "",
      "depth_m": null,
@@ -3420,6 +3411,15 @@
      "height_m": null,
      "variables": [
       "Rain"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
      ]
     }
    ]
