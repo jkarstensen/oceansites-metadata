@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-26T10:37:22.817346Z",
+ "retrieved": "2026-12-27T10:43:23.288728Z",
  "deployments": [
   {
    "site": "8N156E",
@@ -2115,6 +2115,15 @@
      ]
     },
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D46",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "RM YOUNG_05103",
      "serial": "322",
      "depth_m": null,
@@ -2122,15 +2131,6 @@
      "variables": [
       "Horizontal wind direction at specified distance from reference surface",
       "Horizontal wind speed at specified distance from reference surface"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D46",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
@@ -2335,8 +2335,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "202",
-     "depth_m": 500.0,
+     "serial": "183",
+     "depth_m": 150.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2345,8 +2345,8 @@
     },
     {
      "model": "SEABIRD_SBE37_IM",
-     "serial": "183",
-     "depth_m": 150.0,
+     "serial": "202",
+     "depth_m": 500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
