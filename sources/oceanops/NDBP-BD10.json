@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-27T10:43:23.288728Z",
+ "retrieved": "2026-12-28T12:27:55.372714Z",
  "deployments": [
   {
    "site": "NDBP-BD10",
@@ -2198,6 +2198,15 @@
      ]
     },
     {
+     "model": "Teledyne/RDI DVS",
+     "serial": "18321",
+     "depth_m": 0.8,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "9542",
      "depth_m": 50.0,
@@ -2205,15 +2214,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "Teledyne/RDI DVS",
-     "serial": "18321",
-     "depth_m": 0.8,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     },
     {
