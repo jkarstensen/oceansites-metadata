@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-29T11:40:29.482149Z",
+ "retrieved": "2026-12-30T11:15:36.265420Z",
  "deployments": [
   {
    "site": "00N_23W_K1",
@@ -1175,6 +1175,16 @@
      ]
     },
     {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 01140",
+     "depth_m": 506.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02717",
      "depth_m": 506.0,
@@ -1183,16 +1193,6 @@
       "Ocean salinity",
       "Ocean temperature",
       "Pressure"
-     ]
-    },
-    {
-     "model": "GEOMAR_DO_LOGGER",
-     "serial": "AADI Optode 3830 with sn: 01140",
-     "depth_m": 506.0,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature",
-      "Oxygen, dissolved"
      ]
     },
     {
@@ -1628,16 +1628,6 @@
     },
     {
      "model": "SEABIRD_SBE37_SM",
-     "serial": "02614",
-     "depth_m": 829.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SEABIRD_SBE37_SM",
      "serial": "02618",
      "depth_m": 3905.0,
      "height_m": null,
@@ -1653,6 +1643,16 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "02614",
+     "depth_m": 829.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {
