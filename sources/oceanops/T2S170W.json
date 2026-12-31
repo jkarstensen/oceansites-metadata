@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2026-12-30T11:15:36.265420Z",
+ "retrieved": "2026-12-31T11:35:21.385676Z",
  "deployments": [
   {
    "site": "T2S170W",
@@ -1099,6 +1099,15 @@
      ]
     },
     {
+     "model": "RMYoung 50203-34",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE16",
      "serial": "",
      "depth_m": null,
@@ -1115,15 +1124,6 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
-     ]
-    },
-    {
-     "model": "RMYoung 50203-34",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Rain"
      ]
     },
     {
@@ -1689,15 +1689,6 @@
      ]
     },
     {
-     "model": "PAINE",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Pressure"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP100",
      "serial": "",
      "depth_m": null,
@@ -1713,6 +1704,15 @@
      "height_m": null,
      "variables": [
       "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "PAINE",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Pressure"
      ]
     }
    ]
@@ -2158,21 +2158,21 @@
      ]
     },
     {
-     "model": "ROTRONIC_MP100",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Air temperature"
-     ]
-    },
-    {
      "model": "PAINE",
      "serial": "",
      "depth_m": null,
      "height_m": null,
      "variables": [
       "Pressure"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP100",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
      ]
     }
    ]
@@ -3795,15 +3795,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE39_IM",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "EPPLEY_LABORATORY_PSP",
      "serial": "",
      "depth_m": null,
@@ -3819,6 +3810,15 @@
      "height_m": null,
      "variables": [
       "Platform Orientation"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
      ]
     }
    ]
