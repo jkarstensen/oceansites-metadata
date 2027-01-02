@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2027-01-01T11:51:10.567319Z",
+ "retrieved": "2027-01-02T10:50:02.563864Z",
  "deployments": [
   {
    "site": "NDBP-AD07",
@@ -410,16 +410,6 @@
      ]
     },
     {
-     "model": "SEABIRD_SBE37_IM",
-     "serial": "9604",
-     "depth_m": 50.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    },
-    {
      "model": "ROTRONIC_MP101A",
      "serial": "61102943",
      "depth_m": null,
@@ -427,6 +417,16 @@
      "variables": [
       "Air temperature",
       "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "9604",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
      ]
     },
     {

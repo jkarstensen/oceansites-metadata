@@ -1,6 +1,6 @@
 {
  "source": "OceanOPS",
- "retrieved": "2027-01-01T11:51:10.567319Z",
+ "retrieved": "2027-01-02T10:50:02.563864Z",
  "deployments": [
   {
    "site": "0N156E",
@@ -1286,6 +1286,15 @@
      ]
     },
     {
+     "model": "SONTEK_ARGONAUT_MD",
+     "serial": "D50",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
      "model": "SEABIRD_SBE37_IM",
      "serial": "556",
      "depth_m": 150.0,
@@ -1303,15 +1312,6 @@
      "variables": [
       "Ocean salinity",
       "Ocean temperature"
-     ]
-    },
-    {
-     "model": "SONTEK_ARGONAUT_MD",
-     "serial": "D50",
-     "depth_m": 10.0,
-     "height_m": null,
-     "variables": [
-      "Ocean Current - Speed"
      ]
     }
    ]
